@@ -19,6 +19,8 @@ def load_results():
             raise ValueError("arXiv status counts do not cover assigned IDs")
         if row["metadata"] > row["assigned"]:
             raise ValueError("Metadata count exceeds assigned IDs")
+        if row["recorded_version_array_entries"] > row["expected_versions"]:
+            raise ValueError("Recorded version arrays exceed metadata-expected versions")
     for row in s2:
         if sum(row[k] for k in ("ok", "not_indexed", "failed", "invalid_id")) != row["input_papers"]:
             raise ValueError("Semantic Scholar status counts do not cover inputs")
@@ -26,6 +28,34 @@ def load_results():
             raise ValueError("Cache counts are inconsistent")
         if not 0 <= row["refs_with_arxiv"] <= row["refs_total"]:
             raise ValueError("Reference counts are inconsistent")
+    versions = data["arxiv"]["version_accounting"]
+    expected = total(arxiv, "expected_versions")
+    if sum(versions["reconciled_statuses"].values()) != expected:
+        raise ValueError("Reconciled version statuses do not cover expected versions")
+    if sum(versions["recorded_statuses"].values()) != total(arxiv, "recorded_version_array_entries"):
+        raise ValueError("Original version counts do not match publication arrays")
+    additions = {status: 0 for status in versions["recorded_statuses"]}
+    for evidence in versions["evidence"]:
+        for status in evidence["version_files"].values():
+            additions[status] += 1
+    if any(versions["recorded_statuses"][s] + additions[s] != versions["reconciled_statuses"][s]
+           for s in additions):
+        raise ValueError("Version reconciliation disagrees with inspected per-version files")
+    bench = data["benchmark_100_ids"]
+    if sum(bench["final_directory_bytes"].values()) != bench["final_disk_bytes"]:
+        raise ValueError("Diagnostic final directory sizes do not sum to the total")
+    if abs(sum(p["seconds"] for p in bench["phases"]) - bench["overall_seconds"]) > 0.02:
+        raise ValueError("Diagnostic phase times disagree beyond reported rounding")
+    if sum(b["input_ids"] for b in bench["batches"]) != bench["input_ids"]:
+        raise ValueError("Diagnostic batches do not cover the input window")
+    for batch in bench["batches"]:
+        if sum(batch[k] for k in ("ok", "no_tex", "discovery_errors")) != batch["input_ids"]:
+            raise ValueError("Diagnostic batch outcomes do not cover its inputs")
+    bs2 = bench["semantic_scholar"]
+    if bs2["input_papers"] != sum(b["ok"] + b["no_tex"] for b in bench["batches"]):
+        raise ValueError("Diagnostic S2 workload disagrees with arXiv metadata availability")
+    if bs2["ok"] + bs2["failed"] + bs2["not_indexed"] != bs2["input_papers"]:
+        raise ValueError("Diagnostic S2 outcomes do not cover its inputs")
     return data
 
 

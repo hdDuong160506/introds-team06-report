@@ -47,19 +47,27 @@ This milestone report includes:
   request handling, checkpoints and recovery.
 - [Semantic Scholar References](semantic_scholar.md): API requests, local records,
   cache, table construction and validation.
-- [Statistics](statistics.ipynb): publication outcomes, reference coverage and
-  validation warnings across five ranges.
-- [Performance](performance.ipynb): recorded crawl/recovery time, checkpoint
-  storage and cache-heavy Semantic Scholar measurements.
+- [Statistics](statistics.ipynb): publication and version outcomes, source sizes
+  before/after filtering, reference coverage and validation across five ranges.
+- [Performance](performance.ipynb): historical crawl/recovery measurements and
+  a separate 100-ID, empty-cache pipeline benchmark, including RAM and disk.
 
 ## Data Sources and Reproducible Figures
 
-The arXiv results are transcribed from Hieu's technical document. Semantic
-Scholar results use the five per-range metrics, crawl-record CSVs and validation
-reports from **11 November 2026**, together with Dat's measured final output
-sizes. The 25,000 Semantic Scholar records were reconciled against the metrics
-and validation summaries on **12 November 2026**.
+The updated combined technical report, `M1_report.docx` by Hieu and Dat,
+supplies the source-size estimates and the **14 November 2026** diagnostic
+benchmark. These measurements are attributed to that document. Semantic Scholar
+corpus results use five per-range metrics, crawl-record CSVs and validation
+reports from **11 November 2026**; all 25,000 records were reconciled against
+those summaries. Version accounting also uses the supplied M2 export counts
+and the per-version status files in two inspected arXiv checkpoints.
 
-Notebook code reads `milestone1/data/reported_results.json` and generates the
+Implementation descriptions were checked against
+[code revision 99299b8](https://github.com/tuandatedu/arXir_project/tree/99299b8cd1d071214133c8878b7a60b77ef853a5).
+The 25,000-ID corpus, the cache-heavy reference reruns and the 100-ID diagnostic
+benchmark have different workloads and measurement boundaries. Their figures
+retain those boundaries, including failures during the diagnostic run.
+
+Notebook code reads the [reported data and provenance](data/reported_results.json) and generates the
 charts, supporting tables, totals and ratios during book compilation. The
 analysis retains each stage's counting units, cache state and measurement scope.

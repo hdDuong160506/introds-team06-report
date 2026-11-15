@@ -2,15 +2,16 @@
 
 ## Overview
 
-This section describes the arXiv crawler in the supplied
-`arXir_project-main.zip` snapshot, together with Hieu's updated technical
-document reviewed on 9 November 2026. It collects publication metadata and the source of
+This section describes the arXiv crawler at
+[revision 99299b8](https://github.com/tuandatedu/arXir_project/tree/99299b8cd1d071214133c8878b7a60b77ef853a5),
+checked alongside Hieu and Dat's combined `M1_report.docx` on 15 November 2026.
+It collects publication metadata and the source of
 every identified version within the assigned ID ranges. Its outputs support
 Milestone 2 and the subsequent integration of reference metadata.
 
 The standalone entry point is `src/m1_crawling/run_arxiv_only.py`. It can run
 independently of reference collection. The description below follows the
-implemented functions in the reviewed snapshot. Document-reported results are presented in
+implemented functions in that revision. Document-reported results are presented in
 [Statistics](statistics.ipynb) and [Performance](performance.ipynb). The figures summarize the publication outcomes and stage timings reported in Hieu's technical document.
 
 ## Processing Pipeline
@@ -177,13 +178,14 @@ The extractor rejects unsafe relative paths, skips symbolic links and limits
 archive processing. The configured limits are:
 
 - Downloaded archive: **400 MiB**.
-- Individual extracted file: **64 MiB** in the latest supplied code (32 MiB in
-  the earlier snapshot).
+- Individual extracted file: **64 MiB** in the reviewed revision.
 - Total extracted content per source archive: **120 MiB**.
 - Archive members examined: at most **5,000**.
 
 These are protective configuration thresholds, not measured corpus sizes. A
 limit violation is recorded as a processing error, not a successful extraction.
+Historical checkpoints may have been produced with earlier thresholds; the
+current 64 MiB setting is not evidence that every previous run used that limit.
 
 ## HTTP Scheduling and Error Handling
 
@@ -213,13 +215,16 @@ uses one retry.
 
 ### Concurrent mode and connection limits
 
-The CLI defaults to one worker. The supplied concurrent notebook sets
-`MAX_WORKERS=3`. `ThreadPoolExecutor` parallelizes publications inside a batch,
+The CLI defaults to one worker. `ThreadPoolExecutor` parallelizes publications inside a batch,
 while the coordinator alone writes the batch-level outputs.
 
 The shared lock covers scheduling and counters, while each worker manages its
-own response stream. The reviewed CLI uses one worker by default; the supplied
-concurrent notebook sets three workers.
+own response stream. A minimum interval between request starts does not ensure
+that an earlier streamed response has closed before the next worker starts.
+The combined report identifies **five workers** in the historical corpus run,
+with 10/20-worker experiments on some Range 3 batches. That history therefore
+does not establish a strict single-active-connection condition. The separate
+100-ID benchmark uses **one worker** with sequential requests.
 
 ### Publication and version statuses
 
@@ -317,8 +322,11 @@ fields are:
 - `venue`: journal reference when present, otherwise null.
 
 `crawl_records.jsonl` stores one record per requested ID, with publication
-status and nested version records. These are internal working records, not a
-claim that final flat dataset export and full M1 validation are complete.
+status and nested version records. The report distinguishes these nested
+records from metadata-expected versions and per-version files. In two inspected
+ZIP-failure checkpoints, the publication-level version arrays are empty even
+though per-version status files exist. The [statistics](statistics.ipynb)
+reconcile those three versions explicitly without changing publication counts.
 
 ### Report export and validation
 
@@ -361,6 +369,24 @@ For interpretation:
 
 The [Performance](performance.ipynb) page presents the reported Fast Crawl and
 Recovery durations and the compressed checkpoint sizes for the five ranges.
+
+### Complete diagnostic measurement window
+
+`m1_benchmark.py` measures an additional window covering arXiv collection,
+Semantic Scholar reference collection, export and validation. Its sampler sums
+RSS across the configured root process and its descendants, takes RAM samples
+every **0.5 seconds**, and samples the combined `checkpoints`, `work`,
+`references` and `reports` directories every **5 seconds**. The document reports
+6,578 RAM samples and a Colab-kernel-rooted process tree for the 100-ID run.
+The CLI can instead use a child process as its root; the selected root determines
+whether the existing notebook kernel is included.
+
+Peak RAM is the largest sampled simultaneous tree RSS; average RAM is the mean
+of those samples. Peak disk is the largest sampled sum across the four named
+directories, while final disk is their post-run total. Neither measure is
+machine-wide usage, and finite sampling can miss shorter peaks. These are
+distinct from batch scratch-only metrics and the reference rerun's single-process
+RSS/cache-directory metrics.
 
 ## Tools and Libraries
 

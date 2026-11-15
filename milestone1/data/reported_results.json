@@ -1,10 +1,15 @@
 {
-  "reviewed_on": "2026-11-12",
+  "reviewed_on": "2026-11-15",
   "provenance": {
-    "arxiv": "Hieu.docx, updated technical report, Section 5; aggregates transcribed from the supplied document, not independently verified run exports.",
+    "arxiv": "M1_report.docx, combined Hieu/Dat technical report, reviewed 15 November 2026. Historical runtime and source-size measurements are document-reported. Version accounting is reconciled with supplied M2 metrics and per-version files in two inspected M1 checkpoints.",
     "semantic_scholar": "Per-range metrics_s2_references.json, s2_crawl_records.csv and validation_report.json, runs dated 11 November 2026; 25,000 records reconciled. Final output bytes: Dat.docx folder measurement after export.",
-    "code": "arXir_project-main.zip supplied by the group",
-    "environment": "Google Colab CPU-only as reported in the technical documents; exact run configurations pending confirmation."
+    "code": "https://github.com/tuandatedu/arXir_project/tree/99299b8cd1d071214133c8878b7a60b77ef853a5",
+    "environment": "Historical corpus: Google Colab CPU-only, five workers with some 10/20-worker experiments in Range 3, as documented. Diagnostic benchmark: separate one-worker, empty-cache Colab CPU run on 14 November 2026.",
+    "combined_document": {
+      "name": "M1_report.docx",
+      "sha256": "9ed4d624aaa079a5b835eb9a539d10b74696c13d0ad9421e92f079325cd49cd4"
+    },
+    "benchmark": "Numbers transcribed from Sections 6.1-6.3 of the combined document. Original benchmark JSON/series were not independently audited; figures below regenerate aggregate summaries, not a reconstructed time series."
   },
   "arxiv": {
     "reported_overall": {
@@ -26,7 +31,9 @@
         "fast_hms": "05:09:35",
         "recovery_hms": "02:29:55",
         "total_hms": "07:39:30",
-        "checkpoint_mib": 237.15
+        "checkpoint_mib": 237.15,
+        "expected_versions": 5808,
+        "recorded_version_array_entries": 5808
       },
       {
         "range": 2,
@@ -40,7 +47,9 @@
         "fast_hms": "05:04:25",
         "recovery_hms": "07:01:19",
         "total_hms": "12:05:43",
-        "checkpoint_mib": 279.88
+        "checkpoint_mib": 279.88,
+        "expected_versions": 7002,
+        "recorded_version_array_entries": 7000
       },
       {
         "range": 3,
@@ -54,7 +63,9 @@
         "fast_hms": "06:38:31",
         "recovery_hms": "08:35:13",
         "total_hms": "15:13:44",
-        "checkpoint_mib": 291.45
+        "checkpoint_mib": 291.45,
+        "expected_versions": 7244,
+        "recorded_version_array_entries": 7243
       },
       {
         "range": 4,
@@ -68,7 +79,9 @@
         "fast_hms": "06:03:45",
         "recovery_hms": "01:57:31",
         "total_hms": "08:01:16",
-        "checkpoint_mib": 264.14
+        "checkpoint_mib": 264.14,
+        "expected_versions": 7147,
+        "recorded_version_array_entries": 7147
       },
       {
         "range": 5,
@@ -82,9 +95,89 @@
         "fast_hms": "06:37:17",
         "recovery_hms": "12:04:16",
         "total_hms": "18:41:33",
-        "checkpoint_mib": 288.05
+        "checkpoint_mib": 288.05,
+        "expected_versions": 7359,
+        "recorded_version_array_entries": 7359
       }
-    ]
+    ],
+    "source_folder": "https://drive.google.com/drive/folders/1mvBEsxER4aSZtKlflo4jcaH7stw5iQEJ",
+    "version_accounting": {
+      "recorded_statuses": {
+        "ok": 32825,
+        "no_tex": 1710,
+        "error": 22
+      },
+      "reconciled_statuses": {
+        "ok": 32826,
+        "no_tex": 1710,
+        "error": 24
+      },
+      "evidence": [
+        {
+          "range": 2,
+          "arxiv_id": "2604.17507",
+          "latest_version": 2,
+          "publication_array_entries": 0,
+          "version_files": {
+            "v1": "ok",
+            "v2": "error"
+          },
+          "retained_v1_bytes": 185519
+        },
+        {
+          "range": 3,
+          "arxiv_id": "2604.01720",
+          "latest_version": 1,
+          "publication_array_entries": 0,
+          "version_files": {
+            "v1": "error"
+          }
+        }
+      ],
+      "no_tex_reasons_document_reported": {
+        "pdf": 1584,
+        "source_http_404": 125,
+        "archive_without_tex_bib": 1
+      },
+      "error_reasons_reconciled": {
+        "oversize_versions": 22,
+        "zip_failure_versions": 2
+      },
+      "scope": "Retained-source statuses, not proof of valid or compilable LaTeX. Publication statuses remain unchanged. Reconciliation counts existing per-version files; it is not a recrawl."
+    },
+    "source_size": {
+      "frame_ok_versions": 32825,
+      "original_uncompressed_estimate_gib": 140.05,
+      "original_uncompressed_ci95_gib": [
+        130.29,
+        160.27
+      ],
+      "random_sample_versions": 52,
+      "bootstrap_replicates": 2000,
+      "retained_uncompressed_bytes": 4928614515,
+      "compressed_checkpoint_bytes": 1426761540,
+      "scope": "Document-reported size frame of 32,825 ok versions; original size is an estimate from 52 sampled versions. Do not replace this denominator with the independently reconciled 32,826 retained-version count without reconciling the byte totals."
+    },
+    "pacing_model": {
+      "minimum_request_counts_by_range": [
+        5962,
+        7200,
+        7444,
+        7347,
+        7557
+      ],
+      "minimum_start_gap_seconds": 3.1,
+      "fully_processed_sample_batches": 138,
+      "sample_publications": 6900,
+      "sample_model_requests": 10031,
+      "sample_actual_requests": 10032,
+      "sample_seconds_per_request": 3.33,
+      "ledger_events": 110,
+      "fast_events": 30,
+      "recovery_events": 80,
+      "recovery_checkpoint_updates": 1380,
+      "scope": "The document request-count model plus three previously omitted source-version requests. N*3.1 is the document pacing-budget convention, not measured sleep or a total observed HTTP counter. Historical runtime recording and concurrency differ from the controlled diagnostic benchmark."
+    }
   },
   "semantic_scholar": {
     "ranges": [
@@ -273,5 +366,111 @@
       }
     ],
     "source_folder": "https://drive.google.com/drive/folders/1qkW8y2VzNhMF1WB35sK0f3FPqKP_LBy4"
+  },
+  "benchmark_100_ids": {
+    "reported_date": "2026-11-14",
+    "environment": {
+      "platform": "Google Colab CPU-only",
+      "vcpus": 2,
+      "architecture": "x86_64",
+      "linux_kernel": "6.6.159",
+      "python": "3.13.18",
+      "gpu_visible": false
+    },
+    "configuration": {
+      "workers": 1,
+      "cache": "empty",
+      "s2_api_key": false,
+      "arxiv_min_delay_seconds": 3.1,
+      "arxiv_retries": 4,
+      "s2_unauth_min_delay_seconds": 3.1,
+      "s2_terminal_429_cooldown_seconds": 60.0
+    },
+    "input_ids": 100,
+    "batches": [
+      {
+        "name": "batch_00000",
+        "first_id": "2609.37834",
+        "last_id": "2609.37883",
+        "input_ids": 50,
+        "ok": 49,
+        "no_tex": 1,
+        "discovery_errors": 0,
+        "checkpoint_archive_bytes": 2450785
+      },
+      {
+        "name": "batch_00001",
+        "first_id": "2609.37884",
+        "last_id": "2609.37933",
+        "input_ids": 50,
+        "ok": 0,
+        "no_tex": 0,
+        "discovery_errors": 50,
+        "http_requests": 5,
+        "retries": 4,
+        "discovery_seconds": 204.179,
+        "exit_code": 2
+      }
+    ],
+    "phases": [
+      {
+        "name": "arXiv",
+        "seconds": 411.93,
+        "input_ids": 100,
+        "average_tree_rss_mib": 151.75,
+        "peak_tree_rss_mib": 152.43
+      },
+      {
+        "name": "Semantic Scholar",
+        "seconds": 2883.88,
+        "input_ids": 50,
+        "average_tree_rss_mib": 114.29,
+        "peak_tree_rss_mib": 115.02
+      },
+      {
+        "name": "Export / validation",
+        "seconds": 0.39,
+        "average_tree_rss_mib": null,
+        "peak_tree_rss_mib": null
+      }
+    ],
+    "overall_seconds": 3296.19,
+    "average_tree_rss_mib": 118.96,
+    "peak_tree_rss_mib": 152.43,
+    "rss_interval_seconds": 0.5,
+    "rss_sample_count": 6578,
+    "disk_interval_seconds": 5.0,
+    "peak_disk_bytes": 48886873,
+    "final_directory_bytes": {
+      "checkpoints": 2456109,
+      "references": 571462,
+      "reports": 68485,
+      "work": 0
+    },
+    "final_disk_bytes": 3096056,
+    "arxiv": {
+      "http_requests": 68,
+      "retries": 5,
+      "discovery_seconds": 224.24,
+      "downloaded_archive_mib": 251.43
+    },
+    "semantic_scholar": {
+      "input_papers": 50,
+      "ok": 22,
+      "failed": 28,
+      "not_indexed": 0,
+      "refs_total": 579,
+      "refs_with_arxiv": 344,
+      "http_requests": 243,
+      "retries": 193,
+      "http_429": 221,
+      "failure_reason": "terminal HTTP 429 after exhausted retries"
+    },
+    "validation": {
+      "ok": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "scope": "Document-reported diagnostic 100-ID window, including failures. Only 50 IDs supplied publication metadata to S2; 22 S2 lookups succeeded. Not a full 25,000-publication performance measurement or a successful 100-paper crawl."
   }
 }

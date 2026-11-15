@@ -65,6 +65,13 @@ HTTP requests use timeouts and retries for network exceptions and HTTP `429`,
 as `s2_min_delay_sec=1.0`, `s2_min_delay_unauth_sec=3.1` and
 `s2_429_cooldown_sec=60.0`.
 
+The 1.0/3.1-second values are minimum spacing settings for authenticated and
+unauthenticated requests. The reviewed client uses retry backoff and
+`Retry-After`; its additional **60-second shared cooldown is scheduled after a
+final HTTP 429 has exhausted retries**, rather than after every intermediate
+429 response. A request that later succeeds within its retry loop does not
+trigger that terminal-failure cooldown.
+
 The five measured reruns recorded 34 HTTP attempts, including 15 retries and
 15 HTTP 429 responses, while processing 19 uncached publications. Attempt
 counters describe the request history; publication status describes the final
@@ -92,6 +99,9 @@ that the target publication exists.
 All normalized reference objects are retained locally, including references
 without arXiv IDs. This preserves the collected fields, not the complete raw
 API response or every field Semantic Scholar could provide.
+An absent or invalid `externalIds.ArXiv` means that Semantic Scholar did not
+supply a usable arXiv identifier; it does not establish that the cited work has
+no arXiv version.
 
 ## Status Classification and Empty Results
 
@@ -189,3 +199,10 @@ measurement sums the files in each range directory after table export.
 counts. [Performance](performance.ipynb) presents the cache-heavy rerun timings,
 sampled process RSS, cache-directory disk measurements and final S2 output size.
 Figures and tables are generated from the reporting data during compilation.
+
+The **14 November** diagnostic benchmark starts with an empty cache and no
+Semantic Scholar API key. Only 50 of its original 100 arXiv IDs reach this
+stage: 22 produce accepted lists and 28 terminate after HTTP 429 retries. The
+performance page reports this workload separately from the 24,981 cached
+corpus outcomes. Comparing the two runs does not isolate the effect of an API
+key because cache state, workload and execution conditions also differ.
