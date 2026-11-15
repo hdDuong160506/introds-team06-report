@@ -49,6 +49,7 @@ jobs:
           python -m jupyter nbconvert --to notebook --execute --inplace
           --ExecutePreprocessor.timeout=120
           milestone1/statistics.ipynb milestone1/performance.ipynb
+          milestone2/statistics.ipynb milestone2/performance.ipynb
 
       - name: Build report as static HTML
         run: jupyter-book build --html

@@ -17,6 +17,17 @@ project:
         - file: milestone1/performance.ipynb
           title: Performance
 
+    - file: milestone2/index.md
+      title: "Milestone 2: Parsing and Standardization"
+      children:
+        - file: milestone2/hierarchical_parsing.md
+          title: Hierarchical Parsing
+        - file: milestone2/standardization.md
+          title: Standardization
+        - file: milestone2/statistics.ipynb
+          title: Statistics
+        - file: milestone2/performance.ipynb
+          title: Performance
 
 site:
   template: book-theme

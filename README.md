@@ -87,12 +87,21 @@ Nếu thêm trang mới, khai báo trang trong `project.toc` của `myst.yml` đ
 
 ## 5. Kiểm tra build nội dung
 
-M1 hiện có notebook Statistics và Performance. Các biểu đồ và bảng được tạo bằng code từ file
+M1 có notebook Statistics và Performance. Các biểu đồ và bảng được tạo bằng code từ file
 `milestone1/data/reported_results.json`, chứa số liệu tổng hợp theo document
 của Hiếu và Đạt. Trước khi preview hoặc build, thực thi hai notebook:
 
 ```powershell
 .\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=120 milestone1/statistics.ipynb milestone1/performance.ipynb
+```
+
+M2 đọc các export metrics và benchmark của năm range đã đối chiếu, lưu tại
+`milestone2/data/reported_results.json`. Dữ liệu coverage từng publication ở
+`milestone2/data/version_coverage.csv`; log issue phục vụ phân tích ở
+`milestone2/data/parse_issues.csv`. Chạy hai notebook M2 trước khi preview/build:
+
+```powershell
+.\.venv\Scripts\python.exe -m jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=120 milestone2/statistics.ipynb milestone2/performance.ipynb
 ```
 
 Lệnh này tạo biểu đồ và bảng từ dữ liệu báo cáo local, không chạy crawler hay gọi API.
@@ -128,10 +137,8 @@ Kiểm tra đường dẫn trang trong `myst.yml`, lưu file và khởi động 
 
 ### Lỗi khi mở hoặc build notebook
 
-Hai notebook M1 đã có nội dung và được đưa vào mục lục. Nếu biểu đồ hoặc bảng chưa hiện,
-thực thi notebook theo phần 5 rồi chạy lại website. Hai notebook M2 vẫn trống
-**0 byte**, chưa phải notebook hợp lệ và chưa được đưa vào mục lục; cần tạo
-notebook hợp lệ trước khi sử dụng chúng.
+Các notebook M1 và M2 đã có nội dung và được đưa vào mục lục. Nếu biểu đồ hoặc bảng
+chưa hiện, thực thi notebook tương ứng theo phần 5 rồi chạy lại website.
 
 ## 7. Trạng thái đã kiểm tra
 
