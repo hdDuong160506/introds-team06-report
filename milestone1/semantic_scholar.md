@@ -49,6 +49,9 @@ Semantic Scholar indexing are different outcomes.
 
 ## API Requests and Returned Fields
 
+The export implementation follows
+[code revision 9ec8f78](https://github.com/tuandatedu/arXir_project/tree/9ec8f7860578d9b9799add02141552b9ec2fb238).
+
 The notebook constructs:
 
 ```text
@@ -56,7 +59,7 @@ https://api.semanticscholar.org/graph/v1/paper/arXiv:{arxiv_id}
 ```
 
 Collected reference fields include title, authors, year, publication date,
-Semantic Scholar `paperId` and `externalIds.ArXiv`. The publication ID in the
+venue, Semantic Scholar `paperId` and `externalIds`. The publication ID in the
 request identifies the citing paper; each returned object describes a cited
 work.
 
@@ -72,8 +75,8 @@ final HTTP 429 has exhausted retries**, rather than after every intermediate
 429 response. A request that later succeeds within its retry loop does not
 trigger that terminal-failure cooldown.
 
-The five measured reruns recorded 34 HTTP attempts, including 15 retries and
-15 HTTP 429 responses, while processing 19 uncached publications. Attempt
+The five measured reruns recorded 81 HTTP attempts, including 48 retries and
+48 HTTP 429 responses, while processing 33 uncached publications. Attempt
 counters describe the request history; publication status describes the final
 outcome for each input.
 
@@ -87,7 +90,9 @@ outcome for each input.
 - `ref_submission_date`: `publicationDate` truncated to a date string, otherwise
   the string representation of `year`, otherwise an empty string.
 - `ref_arxiv_id`: normalized `externalIds.ArXiv`, or null when absent/invalid.
+- `ref_doi`: DOI from `externalIds.DOI`, when supplied.
 - `ref_s2_id`: reference `paperId` as a string, otherwise an empty string.
+- `external_ids`: identifier dictionary supplied with the reference.
 - `venue` and `year`: additional local metadata when available.
 
 Despite its schema name, `ref_submission_date` here represents a Semantic
@@ -117,10 +122,9 @@ Each CSV row records the publication ID, run ID, status, reference counts,
 cache flag, error details and HTTP attempt/retry/429 counters. `elapsed_s`
 is recorded for fresh publication lookups; cache hits leave it blank.
 
-In the 11 November exports, 24,981 publications were accepted from cache and
-19 fresh lookups ended as `not_indexed`. The saved records include 1,881 empty
-reference lists. These counts describe the stored lists for the citing
-publications.
+In the 23-24 November exports, 24,967 publications were accepted from cache.
+The 33 fresh lookups yielded 15 `ok` and 18 `not_indexed` outcomes. The saved
+records include 1,868 empty reference lists.
 
 ## Cache and Resume
 
@@ -134,8 +138,9 @@ lookup. Publications without a successful cache, including `not_indexed` and
 `failed`, can be retried on a subsequent run.
 
 Per-publication files preserve completed reference collections between sessions.
-The per-range CSV and metrics summarize the corresponding run, identified by
-the same `range_id` and `run_id` as its validation report.
+Each range's CSV and metrics share a `run_id`. The Range 3 validation report
+has a different run identifier and agrees with the metrics on the 90,770
+arXiv-bearing references.
 
 ## Working Corpus and Output Tables
 
@@ -149,6 +154,7 @@ references/
     tables/
       papers.json
       references.json
+      references_raw_response.json
       s2_crawl_records.csv
       metrics_s2_references.json
       validation_report.json
@@ -162,6 +168,15 @@ reuses this arXiv metadata rather than claiming to collect it again.
 `ref_arxiv_id`. The exported `references` fields are `arxiv_id`, `ref_arxiv_id`,
 `ref_title`, `ref_authors`, `ref_submission_date`, `ref_s2_id`. References without
 an arXiv ID remain in the local working corpus.
+
+The notebook also aggregates the normalized cache records into
+`references_raw_response.json`, including references without an arXiv ID.
+Despite the filename, it contains normalized records with extra fields such
+as `ref_doi` and `external_ids`. The
+[M3 loader](https://github.com/tuandatedu/arXir_project/blob/9ec8f7860578d9b9799add02141552b9ec2fb238/src/m3_matching/references_io.py)
+looks up DOI by `(arxiv_id, ref_s2_id)` for existing candidates from
+`references.json`. The candidate pool and the six-column export retain their
+arXiv-ID requirement. Older cached rows can lack DOI metadata.
 
 The citing key `references.arxiv_id` associates a row with its source
 publication. The cited `ref_arxiv_id` can be outside the assigned corpus; it
@@ -180,29 +195,30 @@ This is identifier-based duplicate removal, not semantic reference matching or
 field union across alternative descriptions of the same work.
 
 The updated validation reports contain 5,000 paper rows per range and
-449,591 reference rows in total. For every range, the reported reference count
-before identifier-based deduplication equals the count after it.
+452,656 reference rows in total. For each range, the reported counts before
+and after the final table-level deduplication pass agree. The conversion
+function already deduplicates within each publication before that pass.
 
 All five validation reports have `ok=true` and zero issues. Range 4 records
-an empty `ref_authors` list at reference index 24532; Range 5 records one at
-index 93254. The validator retains these rows and records a metadata warning
-under its documented policy allowing empty author lists.
+an empty `ref_authors` list at reference index 27594. Range 5 records one at
+index 93868. The validator retains these rows and records a metadata warning
+under its policy allowing empty author lists.
 
 ## Measurements and Reported Results
 
 The updated exports distinguish the fresh-lookup timer, the crawl-loop timer
 and the notebook-cell timer. Process RSS is sampled every 0.5 seconds, and the
-reference-cache directory size is sampled every 30 seconds. Dat's final output
-measurement sums the files in each range directory after table export.
+reference-cache directory size is sampled every 30 seconds. The final output
+footprint combines cache bytes recorded in the metrics with the sizes of
+the final table files listed on Drive.
 
 [Statistics](statistics.ipynb) presents the reconciled publication and reference
 counts. [Performance](performance.ipynb) presents the cache-heavy rerun timings,
 sampled process RSS, cache-directory disk measurements and final S2 output size.
 Figures and tables are generated from the reporting data during compilation.
 
-The **14 November** diagnostic benchmark starts with an empty cache and no
-Semantic Scholar API key. Only 50 of its original 100 arXiv IDs reach this
-stage: 22 produce accepted lists and 28 terminate after HTTP 429 retries. The
-performance page reports this workload separately from the 24,981 cached
-corpus outcomes. Comparing the two runs does not isolate the effect of an API
-key because cache state, workload and execution conditions also differ.
+The **3 December** benchmark starts with an empty cache and uses a Semantic
+Scholar API key. All 500 inputs reach this stage, with 436 accepted results,
+63 failures after HTTP 429 retries and one `not_indexed`. The performance
+page shows this workload alongside the corpus reruns with 24,967 cache hits.
+The two sets of measurements use different workloads and cache conditions.

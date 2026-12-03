@@ -56,6 +56,17 @@ def load_results():
         raise ValueError("Diagnostic S2 workload disagrees with arXiv metadata availability")
     if bs2["ok"] + bs2["failed"] + bs2["not_indexed"] != bs2["input_papers"]:
         raise ValueError("Diagnostic S2 outcomes do not cover its inputs")
+    benchmark = data["benchmark_500_ids"]
+    if benchmark["batches"] * benchmark["batch_size"] != benchmark["input_ids"]:
+        raise ValueError("December benchmark batches do not cover its input window")
+    if abs(sum(p["seconds"] for p in benchmark["phases"]) - benchmark["overall_seconds"]) > 0.02:
+        raise ValueError("December benchmark phase times disagree beyond rounding")
+    for stage, statuses in (
+        ("arxiv", ("ok", "no_tex", "error")),
+        ("semantic_scholar", ("ok", "failed", "not_indexed")),
+    ):
+        if sum(benchmark[stage][key] for key in statuses) != benchmark["input_ids"]:
+            raise ValueError(f"December benchmark {stage} outcomes do not cover its inputs")
     return data
 
 

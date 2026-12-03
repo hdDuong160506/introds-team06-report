@@ -224,7 +224,7 @@ that an earlier streamed response has closed before the next worker starts.
 The combined report identifies **five workers** in the historical corpus run,
 with 10/20-worker experiments on some Range 3 batches. That history therefore
 does not establish a strict single-active-connection condition. The separate
-100-ID benchmark uses **one worker** with sequential requests.
+500-ID benchmark uses **one worker** with sequential requests.
 
 ### Publication and version statuses
 
@@ -372,21 +372,18 @@ Recovery durations and the compressed checkpoint sizes for the five ranges.
 
 ### Complete diagnostic measurement window
 
-`m1_benchmark.py` measures an additional window covering arXiv collection,
-Semantic Scholar reference collection, export and validation. Its sampler sums
-RSS across the configured root process and its descendants, takes RAM samples
-every **0.5 seconds**, and samples the combined `checkpoints`, `work`,
-`references` and `reports` directories every **5 seconds**. The document reports
-6,578 RAM samples and a Colab-kernel-rooted process tree for the 100-ID run.
-The CLI can instead use a child process as its root; the selected root determines
-whether the existing notebook kernel is included.
+The December benchmark measures arXiv collection, Semantic Scholar reference
+collection, export and validation on the first 100 IDs of each range.
+It reports 23,784 process-tree RSS samples at a nominal **0.5-second** interval
+and 2,337 disk samples at a nominal **5-second** interval. The disk scope is
+the range-data directories on Drive. Telemetry and source code are excluded.
 
-Peak RAM is the largest sampled simultaneous tree RSS; average RAM is the mean
-of those samples. Peak disk is the largest sampled sum across the four named
-directories, while final disk is their post-run total. Neither measure is
-machine-wide usage, and finite sampling can miss shorter peaks. These are
-distinct from batch scratch-only metrics and the reference rerun's single-process
-RSS/cache-directory metrics.
+Peak RAM is the largest sampled simultaneous tree RSS, and average RAM is
+the mean of the samples. Peak disk is the largest sampled directory total.
+Final disk is the output footprint at the end of the run. Short peaks between
+samples can be missed. This measurement has broader scope than the arXiv
+batch scratch metrics and the reference rerun's single-process RSS and
+cache-directory metrics.
 
 ## Tools and Libraries
 
