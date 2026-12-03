@@ -50,7 +50,7 @@ Semantic Scholar indexing are different outcomes.
 ## API Requests and Returned Fields
 
 The export implementation follows
-[code revision 9ec8f78](https://github.com/tuandatedu/arXir_project/tree/9ec8f7860578d9b9799add02141552b9ec2fb238).
+[crawler source code](https://github.com/tuandatedu/arXir_project/tree/main/src/m1_crawling).
 
 The notebook constructs:
 
@@ -122,7 +122,7 @@ Each CSV row records the publication ID, run ID, status, reference counts,
 cache flag, error details and HTTP attempt/retry/429 counters. `elapsed_s`
 is recorded for fresh publication lookups; cache hits leave it blank.
 
-In the 23-24 November exports, 24,967 publications were accepted from cache.
+In the corpus reruns, 24,967 publications were accepted from cache.
 The 33 fresh lookups yielded 15 `ok` and 18 `not_indexed` outcomes. The saved
 records include 1,868 empty reference lists.
 
@@ -173,7 +173,7 @@ The notebook also aggregates the normalized cache records into
 `references_raw_response.json`, including references without an arXiv ID.
 Despite the filename, it contains normalized records with extra fields such
 as `ref_doi` and `external_ids`. The
-[M3 loader](https://github.com/tuandatedu/arXir_project/blob/9ec8f7860578d9b9799add02141552b9ec2fb238/src/m3_matching/references_io.py)
+[M3 loader](https://github.com/tuandatedu/arXir_project/blob/main/src/m3_matching/references_io.py)
 looks up DOI by `(arxiv_id, ref_s2_id)` for existing candidates from
 `references.json`. The candidate pool and the six-column export retain their
 arXiv-ID requirement. Older cached rows can lack DOI metadata.
@@ -217,7 +217,7 @@ counts. [Performance](performance.ipynb) presents the cache-heavy rerun timings,
 sampled process RSS, cache-directory disk measurements and final S2 output size.
 Figures and tables are generated from the reporting data during compilation.
 
-The **3 December** benchmark starts with an empty cache and uses a Semantic
+The **500-ID benchmark** starts with an empty cache and uses a Semantic
 Scholar API key. All 500 inputs reach this stage, with 436 accepted results,
 63 failures after HTTP 429 retries and one `not_indexed`. The performance
 page shows this workload alongside the corpus reruns with 24,967 cache hits.

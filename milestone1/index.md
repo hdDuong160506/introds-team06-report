@@ -54,21 +54,14 @@ This milestone report includes:
 
 ## Data Sources and Reproducible Figures
 
-The team's December report, `M1_superultraFINAL.docx`, supplies the source-size
-estimates and the **3 December 2026** benchmark on 500 IDs. Semantic Scholar
-corpus results use the **23-24 November 2026** metrics and crawl-record CSVs
-from the [M1 Drive folder](https://drive.google.com/drive/folders/1mvBEsxER4aSZtKlflo4jcaH7stw5iQEJ).
-All 25,000 records were reconciled with their metrics. Validation counts also
-agree across the five ranges. Range 3 has a separate validation run identifier.
-Version accounting uses the supplied M2 counts and the per-version status files
-in two inspected arXiv checkpoints.
+The reference analysis reconciles 25,000 crawl records with the corresponding
+metrics and export validation counts across the five ranges. Version counts
+are reconciled using publication metadata, M2 exports, and per-version status
+files in two arXiv checkpoints.
 
-The arXiv crawler description follows
-[code revision 99299b8](https://github.com/tuandatedu/arXir_project/tree/99299b8cd1d071214133c8878b7a60b77ef853a5).
-The [Semantic Scholar chapter](semantic_scholar.md) documents the later export
-format. The 25,000-ID corpus, cache-heavy reference reruns and 500-ID benchmark
-each have their own measurements and workload.
+The analysis distinguishes measurements of the 25,000-ID corpus, cache-heavy
+reference reruns, and a 500-ID benchmark with empty caches. Each measurement
+specifies its counting units, cache conditions, and scope.
 
-Notebook code reads the [reported data and provenance](data/reported_results.json) and generates the
-charts, supporting tables, totals and ratios during book compilation. The
-analysis retains each stage's counting units, cache state and measurement scope.
+The notebooks generate charts, supporting tables, totals, and ratios from the
+[analysis data](data/reported_results.json) during book compilation.

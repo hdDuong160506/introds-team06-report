@@ -2,17 +2,14 @@
 
 ## Overview
 
-This section describes the arXiv crawler at
-[revision 99299b8](https://github.com/tuandatedu/arXir_project/tree/99299b8cd1d071214133c8878b7a60b77ef853a5),
-checked alongside Hieu and Dat's combined `M1_report.docx` on 15 November 2026.
-It collects publication metadata and the source of
-every identified version within the assigned ID ranges. Its outputs support
-Milestone 2 and the subsequent integration of reference metadata.
+The arXiv crawler collects publication metadata and attempts to retrieve the
+source of every identified version within the assigned ID ranges. Its outputs
+support Milestone 2 and the subsequent integration of reference metadata.
 
-The standalone entry point is `src/m1_crawling/run_arxiv_only.py`. It can run
-independently of reference collection. The description below follows the
-implemented functions in that revision. Document-reported results are presented in
-[Statistics](statistics.ipynb) and [Performance](performance.ipynb). The figures summarize the publication outcomes and stage timings reported in Hieu's technical document.
+The standalone entry point runs independently of reference collection.
+Publication outcomes and stage timings are presented in
+[Statistics](statistics.ipynb) and [Performance](performance.ipynb).
+See the [arXiv crawler entry point](https://github.com/tuandatedu/arXir_project/blob/main/src/m1_crawling/run_arxiv_only.py).
 
 ## Processing Pipeline
 
@@ -178,7 +175,7 @@ The extractor rejects unsafe relative paths, skips symbolic links and limits
 archive processing. The configured limits are:
 
 - Downloaded archive: **400 MiB**.
-- Individual extracted file: **64 MiB** in the reviewed revision.
+- Individual extracted file: **64 MiB** for the crawl described here.
 - Total extracted content per source archive: **120 MiB**.
 - Archive members examined: at most **5,000**.
 
@@ -209,7 +206,7 @@ Errors while consuming a streamed response can propagate to the publication
 handler and require a later recovery run; they are not necessarily retried
 within the same download attempt.
 
-The CLI defaults to four retries after the initial attempt. The supplied Colab
+The CLI defaults to four retries after the initial attempt. The Colab
 Fast Crawl wrapper overrides this with `--retries 0`; the example Recovery call
 uses one retry.
 
@@ -229,7 +226,7 @@ does not establish a strict single-active-connection condition. The separate
 ### Publication and version statuses
 
 Each version records `status`, `reason`, `archive_kind`, downloaded and retained
-bytes, file count, relative file paths and elapsed time. In the supplied code:
+bytes, file count, relative file paths and elapsed time. The status values are:
 
 - `ok`: at least one `.tex` or `.bib` file was extracted.
 - `no_tex`: PDF, empty content, no retained source files, or a source HTTP 404/410.
@@ -372,7 +369,7 @@ Recovery durations and the compressed checkpoint sizes for the five ranges.
 
 ### Complete diagnostic measurement window
 
-The December benchmark measures arXiv collection, Semantic Scholar reference
+The 500-ID benchmark measures arXiv collection, Semantic Scholar reference
 collection, export and validation on the first 100 IDs of each range.
 It reports 23,784 process-tree RSS samples at a nominal **0.5-second** interval
 and 2,337 disk samples at a nominal **5-second** interval. The disk scope is
@@ -390,7 +387,7 @@ cache-directory metrics.
 The implemented arXiv path uses Python, `requests` for HTTP and streaming,
 `xml.etree.ElementTree` for Atom XML, `tarfile`/`gzip`/`zipfile` for sources,
 `concurrent.futures`/`threading` for workers and scheduling, `hashlib` for
-checksums, and `psutil`/`time` for measurements. Google Colab runs the supplied
+checksums, and `psutil`/`time` for measurements. Google Colab runs the
 notebook and Google Drive stores persistent checkpoints.
 
 The crawler dependency file specifies `requests>=2.31,<3`, `psutil>=5.9,<8` and

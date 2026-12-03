@@ -2,7 +2,7 @@
 
 ## Overview
 
-The parser uses LaTeX structure to identify document components. It operates on each version separately, then passes the resulting trees to the publication-level standardization pipeline. The main implementation is in [`gather.py`, `hierarchy.py`, and `pipeline.py`](https://github.com/tuandatedu/arXir_project/tree/21240c2c4c5f9d682a9df937cc75ff19720817d6/src/m2_parsing).
+The parser uses LaTeX structure to identify document components. It operates on each version separately, then passes the resulting trees to the publication-level standardization pipeline. The main implementation is in [`gather.py`, `hierarchy.py`, and `pipeline.py`](https://github.com/tuandatedu/arXir_project/tree/main/src/m2_parsing).
 
 ## Root File Detection
 

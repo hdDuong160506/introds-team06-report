@@ -1,21 +1,11 @@
 {
-  "reviewed_on": "2026-12-03",
   "provenance": {
-    "arxiv": "M1_report.docx, combined Hieu/Dat technical report, reviewed 15 November 2026. Historical runtime and source-size measurements are document-reported. Version accounting is reconciled with supplied M2 metrics and per-version files in two inspected M1 checkpoints.",
-    "semantic_scholar": "Five matching 23-24 November CSV/metrics pairs, reconciled across 25,000 unique IDs. Per-range validation reports supply exported table counts. Range 3 validation was generated under a different run ID and agrees on row counts.",
-    "code": "arXiv implementation: revision 99299b8. Semantic Scholar exports/DOI handling: current code inspected at 9ec8f78. The benchmark source ZIP is identified separately in the team report.",
-    "environment": "Historical arXiv corpus: Colab CPU-only, multiple workers. Diagnostic benchmarks are separate, with the 3 December run using one worker, empty caches and an S2 key.",
-    "combined_document": {
-      "name": "M1_report.docx",
-      "sha256": "9ed4d624aaa079a5b835eb9a539d10b74696c13d0ad9421e92f079325cd49cd4"
-    },
-    "benchmark": "Numbers transcribed from Sections 6.1-6.3 of the combined document. Original benchmark JSON/series were not independently audited; figures below regenerate aggregate summaries, not a reconstructed time series.",
-    "benchmark_500_ids": "Team document M1_superultraFINAL.docx, 3 December 2026, Sections 6.1-6.3. Aggregate measurements transcribed from the document. No time-series samples inferred.",
-    "m1_source_folder": "https://drive.google.com/drive/folders/1mvBEsxER4aSZtKlflo4jcaH7stw5iQEJ",
-    "benchmark_document": {
-      "name": "M1_superultraFINAL.docx",
-      "sha256": "d61258aa5068ad6d7ed34c1529088e94c60a71650a24ce343471e5bbc31f6a5c"
-    }
+    "arxiv": "Aggregate runtime and source-size measurements. Version counts reconcile publication metadata, M2 metrics and per-version files in two M1 checkpoints.",
+    "semantic_scholar": "Five CSV and metrics pairs, reconciled across 25,000 unique IDs. Per-range validation reports provide table counts. The separate Range 3 validation agrees with the crawl totals.",
+    "code": "https://github.com/tuandatedu/arXir_project/tree/main/src/m1_crawling",
+    "environment": "The arXiv corpus runs use Colab CPU-only with multiple workers. The 500-ID benchmark uses one worker, empty caches and a Semantic Scholar API key.",
+    "benchmark": "Aggregate measurements support the benchmark figures. Original benchmark JSON and time-series samples were not independently audited.",
+    "benchmark_500_ids": "Aggregate measurements cover acquisition, export and validation."
   },
   "arxiv": {
     "reported_overall": {
@@ -677,7 +667,7 @@
         "peak_rss_mib": 220.85,
         "average_rss_mib": 191.21
       },
-      "source": "M1_superultraFINAL.docx, section 6.3, team-reported 20-ID pilot.",
+      "source": "Aggregate measurements from the 20-ID pilot.",
       "model": {
         "time_and_disk": "Linear scaling from the 500-ID sample.",
         "ram": "Linear fit against the log of ID count using the two reported samples."

@@ -2,7 +2,7 @@
 
 Milestone 2 transforms the LaTeX sources collected in Milestone 1 into a structured representation for each publication and its versions. The implementation gathers the files on the compilation path, constructs a document hierarchy, normalizes element content, and consolidates references and repeated elements across versions.
 
-The implementation described here is the `main` branch of the [group's code repository, pinned at commit `21240c2`](https://github.com/tuandatedu/arXir_project/tree/21240c2c4c5f9d682a9df937cc75ff19720817d6/src/m2_parsing). This branch includes the earlier hierarchy implementation and the subsequent standardization and output pipeline.
+The [M2 source code](https://github.com/tuandatedu/arXir_project/tree/main/src/m2_parsing) implements hierarchical parsing, standardization, and export.
 
 ## Processing workflow
 
@@ -15,7 +15,7 @@ The implementation described here is the `main` branch of the [group's code repo
 
 The [hierarchical parsing chapter](hierarchical_parsing.md) explains source gathering and tree construction. The [standardization chapter](standardization.md) explains cleanup, reference handling, deduplication, and the output schemas.
 
-The [statistics](statistics.ipynb) and [performance](performance.ipynb) chapters present the exported results of five runs covering 25,000 publication IDs. Their figures and tables are generated from reconciled per-range exports during book compilation. The team confirms that two operators used the same M2 codebase, with ranges 1-2 and 3-5 run separately. Original revision labels remain in the source metadata and are not used to infer different implementations.
+The [statistics](statistics.ipynb) and [performance](performance.ipynb) chapters present the exported results of five runs covering 25,000 publication IDs. Their figures and tables are generated from reconciled per-range exports during book compilation. All five ranges were processed independently using the same M2 implementation.
 
 ## Output and downstream use
 

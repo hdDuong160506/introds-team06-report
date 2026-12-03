@@ -162,15 +162,6 @@ def performance_analysis(data):
     analysis(f"The five measured range intervals sum to {wall:,.3f} seconds ({wall/3600:.3f} hours), or {wall/total(rows, 'n_publications'):.4f} seconds per input publication when weighted by input count. The largest reported range peak is {max(r['peak_rss_bytes'] for r in rows)/2**20:.1f} MiB. Current uncompressed outputs total {total(rows, 'output_bytes')/2**30:.3f} GiB.", 'These aggregates summarize independent full-range runs. Peak memory is the maximum of the reported peaks, rather than their sum.', 'The summed intervals do not measure one uninterrupted run across all ranges and exclude subsequent targeted retries. The ranges have different source workloads, so runtime differences do not isolate an optimization effect.')
 
 
-def show_sources(data):
-    lines = []
-    for row in data['ranges']:
-        files = [f for f in data['sources']['files'] if f['range'] == row['range']]
-        links = {f['name']: f['url'] for f in files}
-        lines.append(f"- Range {row['range']}: [metrics]({links['metrics_m2.json']}), [benchmark]({links['benchmark_summary.json']}), [retry report]({links['retry_report.json']}).")
-    display(Markdown('\n'.join(lines)))
-
-
 def source_audit_table(data):
     review = data['source_review']
     findings = review['failed_findings']
@@ -178,11 +169,11 @@ def source_audit_table(data):
         raise ValueError('Source audit does not account for the recorded failed versions')
     descriptions = {
         'm1_extraction_file_size_limit': 'M1 version records report an oversized TeX/BibTeX file; the retained source directory is absent.',
-        'publication_zip_error_no_version_source': 'The supplied publication checkpoint reports BadZipFile; the requested version source directory is absent.',
+        'publication_zip_error_no_version_source': 'The publication checkpoint reports BadZipFile; the requested version source directory is absent.',
         'html_saved_as_tex': 'The retained main.tex contains HTML rather than a LaTeX document.',
         'tex_without_documentclass': 'The retained TeX uses no documentclass declaration; the root detector does not accept it.',
     }
-    table(['Finding in supplied checkpoint', 'Recorded failed versions'], [[descriptions[key], count] for key, count in findings.items()])
+    table(['Checkpoint finding', 'Recorded failed versions'], [[descriptions[key], count] for key, count in findings.items()])
 
 
 def followup_audit_table(data):

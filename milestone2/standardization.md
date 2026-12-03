@@ -2,7 +2,7 @@
 
 ## Overview
 
-Standardization is performed before content-based element deduplication. Reference entries are consolidated at publication scope, citation keys are rewritten in the corresponding version trees, and element content is normalized before shared identifiers are assigned. The implementation is in [`cleanup.py`, `bibitem.py`, `dedup.py`, `tables.py`, and `pipeline.py`](https://github.com/tuandatedu/arXir_project/tree/21240c2c4c5f9d682a9df937cc75ff19720817d6/src/m2_parsing).
+Standardization is performed before content-based element deduplication. Reference entries are consolidated at publication scope, citation keys are rewritten in the corresponding version trees, and element content is normalized before shared identifiers are assigned. The implementation is in [`cleanup.py`, `bibitem.py`, `dedup.py`, `tables.py`, and `pipeline.py`](https://github.com/tuandatedu/arXir_project/tree/main/src/m2_parsing).
 
 ## LaTeX Cleaning
 
@@ -48,6 +48,6 @@ Each version receives a separate document-root identifier. An identifier is also
 | `hierarchy` | `arxiv_id`, `version`, `element_id`, `parent_id` |
 | `bibtex` | `arxiv_id`, `citation_key`, `entry_type`, `title`, `authors`, `year`, `doi`, `journal`, `url` |
 
-The row types are defined in [`src/common/schemas.py`](https://github.com/tuandatedu/arXir_project/blob/21240c2c4c5f9d682a9df937cc75ff19720817d6/src/common/schemas.py). `authors` is a list of strings and `year` is a nullable integer. Element identifiers use a publication prefix and a publication-local discriminant.
+The row types are defined in [`src/common/schemas.py`](https://github.com/tuandatedu/arXir_project/blob/main/src/common/schemas.py). `authors` is a list of strings and `year` is a nullable integer. Element identifiers use a publication prefix and a publication-local discriminant.
 
 `validate_m2_tables()` checks supported row types, unique element identifiers, unique bibliography keys within a publication, and references to existing nodes in the same publication. It also rejects self-edges. These checks establish selected structural constraints; they do not establish the accuracy of extracted text, the completeness of reference extraction, or the correctness of every deduplication decision.

@@ -58,15 +58,15 @@ def load_results():
         raise ValueError("Diagnostic S2 outcomes do not cover its inputs")
     benchmark = data["benchmark_500_ids"]
     if benchmark["batches"] * benchmark["batch_size"] != benchmark["input_ids"]:
-        raise ValueError("December benchmark batches do not cover its input window")
+        raise ValueError("500-ID benchmark batches do not cover its input window")
     if abs(sum(p["seconds"] for p in benchmark["phases"]) - benchmark["overall_seconds"]) > 0.02:
-        raise ValueError("December benchmark phase times disagree beyond rounding")
+        raise ValueError("500-ID benchmark phase times disagree beyond rounding")
     for stage, statuses in (
         ("arxiv", ("ok", "no_tex", "error")),
         ("semantic_scholar", ("ok", "failed", "not_indexed")),
     ):
         if sum(benchmark[stage][key] for key in statuses) != benchmark["input_ids"]:
-            raise ValueError(f"December benchmark {stage} outcomes do not cover its inputs")
+            raise ValueError(f"500-ID benchmark {stage} outcomes do not cover its inputs")
     return data
 
 
