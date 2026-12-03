@@ -49,7 +49,7 @@ Semantic Scholar indexing are different outcomes.
 
 ## API Requests and Returned Fields
 
-The export implementation follows
+The reference client and export logic are implemented in the
 [crawler source code](https://github.com/tuandatedu/arXir_project/tree/main/src/m1_crawling).
 
 The notebook constructs:

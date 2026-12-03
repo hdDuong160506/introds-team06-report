@@ -2,7 +2,6 @@
 import csv
 import json
 from pathlib import Path
-from IPython.display import Markdown, display
 from milestone1.reporting import COLORS, analysis, chart_style, finish_figure, integer, percent, table
 
 

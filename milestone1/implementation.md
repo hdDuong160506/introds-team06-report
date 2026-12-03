@@ -218,9 +218,8 @@ while the coordinator alone writes the batch-level outputs.
 The shared lock covers scheduling and counters, while each worker manages its
 own response stream. A minimum interval between request starts does not ensure
 that an earlier streamed response has closed before the next worker starts.
-The combined report identifies **five workers** in the historical corpus run,
-with 10/20-worker experiments on some Range 3 batches. That history therefore
-does not establish a strict single-active-connection condition. The separate
+The corpus run used **five workers**, with 10/20-worker experiments on some
+Range 3 batches. Workers could have requests in flight concurrently. The
 500-ID benchmark uses **one worker** with sequential requests.
 
 ### Publication and version statuses
