@@ -668,6 +668,20 @@
       "errors": 0,
       "warnings": 0
     },
-    "scope": "Active phase wall time summed across all five ranges. Includes delays and retries; excludes setup, downtime and packaging the benchmark. Disk covers sampled range-data directories on Drive, excluding telemetry and source-code files. The first 100 IDs in each range form a deterministic subset. No corpus-wide extrapolation."
+    "scope": "Active phase wall time summed across all five ranges. Includes delays and retries; excludes setup, downtime and packaging the benchmark. Disk covers sampled range-data directories on Drive, excluding telemetry and source-code files. The first 100 IDs in each range form a deterministic subset. The corpus-wide projection is reported separately from the sample measurements.",
+    "extrapolation": {
+      "target_ids": 25000,
+      "pilot": {
+        "input_ids": 20,
+        "seconds": 327.47,
+        "peak_rss_mib": 220.85,
+        "average_rss_mib": 191.21
+      },
+      "source": "M1_superultraFINAL.docx, section 6.3, team-reported 20-ID pilot.",
+      "model": {
+        "time_and_disk": "Linear scaling from the 500-ID sample.",
+        "ram": "Linear fit against the log of ID count using the two reported samples."
+      }
+    }
   }
 }
