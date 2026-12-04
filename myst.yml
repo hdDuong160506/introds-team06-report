@@ -1,7 +1,7 @@
 version: 1
 
 project:
-  title: "Introduction to Data Science: arXiv Project"
+  title: "arXiv Citation Pipeline: Group 06"
   toc:
     - file: index.md
 
