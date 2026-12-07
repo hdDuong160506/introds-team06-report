@@ -10,7 +10,7 @@ The parser uses LaTeX structure to identify document components. It operates on 
 
 The parser therefore does not assume that every publication uses a file named `main.tex`, and it does not concatenate all `.tex` files in the archive.
 
-Targeted checkpoint inspection found an ambiguity when the article title is defined in an included shared file: the heuristic selected a bundled style guide with its own title instead of the article root. An explicit-root local probe recovered the article tree. This case and the scope of the diagnostic are documented in [Statistics](statistics.ipynb).
+When a source bundle contains several plausible roots, the ranking considers the candidate's document structure and its include path. In the rerun, publication `2603.27478` selected `main.tex` and resolved its includes. The [case checks](statistics.ipynb) show the observed outcomes for selected sources.
 
 ## Multi-file Resolution
 
@@ -18,9 +18,9 @@ Targeted checkpoint inspection found an ambiguity when the article title is defi
 
 The traversal detects recursive include cycles. A repeated include can be expanded again when it is not part of the active recursion chain. The implementation also evaluates supported conditional constructs; unknown conditional macros are not treated as a complete simulation of LaTeX compilation.
 
-An unresolved source include is recorded in `missing_includes`. The available content can still be parsed, but the version is classified as `partial` rather than fully parsed.
+The resolver searches the including file's directory, the source root, and supported literal directories declared through `\input@path`. When an exact lookup fails, it can use an unambiguous case-insensitive match within the source bundle. It also ignores supported verbatim examples when following includes.
 
-The reviewed resolver searches the including file's directory and the source root. A targeted case declared an additional `content/` search directory through `\input@path`; files existed there but were not found by the default resolver. A local diagnostic using that literal declared path recovered the missing sections. Other inspected warnings arose from filename case mismatches or from input commands inside verbatim examples, command definitions, and unsupported conditional branches. The report retains the exported outcomes rather than treating every warning as confirmed article-content loss.
+A version with unresolved includes can still yield parsed nodes and receives a `partial` outcome. Diagnostics distinguish known support includes from inputs that may contain body content. Dynamic LaTeX commands and incomplete source archives can still leave unresolved files.
 
 ## Document Hierarchy
 
@@ -44,11 +44,11 @@ Figure and table internals are not interpreted as ordinary prose sentences. List
 
 | Outcome | Interpretation |
 | --- | --- |
-| Parsed | A nonempty version was processed without a recorded failure or unresolved include. |
+| Parsed | A nonempty version produced a tree with no unresolved include. Some parsed versions carry flags for content review. |
 | Partial | Available content was parsed, but a required include could not be resolved. |
-| Empty | M1 explicitly marked the version as having no TeX source; it contributes no parsed elements. |
-| Failed | Required sources or a document root were missing, or processing raised an exception. |
+| Empty | No usable M1 source was available, including missing version source directories. The version is recorded in coverage. |
+| Failed | Source files were present but had no resolvable document root, or parsing raised an exception. |
 
-These outcomes and their reasons are retained in the per-publication `coverage` records in `metrics_m2.json`. A missing source directory is not automatically reclassified as an expected empty M1 record.
+The per-publication `coverage` records in `metrics_m2.json` store the version outcomes and reasons for source diagnostics.
 
 The implementation is a rule-based source parser rather than a full LaTeX compiler. Dynamic include macros, unfamiliar document commands, ambiguous roots, and complex conditional compilation can affect the recovered content. A parsed status means that the implemented processing completed without a recorded problem; it is not a measurement of semantic accuracy or proof that every source construct was interpreted correctly.

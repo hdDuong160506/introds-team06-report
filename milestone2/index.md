@@ -15,7 +15,7 @@ The [M2 source code](https://github.com/tuandatedu/arXir_project/tree/main/src/m
 
 The [hierarchical parsing chapter](hierarchical_parsing.md) explains source gathering and tree construction. The [standardization chapter](standardization.md) explains cleanup, reference handling, deduplication, and the output schemas.
 
-The [statistics](statistics.ipynb) and [performance](performance.ipynb) chapters present the exported results of five runs covering 25,000 publication IDs. Their figures and tables are generated from reconciled per-range exports during book compilation. All five ranges were processed independently using the same M2 implementation.
+The [statistics](statistics.ipynb) and [performance](performance.ipynb) chapters present a full rebuild of 25,000 publications and 34,560 versions from M1 checkpoints. Each of the five ranges ran independently with the same implementation and no reused M2 batches. The book generates figures and tables from the per-range exports and resource samples during compilation.
 
 ## Output and downstream use
 

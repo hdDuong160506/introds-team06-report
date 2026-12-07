@@ -1,4 +1,4 @@
-"""Build M2 figures and derived commentary from reconciled Drive exports."""
+"""Build M2 figures and tables from the verified benchmark exports."""
 import csv
 import json
 from pathlib import Path
@@ -18,13 +18,12 @@ def load_results():
     for r in rows:
         if r['n_versions_total'] != sum(r[k] for k in ('n_versions_parsed', 'n_versions_empty', 'n_versions_partial', 'n_versions_failed')):
             raise ValueError('Version outcomes do not account for every version')
-        b = r['benchmark']
-        if r['end_to_end_sec'] != b['parser_wall_sec'] or r['peak_rss_bytes'] != b['peak_ram_bytes'] or r['output_bytes'] != b['tables_uncompressed_bytes']:
-            raise ValueError('Metrics and benchmark disagree')
-        if r['n_publications'] != b['n_publications'] or r['n_publications'] <= 0:
+        if not 0 < r['parser_wall_sec'] <= r['runner_wall_sec']:
+            raise ValueError('Invalid parser or runner interval')
+        if r['n_publications'] <= 0:
             raise ValueError('Invalid publication denominator')
-        if abs(b['avg_sec_per_publication'] - b['parser_wall_sec'] / r['n_publications']) > 1e-9:
-            raise ValueError('Average wall time is inconsistent')
+        if not r['qa_passed'] or r['hierarchy_edges_checked'] != r['n_hierarchy_edges']:
+            raise ValueError('Range validation did not cover the hierarchy output')
     with (folder / 'version_coverage.csv').open(encoding='utf-8', newline='') as stream:
         coverage = list(csv.DictReader(stream))
     if len(coverage) != total(rows, 'n_publications') or len({r['arxiv_id'] for r in coverage}) != len(coverage):
@@ -52,7 +51,7 @@ def coverage_chart(data):
     plt = chart_style()
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5), gridspec_kw={'width_ratios': [1.3, 1]})
     bottom = [0.0] * len(rows)
-    for key, name, color in [('n_versions_parsed', 'Parsed', COLORS['blue']), ('n_versions_empty', 'Empty from M1', COLORS['gray']), ('n_versions_partial', 'Partial', COLORS['orange']), ('n_versions_failed', 'Failed', COLORS['red'])]:
+    for key, name, color in [('n_versions_parsed', 'Parsed', COLORS['blue']), ('n_versions_empty', 'No usable source', COLORS['gray']), ('n_versions_partial', 'Partial', COLORS['orange']), ('n_versions_failed', 'Failed', COLORS['red'])]:
         heights = [100 * r[key] / r['n_versions_total'] for r in rows]
         axes[0].bar(labels(rows), heights, bottom=bottom, label=name, color=color)
         bottom = [a + b for a, b in zip(bottom, heights)]
@@ -82,7 +81,11 @@ def statistics_analysis(data):
     rows = data['ranges']
     n = total(rows, 'n_versions_total')
     publications = total(rows, 'n_publications')
-    analysis(f"The exports account for {n:,} versions of {publications:,} distinct publications: {total(rows, 'n_versions_parsed'):,} parsed, {total(rows, 'n_versions_empty'):,} empty, {total(rows, 'n_versions_partial'):,} partial, and {total(rows, 'n_versions_failed'):,} failed. Parsed versions represent {percent(total(rows, 'n_versions_parsed'), n)} of all recorded versions.", f"An average publication has {n / publications:.3f} recorded versions. {total(rows, 'publications_without_recorded_failed_or_partial'):,} publications have no recorded failed or partial version; that category can include expected empty M1 versions.", 'These are recorded processing outcomes, not an estimate of semantic extraction accuracy. Partial/failed reasons remain separate from expected no-TeX records.')
+    needs_review = sum(r['detailed_statuses'].get('PARSED_NEEDS_REVIEW', 0) for r in rows)
+    analysis(
+        f"The exports account for {n:,} versions of {publications:,} distinct publications. Parsed versions represent {percent(total(rows, 'n_versions_parsed'), n)} of the recorded versions, including {needs_review:,} versions marked as parsed with a review flag.",
+        f"An average publication has {n / publications:.3f} recorded versions. The parsed rate measures processing coverage. Review flags identify content that may need closer inspection.",
+    )
 
 
 def versions_chart(data):
@@ -126,57 +129,135 @@ def reduction_analysis(data):
 
 def performance_table(data):
     rows = data['ranges']
-    output = [[f"Range {r['range']}", f"{r['end_to_end_sec']:,.3f}", f"{r['end_to_end_sec']/r['n_publications']:.4f}", f"{r['peak_rss_bytes']/2**20:.1f}", f"{r['output_bytes']/2**30:.3f}"] for r in rows]
-    table(['Range', 'Parser wall time (s)', 'Wall time/publication (s)', 'Peak RAM (MiB)', 'Current tables (GiB)'], output)
+    output = [[
+        f"Range {r['range']}", f"{r['parser_wall_sec']:,.3f}", f"{r['parser_wall_sec']/r['n_publications']:.4f}",
+        f"{r['runner_wall_sec']:,.3f}", f"{r['peak_tree_rss_bytes']/2**20:.2f}", f"{r['saved_output_bytes']/2**20:.2f}",
+    ] for r in rows]
+    table(['Range', 'Parser time (s)', 'Parser time / paper (s)', 'Runner time (s)',
+           'Peak tree RSS (MiB)', 'Saved output (MiB)'], output)
 
 
 def runtime_chart(data):
     rows = data['ranges']
     plt = chart_style()
     fig, ax = plt.subplots(figsize=(9, 4))
-    bars = ax.bar(labels(rows), [r['end_to_end_sec']/60 for r in rows], color=COLORS['blue'], width=0.6)
-    annotate(ax, bars, lambda n: f'{n:.2f} min')
-    ax.set(ylabel='Parser wall time (minutes)', title='Full-range parser runtime: 5,000 publications per range')
+    positions = list(range(len(rows)))
+    for offset, key, name, color in [
+        (-.18, 'parser_wall_sec', 'Parser', COLORS['blue']),
+        (.18, 'runner_wall_sec', 'Runner', COLORS['teal']),
+    ]:
+        bars = ax.bar([x + offset for x in positions], [r[key]/60 for r in rows], .34, label=name, color=color)
+        annotate(ax, bars, lambda n: f'{n:.1f}', size=9)
+    ax.set(xticks=positions, xticklabels=labels(rows), ylabel='Wall time (minutes)', title='Wall time for 5,000 publications per range')
+    ax.legend(frameon=False)
     ax.grid(axis='y', alpha=0.2)
     fig.tight_layout()
-    finish_figure(fig, 'm2-performance-runtime', 'Original full-range parser wall time for the five independently measured ranges.')
+    finish_figure(fig, 'm2-performance-runtime', 'Parser and runner wall times for the five independent ranges.')
 
 
 def resources_chart(data):
     rows = data['ranges']
     plt = chart_style()
     fig, axes = plt.subplots(1, 2, figsize=(11, 4))
-    for ax, key, divisor, unit, title, fmt in [(axes[0], 'peak_rss_bytes', 2**20, 'Reported peak RAM (MiB)', 'Original full-range peak RAM', lambda n: f'{n:.1f}'), (axes[1], 'output_bytes', 2**30, 'Current tables (GiB)', 'Current uncompressed output size', lambda n: f'{n:.3f}')]:
-        bars = ax.bar(labels(rows), [r[key]/divisor for r in rows], color=COLORS['blue'], width=0.6)
-        annotate(ax, bars, fmt)
+    for ax, key, unit, title in [
+        (axes[0], 'peak_tree_rss_bytes', 'Tree RSS (MiB)', 'Sampled peak process-tree RAM'),
+        (axes[1], 'saved_output_bytes', 'Saved output (MiB)', 'Final saved output directories'),
+    ]:
+        bars = ax.bar(labels(rows), [r[key]/2**20 for r in rows], color=COLORS['blue'], width=0.6)
+        annotate(ax, bars, lambda n: f'{n:.1f}')
         ax.set(ylabel=unit, title=title)
         ax.grid(axis='y', alpha=0.2)
     fig.tight_layout()
-    finish_figure(fig, 'm2-performance-resources', 'Reported original-run peak RAM and current three-table output sizes by range; output sizes include retry merges for ranges 1-2.')
+    finish_figure(fig, 'm2-performance-resources', 'Sampled process-tree RAM peaks and final saved output sizes by range.')
+
+
+def ram_trace_chart(data):
+    folder = Path(__file__).parent / 'data'
+    with (folder / 'ram_samples.csv').open(encoding='utf-8', newline='') as stream:
+        samples = list(csv.DictReader(stream))
+    plt = chart_style()
+    fig, axes = plt.subplots(3, 2, figsize=(10, 7.2), sharex=True, sharey=True, layout='constrained')
+    for ax, row in zip(axes.flat, data['ranges']):
+        points = [p for p in samples if int(p['range']) == row['range']]
+        elapsed = [float(p['elapsed_sec'])/60 for p in points]
+        rss = [int(p['rss_bytes']) for p in points]
+        if len(rss) != row['rss_samples'] or max(rss) != row['peak_tree_rss_bytes'] or sum(rss) != row['sum_sampled_rss_bytes']:
+            raise ValueError('RSS samples do not match the recorded range summary')
+        ax.plot(elapsed, [value/2**20 for value in rss], color=COLORS['blue'], linewidth=1)
+        ax.set(title=f"Range {row['range']}", ylim=(0, 500))
+        ax.tick_params(labelbottom=True)
+        ax.grid(axis='y', alpha=.2)
+    axes.flat[-1].set_visible(False)
+    fig.supxlabel('Runner elapsed time (minutes)')
+    fig.supylabel('Process-tree RSS (MiB)')
+    finish_figure(fig, 'm2-performance-ram-traces', 'Process-tree RSS over runner time on a shared scale for the five ranges.')
 
 
 def performance_analysis(data):
     rows = data['ranges']
-    wall = total(rows, 'end_to_end_sec')
-    analysis(f"The five measured range intervals sum to {wall:,.3f} seconds ({wall/3600:.3f} hours), or {wall/total(rows, 'n_publications'):.4f} seconds per input publication when weighted by input count. The largest reported range peak is {max(r['peak_rss_bytes'] for r in rows)/2**20:.1f} MiB. Current uncompressed outputs total {total(rows, 'output_bytes')/2**30:.3f} GiB.", 'These aggregates summarize independent full-range runs. Peak memory is the maximum of the reported peaks, rather than their sum.', 'The summed intervals do not measure one uninterrupted run across all ranges and exclude subsequent targeted retries. The ranges have different source workloads, so runtime differences do not isolate an optimization effect.')
+    parser = total(rows, 'parser_wall_sec')
+    runner = total(rows, 'runner_wall_sec')
+    papers = total(rows, 'n_publications')
+    analysis(
+        f"Parser wall time sums to {parser:,.3f} seconds ({parser/3600:.3f} hours), or {parser/papers:.4f} seconds per input publication. Runner wall time sums to {runner:,.3f} seconds ({runner/3600:.3f} hours), or {runner/papers:.4f} seconds per input publication.",
+        'Each total adds five separately measured intervals for the same stage. Range workloads differ in source size and structure.',
+    )
 
 
-def source_audit_table(data):
-    review = data['source_review']
-    findings = review['failed_findings']
-    if sum(findings.values()) != total(data['ranges'], 'n_versions_failed'):
-        raise ValueError('Source audit does not account for the recorded failed versions')
+def resource_analysis(data):
+    rows = data['ranges']
+    peak = max(r['peak_tree_rss_bytes'] for r in rows) / 2**20
+    avg = total(rows, 'sum_sampled_rss_bytes') / total(rows, 'rss_samples') / 2**20
+    analysis(
+        f"The largest sampled process-tree RSS is {peak:.2f} MiB. Mean RSS across {total(rows, 'rss_samples'):,} samples is {avg:.2f} MiB.",
+        f"Final saved directories total {total(rows, 'saved_output_bytes')/2**30:.3f} GiB. ZIP bundles total {total(rows, 'zip_bytes')/2**30:.3f} GiB, and the three uncompressed tables total {total(rows, 'output_bytes')/2**30:.3f} GiB.",
+        'The directory and ZIP totals describe separate storage representations of the outputs. RSS is sampled during the runner interval and may miss brief peaks.',
+    )
+
+
+def issue_table(data):
     descriptions = {
-        'm1_extraction_file_size_limit': 'M1 version records report an oversized TeX/BibTeX file; the retained source directory is absent.',
-        'publication_zip_error_no_version_source': 'The publication checkpoint reports BadZipFile; the requested version source directory is absent.',
-        'html_saved_as_tex': 'The retained main.tex contains HTML rather than a LaTeX document.',
-        'tex_without_documentclass': 'The retained TeX uses no documentclass declaration; the root detector does not accept it.',
+        'html_saved_as_tex': 'Checkpoint main.tex contained HTML',
+        'tex_without_documentclass': 'Checkpoint TeX had no documentclass declaration',
     }
-    table(['Checkpoint finding', 'Recorded failed versions'], [[descriptions[key], count] for key, count in findings.items()])
+    table(['Publication', 'Version', 'Checkpoint finding'], [
+        [r['arxiv_id'], r['version'], descriptions[r['checkpoint_finding']]]
+        for r in data['unparseable_versions']
+    ])
 
 
-def followup_audit_table(data):
-    followup = data['source_review']['follow_up']
-    if len(followup['cases']) != followup['scope']['publications']:
-        raise ValueError('Follow-up scope does not match case records')
-    table(['Publication', 'Inspected versions', 'Finding', 'Evidence and scope'], [[r['arxiv_id'], ', '.join(map(str, r['versions'])), r['finding'], r['evidence']] for r in followup['cases']])
+def transition_analysis(data):
+    changes = data['outcome_transitions']
+    analysis(
+        f"The same publication and version IDs were present in both exports. Of the previously partial versions, {changes['partial_to_parsed']} became parsed, while {changes['parsed_to_partial']} previously parsed versions became partial.",
+        f"The rerun classified {changes['failed_to_empty']} previously failed versions as having no usable M1 source. Their source directories were still absent.",
+    )
+
+
+def include_cases_table(data):
+    table(['Publication', 'Inspected versions', 'Earlier observation', 'Rerun result'], [
+        [r['arxiv_id'], ', '.join(map(str, r['versions'])), r['earlier_finding'], r['rerun_result']]
+        for r in data['checked_include_cases']
+    ])
+
+
+def quality_table(data):
+    rows = data['ranges']
+    reasons = data['review_reasons']
+    categories = {
+        'bibliography_metadata_review': 'Bibliography metadata',
+        'unresolved_citation_keys': 'Unresolved citation keys',
+        'unrepresented_headings': 'Unrepresented source headings',
+        'missing_includes': 'Unresolved includes',
+        'root_coverage_review': 'Root coverage',
+        'very_short_source': 'Very short source',
+    }
+    ordered = sorted(reasons, key=reasons.get, reverse=True)
+    table(['Review flag', 'Counting unit', 'Count'], [
+        [categories[key], 'Publication' if key == 'unresolved_citation_keys' else 'Version', integer(reasons[key])]
+        for key in ordered
+    ])
+    analysis(
+        f"All {len(rows)} ranges passed structural validation, with {total(rows, 'hierarchy_edges_checked'):,} hierarchy edges checked. The content audit produced {total(rows, 'semantic_review_count'):,} review records.",
+        'Citation-key flags are counted once per publication. Other flags are counted per version. A record can carry several flags, so the reason counts can overlap.',
+    )

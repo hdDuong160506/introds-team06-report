@@ -1,402 +1,178 @@
 {
-  "sources": {
-    "folders": [
-      "https://drive.google.com/drive/folders/1jdBRRHau-R0kRkT54d18k5VYgb4ABeno",
-      "https://drive.google.com/drive/folders/1y1A8cjSnAu-FSPqaIDS8HDYhHx63_zkb"
-    ],
-    "retrieved_date": "2026-11-13",
-    "files": [
-      {
-        "url": "https://drive.google.com/file/d/1Cti_lQ0FvM-W8aMXDvLxxAruFelslzVV/view",
-        "name": "metrics_m2.json",
-        "bytes": 2273060,
-        "sha256": "d4cc7614d35222a565c7e8cfb011331c70fe3234bc8be97b1895ebe792168522",
-        "fetched_at_utc": "2026-11-13T04:00:25.172565+00:00",
-        "range": 1
-      },
-      {
-        "url": "https://drive.google.com/file/d/13UWhlghIwpDgImvY04nch7n31OqL_j1a/view",
-        "name": "benchmark_summary.json",
-        "bytes": 637,
-        "sha256": "37f71b5398c4f713b4a02a87e7021b8561b94e523e149e6393858aedf4cc0213",
-        "fetched_at_utc": "2026-11-13T04:00:24.870851+00:00",
-        "range": 1
-      },
-      {
-        "url": "https://drive.google.com/file/d/1e1zuOjGr03f1lEpO5i2za4bpX8Ykn9Bz/view",
-        "name": "retry_report.json",
-        "bytes": 1219,
-        "sha256": "2ed260d77883ab8d57a1e3656bd1eb6a323282421649273bfd3210c2bd5f562a",
-        "fetched_at_utc": "2026-11-13T04:00:24.970495+00:00",
-        "range": 1
-      },
-      {
-        "url": "https://drive.google.com/file/d/1IRt8EBTNhEUMUdWoQGR5fx3KJqj44feA/view",
-        "name": "retry_errors.csv",
-        "bytes": 9162,
-        "sha256": "7ac08cae92aca1a4bea659577c2fbdc9ddfbefb901616b9cbac1344d750d552a",
-        "fetched_at_utc": "2026-11-13T04:00:25.318530+00:00",
-        "range": 1
-      },
-      {
-        "url": "https://drive.google.com/file/d/1QOJqaoYEI3nrySk9z99xCwsluaj3z_63/view",
-        "name": "metrics_m2.json",
-        "bytes": 2303670,
-        "sha256": "89c2ecf1aa9adac91f48795ccdc8b6598124c804a3766d019f8f9869338abf05",
-        "fetched_at_utc": "2026-11-13T04:00:27.242722+00:00",
-        "range": 2
-      },
-      {
-        "url": "https://drive.google.com/file/d/1085Req4F4J7x84vII86HAvbtfNTCUTsK/view",
-        "name": "benchmark_summary.json",
-        "bytes": 637,
-        "sha256": "aa4d529c4eb5310dfd4318cd438b773e5bf5176b4f8f94cf6d8c27ab42dbe225",
-        "fetched_at_utc": "2026-11-13T04:00:26.851931+00:00",
-        "range": 2
-      },
-      {
-        "url": "https://drive.google.com/file/d/1oPoSy9VwzDasis0zzwpRo0y22vSgu0Lh/view",
-        "name": "retry_report.json",
-        "bytes": 3451,
-        "sha256": "17be60160c8b78fe437372bb3d93f241a20398e2e8e2101b7eba107feb64a63f",
-        "fetched_at_utc": "2026-11-13T04:00:27.159461+00:00",
-        "range": 2
-      },
-      {
-        "url": "https://drive.google.com/file/d/1JWrxfd4ibjWdYhILgCsJv_q2o_6xzTby/view",
-        "name": "retry_errors.csv",
-        "bytes": 13610,
-        "sha256": "69fdf017b111d4731b3a0619d586e46c4f4f5fc83a24629cd0bb90d3cfdef5c2",
-        "fetched_at_utc": "2026-11-13T04:00:26.995336+00:00",
-        "range": 2
-      },
-      {
-        "url": "https://drive.google.com/file/d/1DRwWfcIrwo9pCzQW-yd5ZLWBZcX0-HAz/view",
-        "name": "metrics_m2.json",
-        "bytes": 2310000,
-        "sha256": "fe5c17791fbd1cc01b0d82ba60ce5b25b25beff0d67da4e0b2d7c13d33b84abd",
-        "fetched_at_utc": "2026-11-13T04:00:29.137726+00:00",
-        "range": 3
-      },
-      {
-        "url": "https://drive.google.com/file/d/1Z22dRsQB4VpthB9J6OneE6xsgeS7vN4G/view",
-        "name": "benchmark_summary.json",
-        "bytes": 496,
-        "sha256": "bbfac3823f248017381c3eda7d3691457d0cf70b9c701d425038f0d685db648d",
-        "fetched_at_utc": "2026-11-13T04:00:28.767851+00:00",
-        "range": 3
-      },
-      {
-        "url": "https://drive.google.com/file/d/1m4Ef9KluO1bvrZYg8SQANol-SdJcJsaN/view",
-        "name": "retry_report.json",
-        "bytes": 944,
-        "sha256": "91e3eb3af70d0b8af85c850acd364141e60fd950fe08868e8acb918ca5fc838b",
-        "fetched_at_utc": "2026-11-13T04:00:29.085415+00:00",
-        "range": 3
-      },
-      {
-        "url": "https://drive.google.com/file/d/14N_YmaxW7aigzi1sMhj9-no5MgztsWw0/view",
-        "name": "retry_errors.csv",
-        "bytes": 14718,
-        "sha256": "a4913a382473eb3112983e7f4b62f17ea2e0f785d349321674bd462932289cf6",
-        "fetched_at_utc": "2026-11-13T04:00:29.314709+00:00",
-        "range": 3
-      },
-      {
-        "url": "https://drive.google.com/file/d/1fOlDro74_o0uQXt2Su14EEFIiKEB3pg3/view",
-        "name": "metrics_m2.json",
-        "bytes": 2305162,
-        "sha256": "4b0bd120677763b787f31d3432332b3059d2faf9f24d210e5e3cf7406238b175",
-        "fetched_at_utc": "2026-11-13T04:00:31.594623+00:00",
-        "range": 4
-      },
-      {
-        "url": "https://drive.google.com/file/d/1fwgMmAhK4fC6S7wbl_O6JsgwGZr1tHbB/view",
-        "name": "benchmark_summary.json",
-        "bytes": 496,
-        "sha256": "373d65eab2d64931c0b06380d81f7189095cb20b8f9b3018634eda14fba70fcf",
-        "fetched_at_utc": "2026-11-13T04:00:30.501709+00:00",
-        "range": 4
-      },
-      {
-        "url": "https://drive.google.com/file/d/1P0IsApSUf7sk7MZHQZvqNTdW6U5vcxxO/view",
-        "name": "retry_report.json",
-        "bytes": 926,
-        "sha256": "5a7f7667f54b51cfcf80fe26434bbc12d868e68418886d9714f1c2d4744c3ced",
-        "fetched_at_utc": "2026-11-13T04:00:31.177276+00:00",
-        "range": 4
-      },
-      {
-        "url": "https://drive.google.com/file/d/1xhuEWYzOgmDr3Lfx4GTiru-Gt2Mdz-EX/view",
-        "name": "retry_errors.csv",
-        "bytes": 12133,
-        "sha256": "07279f75cde6a0bd242245a97d9e28e6bc51e7de8ec55e24c287d0601793570f",
-        "fetched_at_utc": "2026-11-13T04:00:30.996490+00:00",
-        "range": 4
-      },
-      {
-        "url": "https://drive.google.com/file/d/1C3PAeifMQXg-CWNfkrdj8dk2--C808fa/view",
-        "name": "metrics_m2.json",
-        "bytes": 2309814,
-        "sha256": "0484080185d6821db5e65c436848f417110ab33795275965577a223192f99a7a",
-        "fetched_at_utc": "2026-11-13T04:00:33.375443+00:00",
-        "range": 5
-      },
-      {
-        "url": "https://drive.google.com/file/d/1dil-rAEIGXVA3lH4r2g7CHQSsnRIhBCE/view",
-        "name": "benchmark_summary.json",
-        "bytes": 496,
-        "sha256": "4c7da5ba037898d2754b1c87047e1d2210adf3db53fe3ff5da9ca30bb2a9c716",
-        "fetched_at_utc": "2026-11-13T04:00:32.884045+00:00",
-        "range": 5
-      },
-      {
-        "url": "https://drive.google.com/file/d/1wCn_Gzhip14zo8MAnDFELLWCMPUgi6S7/view",
-        "name": "retry_report.json",
-        "bytes": 944,
-        "sha256": "b4e0ccbf77e0643259a869c89c51aa67888314b84272393fd8b1804436e9ff3a",
-        "fetched_at_utc": "2026-11-13T04:00:33.369997+00:00",
-        "range": 5
-      },
-      {
-        "url": "https://drive.google.com/file/d/10ENPREX47pcpb8XdFh6ezeKz47dgmJdy/view",
-        "name": "retry_errors.csv",
-        "bytes": 12032,
-        "sha256": "4d7cd84d839dc3ebc5ac0d971b219d4d52370701669da873d91649d8c9fe3778",
-        "fetched_at_utc": "2026-11-13T04:00:32.840934+00:00",
-        "range": 5
-      }
-    ]
+  "benchmark_conditions": {
+    "workers": 2,
+    "logical_cpus": 2,
+    "ram_sample_interval_sec": 1.0,
+    "reused_batches": 0
   },
   "ranges": [
     {
       "n_publications": 5000,
       "n_versions_total": 5808,
-      "n_versions_parsed": 5567,
-      "n_versions_empty": 188,
-      "n_versions_failed": 5,
-      "n_versions_partial": 48,
-      "n_elements_before_dedup": 4404737,
-      "n_elements_after_dedup": 3840483,
-      "n_bib_before": 201210,
-      "n_bib_after": 173685,
-      "n_hierarchy_edges": 4399109,
-      "output_bytes": 1683077868,
-      "duration_sec": 4322.699,
-      "avg_publication_sec": 0.865,
-      "peak_worker_rss_bytes": 123228160,
-      "peak_rss_bytes": 265605120,
-      "version_success_rate": 0.9585055096418733,
-      "normalized": true,
-      "batch_count": 100,
-      "reused_batches": 0,
-      "pipeline_revision": 4,
-      "end_to_end_sec": 2202.488,
+      "n_versions_parsed": 5590,
+      "n_versions_empty": 193,
+      "n_versions_partial": 25,
+      "n_versions_failed": 0,
+      "n_elements_before_dedup": 4522030,
+      "n_elements_after_dedup": 3857819,
+      "n_bib_before": 202508,
+      "n_bib_after": 175051,
+      "n_hierarchy_edges": 4473087,
+      "output_bytes": 1690194394,
       "range": 1,
-      "benchmark": {
-        "range": "range_1",
-        "colab_hardware": "CPU-only",
-        "workers": 2,
-        "n_publications": 5000,
-        "n_versions_total": 5808,
-        "n_versions_parsed": 5567,
-        "n_versions_empty": 188,
-        "n_versions_partial": 48,
-        "n_versions_failed": 5,
-        "parser_wall_sec": 2202.488,
-        "avg_sec_per_publication": 0.4404976,
-        "peak_ram_bytes": 265605120,
-        "tables_uncompressed_bytes": 1683077868,
-        "tables_zip_bytes": 258355964,
-        "reused_batches": 0,
-        "run_utc": "2026-11-06T08:56:39.745658+00:00",
-        "retry_merge_count": 1,
-        "runtime_note": "parser_wall_sec is the ORIGINAL full-range runtime; it excludes later targeted retry/merge operations."
-      },
-      "retry_merged_publications": 2,
-      "publications_without_recorded_failed_or_partial": 4951
+      "parser_wall_sec": 2109.355,
+      "runner_wall_sec": 2823.585981485,
+      "peak_tree_rss_bytes": 460111872,
+      "sum_sampled_rss_bytes": 832675475456,
+      "rss_samples": 2753,
+      "saved_output_bytes": 275270446,
+      "zip_bytes": 261042396,
+      "archives_verified": 100,
+      "semantic_review_count": 1662,
+      "hierarchy_edges_checked": 4473087,
+      "qa_passed": true,
+      "detailed_statuses": {
+        "PARSED": 3878,
+        "PARSED_NEEDS_REVIEW": 1712,
+        "REVIEW_MISSING_INCLUDE": 13,
+        "PARSED_WITH_SUPPORT_INCLUDE_WARNING": 12,
+        "SKIP_NO_LATEX": 193
+      }
     },
     {
       "n_publications": 5000,
       "n_versions_total": 7002,
-      "n_versions_parsed": 6551,
-      "n_versions_empty": 374,
-      "n_versions_failed": 6,
-      "n_versions_partial": 71,
-      "n_elements_before_dedup": 3917626,
-      "n_elements_after_dedup": 3018685,
-      "n_bib_before": 264747,
-      "n_bib_after": 192739,
-      "n_hierarchy_edges": 3910934,
-      "output_bytes": 1464427428,
-      "duration_sec": 4244.906,
-      "avg_publication_sec": 0.849,
-      "peak_worker_rss_bytes": 117772288,
-      "peak_rss_bytes": 254889984,
-      "version_success_rate": 0.9355898314767209,
-      "normalized": true,
-      "batch_count": 100,
-      "reused_batches": 0,
-      "pipeline_revision": 4,
-      "end_to_end_sec": 2164.919,
+      "n_versions_parsed": 6582,
+      "n_versions_empty": 380,
+      "n_versions_partial": 40,
+      "n_versions_failed": 0,
+      "n_elements_before_dedup": 4024912,
+      "n_elements_after_dedup": 3031440,
+      "n_bib_before": 265120,
+      "n_bib_after": 193654,
+      "n_hierarchy_edges": 3969922,
+      "output_bytes": 1467457901,
       "range": 2,
-      "benchmark": {
-        "range": "range_2",
-        "colab_hardware": "CPU-only",
-        "workers": 2,
-        "n_publications": 5000,
-        "n_versions_total": 7002,
-        "n_versions_parsed": 6551,
-        "n_versions_empty": 374,
-        "n_versions_partial": 71,
-        "n_versions_failed": 6,
-        "parser_wall_sec": 2164.919,
-        "avg_sec_per_publication": 0.4329838,
-        "peak_ram_bytes": 254889984,
-        "tables_uncompressed_bytes": 1464427428,
-        "tables_zip_bytes": 226309566,
-        "reused_batches": 0,
-        "run_utc": "2026-11-06T09:43:50.137630+00:00",
-        "retry_merge_count": 1,
-        "runtime_note": "parser_wall_sec is the ORIGINAL full-range runtime; it excludes later targeted retry/merge operations."
-      },
-      "retry_merged_publications": 8,
-      "publications_without_recorded_failed_or_partial": 4941
+      "parser_wall_sec": 2118.827,
+      "runner_wall_sec": 2766.31884468,
+      "peak_tree_rss_bytes": 427479040,
+      "sum_sampled_rss_bytes": 790030385152,
+      "rss_samples": 2684,
+      "saved_output_bytes": 245686416,
+      "zip_bytes": 228058034,
+      "archives_verified": 100,
+      "semantic_review_count": 1834,
+      "hierarchy_edges_checked": 3969922,
+      "qa_passed": true,
+      "detailed_statuses": {
+        "PARSED": 4536,
+        "PARSED_NEEDS_REVIEW": 2046,
+        "SKIP_NO_LATEX": 380,
+        "REVIEW_MISSING_INCLUDE": 20,
+        "PARSED_WITH_SUPPORT_INCLUDE_WARNING": 20
+      }
     },
     {
       "n_publications": 5000,
       "n_versions_total": 7244,
-      "n_versions_parsed": 6807,
-      "n_versions_empty": 358,
-      "n_versions_failed": 5,
-      "n_versions_partial": 74,
-      "n_elements_before_dedup": 4140268,
-      "n_elements_after_dedup": 3029984,
-      "n_bib_before": 271663,
-      "n_bib_after": 193769,
-      "n_hierarchy_edges": 4088610,
-      "output_bytes": 1495636925,
-      "duration_sec": 4522.238,
-      "avg_publication_sec": 0.904,
-      "peak_worker_rss_bytes": 90583040,
-      "peak_rss_bytes": 201785344,
-      "version_success_rate": 0.9396742131419106,
-      "normalized": true,
-      "batch_count": 100,
-      "reused_batches": 0,
-      "pipeline_revision": 5,
-      "end_to_end_sec": 2307.171,
+      "n_versions_parsed": 6826,
+      "n_versions_empty": 362,
+      "n_versions_partial": 55,
+      "n_versions_failed": 1,
+      "n_elements_before_dedup": 4254628,
+      "n_elements_after_dedup": 3110504,
+      "n_bib_before": 272656,
+      "n_bib_after": 194656,
+      "n_hierarchy_edges": 4200850,
+      "output_bytes": 1509186612,
       "range": 3,
-      "benchmark": {
-        "range": "range_3",
-        "colab_hardware": "CPU-only",
-        "workers": 2,
-        "n_publications": 5000,
-        "n_versions_total": 7244,
-        "n_versions_parsed": 6807,
-        "n_versions_empty": 358,
-        "n_versions_partial": 74,
-        "n_versions_failed": 5,
-        "parser_wall_sec": 2307.171,
-        "avg_sec_per_publication": 0.46143419999999996,
-        "peak_ram_bytes": 201785344,
-        "tables_uncompressed_bytes": 1495636925,
-        "tables_zip_bytes": 202176038,
-        "reused_batches": 0,
-        "run_utc": "2026-11-09T09:38:04.604182+00:00"
-      },
-      "retry_merged_publications": 0,
-      "publications_without_recorded_failed_or_partial": 4943
+      "parser_wall_sec": 2213.941,
+      "runner_wall_sec": 3035.511041216,
+      "peak_tree_rss_bytes": 388935680,
+      "sum_sampled_rss_bytes": 813015146496,
+      "rss_samples": 2949,
+      "saved_output_bytes": 250947099,
+      "zip_bytes": 232430800,
+      "archives_verified": 100,
+      "semantic_review_count": 1969,
+      "hierarchy_edges_checked": 4200850,
+      "qa_passed": true,
+      "detailed_statuses": {
+        "PARSED": 4596,
+        "REVIEW_MISSING_INCLUDE": 38,
+        "PARSED_NEEDS_REVIEW": 2230,
+        "SKIP_NO_LATEX": 362,
+        "PARSED_WITH_SUPPORT_INCLUDE_WARNING": 17,
+        "REVIEW_UNPARSEABLE_SOURCE": 1
+      }
     },
     {
       "n_publications": 5000,
       "n_versions_total": 7147,
-      "n_versions_parsed": 6689,
-      "n_versions_empty": 402,
-      "n_versions_failed": 5,
-      "n_versions_partial": 51,
-      "n_elements_before_dedup": 4028835,
-      "n_elements_after_dedup": 2982355,
-      "n_bib_before": 271757,
-      "n_bib_after": 193165,
-      "n_hierarchy_edges": 3982528,
-      "output_bytes": 1466548370,
-      "duration_sec": 4391.662,
-      "avg_publication_sec": 0.878,
-      "peak_worker_rss_bytes": 91938816,
-      "peak_rss_bytes": 219119616,
-      "version_success_rate": 0.9359171680425353,
-      "normalized": true,
-      "batch_count": 100,
-      "reused_batches": 0,
-      "pipeline_revision": 5,
-      "end_to_end_sec": 2238.805,
+      "n_versions_parsed": 6718,
+      "n_versions_empty": 406,
+      "n_versions_partial": 22,
+      "n_versions_failed": 1,
+      "n_elements_before_dedup": 4127139,
+      "n_elements_after_dedup": 3059191,
+      "n_bib_before": 271974,
+      "n_bib_after": 193691,
+      "n_hierarchy_edges": 4078351,
+      "output_bytes": 1479253607,
       "range": 4,
-      "benchmark": {
-        "range": "range_4",
-        "colab_hardware": "CPU-only",
-        "workers": 2,
-        "n_publications": 5000,
-        "n_versions_total": 7147,
-        "n_versions_parsed": 6689,
-        "n_versions_empty": 402,
-        "n_versions_partial": 51,
-        "n_versions_failed": 5,
-        "parser_wall_sec": 2238.805,
-        "avg_sec_per_publication": 0.44776099999999996,
-        "peak_ram_bytes": 219119616,
-        "tables_uncompressed_bytes": 1466548370,
-        "tables_zip_bytes": 197522459,
-        "reused_batches": 0,
-        "run_utc": "2026-11-09T10:25:16.287288+00:00"
-      },
-      "retry_merged_publications": 0,
-      "publications_without_recorded_failed_or_partial": 4961
+      "parser_wall_sec": 2232.731,
+      "runner_wall_sec": 3035.541592405001,
+      "peak_tree_rss_bytes": 410169344,
+      "sum_sampled_rss_bytes": 847539945472,
+      "rss_samples": 2945,
+      "saved_output_bytes": 247340807,
+      "zip_bytes": 227626662,
+      "archives_verified": 100,
+      "semantic_review_count": 1953,
+      "hierarchy_edges_checked": 4078351,
+      "qa_passed": true,
+      "detailed_statuses": {
+        "PARSED": 4479,
+        "PARSED_NEEDS_REVIEW": 2239,
+        "SKIP_NO_LATEX": 406,
+        "REVIEW_MISSING_INCLUDE": 11,
+        "PARSED_WITH_SUPPORT_INCLUDE_WARNING": 11,
+        "REVIEW_UNPARSEABLE_SOURCE": 1
+      }
     },
     {
       "n_publications": 5000,
       "n_versions_total": 7359,
-      "n_versions_parsed": 6903,
-      "n_versions_empty": 388,
-      "n_versions_failed": 6,
-      "n_versions_partial": 62,
-      "n_elements_before_dedup": 4110685,
-      "n_elements_after_dedup": 2951788,
-      "n_bib_before": 285192,
-      "n_bib_after": 198709,
-      "n_hierarchy_edges": 4058202,
-      "output_bytes": 1491063466,
-      "duration_sec": 4658.122,
-      "avg_publication_sec": 0.932,
-      "peak_worker_rss_bytes": 111501312,
-      "peak_rss_bytes": 237199360,
-      "version_success_rate": 0.9380350591112923,
-      "normalized": true,
-      "batch_count": 100,
-      "reused_batches": 0,
-      "pipeline_revision": 5,
-      "end_to_end_sec": 2365.113,
+      "n_versions_parsed": 6929,
+      "n_versions_empty": 393,
+      "n_versions_partial": 36,
+      "n_versions_failed": 1,
+      "n_elements_before_dedup": 4205870,
+      "n_elements_after_dedup": 3021540,
+      "n_bib_before": 285595,
+      "n_bib_after": 199779,
+      "n_hierarchy_edges": 4151196,
+      "output_bytes": 1506049353,
       "range": 5,
-      "benchmark": {
-        "range": "range_5",
-        "colab_hardware": "CPU-only",
-        "workers": 2,
-        "n_publications": 5000,
-        "n_versions_total": 7359,
-        "n_versions_parsed": 6903,
-        "n_versions_empty": 388,
-        "n_versions_partial": 62,
-        "n_versions_failed": 6,
-        "parser_wall_sec": 2365.113,
-        "avg_sec_per_publication": 0.47302259999999996,
-        "peak_ram_bytes": 237199360,
-        "tables_uncompressed_bytes": 1491063466,
-        "tables_zip_bytes": 203135963,
-        "reused_batches": 0,
-        "run_utc": "2026-11-09T11:15:38.647676+00:00"
-      },
-      "retry_merged_publications": 0,
-      "publications_without_recorded_failed_or_partial": 4952
+      "parser_wall_sec": 2388.487,
+      "runner_wall_sec": 3095.9728760260004,
+      "peak_tree_rss_bytes": 435703808,
+      "sum_sampled_rss_bytes": 945576779776,
+      "rss_samples": 2995,
+      "saved_output_bytes": 254000861,
+      "zip_bytes": 234054735,
+      "archives_verified": 100,
+      "semantic_review_count": 1918,
+      "hierarchy_edges_checked": 4151196,
+      "qa_passed": true,
+      "detailed_statuses": {
+        "PARSED": 4670,
+        "PARSED_NEEDS_REVIEW": 2259,
+        "SKIP_NO_LATEX": 393,
+        "PARSED_WITH_SUPPORT_INCLUDE_WARNING": 21,
+        "REVIEW_MISSING_INCLUDE": 15,
+        "REVIEW_UNPARSEABLE_SOURCE": 1
+      }
     }
   ],
   "publication_version_histogram": [
@@ -445,1502 +221,74 @@
       "publications": 1
     }
   ],
-  "failed_version_reasons": {
-    "missing sources directory": 24,
-    "no \\documentclass root": 3
+  "outcome_transitions": {
+    "failed_to_empty": 24,
+    "partial_to_parsed": 149,
+    "parsed_to_partial": 21
   },
-  "interpretation": {
-    "timing": "Original full-range parser interval; ranges 1-2 exclude subsequent targeted retry/merge.",
-    "output": "Current export sizes; ranges 1-2 include merged retry outputs.",
-    "revisions": "Ranges 1-2: revision 4. Ranges 3-5: revision 5, as recorded in metrics.",
-    "coverage": "Local recorded M2 input; 25000 unique publication IDs. No external assigned-ID roster comparison.",
-    "reduction": "Element before/after difference includes cleanup and empty-node pruning, not only duplicate removal.",
-    "team_confirmation": "On 2026-11-13 the team confirmed that two operators used the same M2 codebase for ranges 1-2 and 3-5. Differing export revision labels alone are not evidence of different implementations."
-  },
-  "source_review": {
-    "review_date": "2026-11-14",
-    "source_folder": "https://drive.google.com/drive/folders/1mvBEsxER4aSZtKlflo4jcaH7stw5iQEJ",
-    "references_folder": "https://drive.google.com/drive/folders/1qkW8y2VzNhMF1WB35sK0f3FPqKP_LBy4",
-    "scope": {
-      "checked_checkpoints": 30,
-      "checked_publications": 30,
-      "checked_failed_versions": 27,
-      "checked_partial_versions": 8,
-      "selection": "All 27 recorded failed versions plus eight purposefully selected partial versions from five publications; not a random accuracy sample."
+  "unparseable_versions": [
+    {
+      "range": 3,
+      "arxiv_id": "2604.03053",
+      "version": 1,
+      "checkpoint_finding": "html_saved_as_tex"
     },
-    "failed_findings": {
-      "m1_extraction_file_size_limit": 22,
-      "publication_zip_error_no_version_source": 2,
-      "html_saved_as_tex": 1,
-      "tex_without_documentclass": 2
+    {
+      "range": 4,
+      "arxiv_id": "2604.00141",
+      "version": 1,
+      "checkpoint_finding": "tex_without_documentclass"
     },
-    "partial_sample_counts": {
-      "preamble_library_include": 3,
-      "macro_parameter_include": 2,
-      "filename_case_mismatch": 3
-    },
-    "interpretation": "Findings refer to the supplied M1 checkpoint snapshots. The original M2 metrics and statuses are not rewritten. Windows local probes are diagnostic, not replacements for the Colab CPU benchmarks.",
-    "records": [
-      {
-        "range": 1,
-        "arxiv_id": "2609.38986",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1XukrZH4edjQZVRuE9-XUgo8eHqtjGuYF/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: crypto.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: crypto.bib",
-        "source_files": []
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2609.39844",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/12JTSYK_4AKHxuXs0gJSaAnQF-iWy9ylg/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: crypto.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: crypto.bib",
-        "source_files": []
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2610.01736",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1o2iTx4RFoQdWHj6tOw0wfelKLOC0Qsrs/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: crypto.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: crypto.bib",
-        "source_files": []
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2610.01848",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1m5Z2PMnukW5kPlr6ZmeZpPs-77oV0Iw_/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: cryptobib/crypto.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: cryptobib/crypto.bib",
-        "source_files": []
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2610.02435",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1V8BL8yc0EaiZ6Uqe3clkKV5aR_nq6NkP/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: crypto.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: crypto.bib",
-        "source_files": []
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.15588",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1TsEQ3ilBWuiNVRhoaYUP1F0h6V_5Ojyy/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.16311",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1EQ0hmhk7lFq4dm-yljBd8J9Jff9iVObz/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.17053",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/16eAYnXzdUzpdT0mlzXfd-doFTtVzHfVt/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.17507",
-        "version": 2,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 2,
-          "error": "missing sources directory"
-        },
-        "finding": "publication_zip_error_no_version_source",
-        "checkpoint_url": "https://drive.google.com/file/d/1NSF5yGALIX5Fvsmdp2Ma_O1wcD_Cvb1_/view",
-        "m1_publication_error": "BadZipFile: Bad offset for central directory",
-        "m1_version_reason": null,
-        "source_files": []
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.18122",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1HvJmscTE7c0XwBUdPy0RD-s3FsVZrnKz/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.19464",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1eb_V7WRuFXTFpAoUJeBkegNpVsfGf2q-/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 3,
-        "arxiv_id": "2604.01720",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "publication_zip_error_no_version_source",
-        "checkpoint_url": "https://drive.google.com/file/d/1YeFSp6iKp3VpBEQPTUL1vVM894YnH92x/view",
-        "m1_publication_error": "BadZipFile: Bad offset for central directory",
-        "m1_version_reason": null,
-        "source_files": []
-      },
-      {
-        "range": 3,
-        "arxiv_id": "2604.01787",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/19J1-u6x-CUOYFobp3Gw_P_Xw6Im61C7x/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 3,
-        "arxiv_id": "2604.02904",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1igBlrB4oZoQpx6lM1nKXgcCi6VBULJaa/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 3,
-        "arxiv_id": "2604.03053",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "no \\documentclass root"
-        },
-        "finding": "html_saved_as_tex",
-        "checkpoint_url": "https://drive.google.com/file/d/1ZXbiXSyXnh8nJLu2Syscf_bdZ_javdHO/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "main.tex"
-        ]
-      },
-      {
-        "range": 3,
-        "arxiv_id": "2604.04704",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1cnNJM1RwIxAhf4f3gknhmeeGqFP1RmFD/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 4,
-        "arxiv_id": "2603.26710",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1FqDDjG3Ufo2cFJFT9G8IelJwIHUiYPJF/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 4,
-        "arxiv_id": "2603.27949",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1bec9oz_qnTL8N2WtKSf7yPU4Bk6-1QzV/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 4,
-        "arxiv_id": "2603.28351",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1FEKHaWEPOq56zpD5BUxxX_3KdP-qm9hN/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology_0.bib; v2: ValueError: TeX/BibTeX file too large: anthology_0.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology_0.bib",
-        "source_files": []
-      },
-      {
-        "range": 4,
-        "arxiv_id": "2603.28351",
-        "version": 2,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 2,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1FEKHaWEPOq56zpD5BUxxX_3KdP-qm9hN/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology_0.bib; v2: ValueError: TeX/BibTeX file too large: anthology_0.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology_0.bib",
-        "source_files": []
-      },
-      {
-        "range": 4,
-        "arxiv_id": "2604.00141",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "no \\documentclass root"
-        },
-        "finding": "tex_without_documentclass",
-        "checkpoint_url": "https://drive.google.com/file/d/1fByFd6Zp_TDZI8SGFYwUmYFq4EADrtWW/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "3ptm.tex",
-          "harvmacMv3.tex",
-          "hyperbasics.tex"
-        ]
-      },
-      {
-        "range": 5,
-        "arxiv_id": "2603.16606",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1LsiALaeJ9EopRGxOnCb2QWy3HSyJNo0J/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology-1.bib; v2: ValueError: TeX/BibTeX file too large: anthology-1.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology-1.bib",
-        "source_files": []
-      },
-      {
-        "range": 5,
-        "arxiv_id": "2603.16606",
-        "version": 2,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 2,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1LsiALaeJ9EopRGxOnCb2QWy3HSyJNo0J/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology-1.bib; v2: ValueError: TeX/BibTeX file too large: anthology-1.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology-1.bib",
-        "source_files": []
-      },
-      {
-        "range": 5,
-        "arxiv_id": "2603.16718",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1SNRgvQG35at8GeIr_iNu2JYqzCSkKHXg/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology-1.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology-1.bib",
-        "source_files": []
-      },
-      {
-        "range": 5,
-        "arxiv_id": "2603.19025",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1RXThO_W_p8CA0KlqV2Rw5wCQYTLDL0vj/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: crypto.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: crypto.bib",
-        "source_files": []
-      },
-      {
-        "range": 5,
-        "arxiv_id": "2603.20256",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "missing sources directory"
-        },
-        "finding": "m1_extraction_file_size_limit",
-        "checkpoint_url": "https://drive.google.com/file/d/1pAMsHNYLqYfvnBJMtxg8U0LmibvoLYrd/view",
-        "m1_publication_error": "v1: ValueError: TeX/BibTeX file too large: anthology.bib",
-        "m1_version_reason": "ValueError: TeX/BibTeX file too large: anthology.bib",
-        "source_files": []
-      },
-      {
-        "range": 5,
-        "arxiv_id": "2603.20298",
-        "version": 1,
-        "recorded_m2_status": "failed",
-        "recorded_m2_issue": {
-          "version": 1,
-          "error": "no \\documentclass root"
-        },
-        "finding": "tex_without_documentclass",
-        "checkpoint_url": "https://drive.google.com/file/d/1gziWimqSFQ2fMgwdpayjAVutIwP0LTq8/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "theory.tex"
-        ]
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2609.37862",
-        "version": 1,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 1,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "isolocinitial.tex: xy"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1kF5Fkcbwgmh3-st8U2B5EalkvhWXaS_u/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "isolocinitial.tex"
-        ],
-        "sample_category": "preamble_library_include",
-        "include_contexts": [
-          {
-            "missing": "isolocinitial.tex: xy",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 18,
-                "text": "\\usepackage{verbatim}\n\n\\input xy\n\\xyoption{all}\n"
-              }
-            ],
-            "matching_file_names": []
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": true,
-          "reason": "unresolved TeX includes",
-          "nodes": 378,
-          "missing_includes": [
-            "isolocinitial.tex: xy"
-          ]
-        }
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2609.38259",
-        "version": 1,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 1,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "main_focused.tex: glyphtounicode"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1av-r4MHNRhM9TAx55eO8bpeNePIVLvjs/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "main.tex",
-          "main_focused.tex",
-          "references.bib",
-          "sections/01_introduction_results_focused.tex",
-          "sections/02_model_bounds.tex",
-          "sections/03_boundary_authentication.tex",
-          "sections/04_value_recovery_locator.tex",
-          "sections/05_residual_graph.tex",
-          "sections/06_three_trailer_construction.tex",
-          "sections/07_adjacent_bursts_focused.tex",
-          "sections/08_comparison_focused.tex",
-          "sections/09_conclusion_focused.tex",
-          "sections/appendix_adjacent_extremizers_focused.tex",
-          "sections/appendix_coloring_proof_focused.tex"
-        ],
-        "sample_category": "preamble_library_include",
-        "include_contexts": [
-          {
-            "missing": "main_focused.tex: glyphtounicode",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 8,
-                "text": "\\usepackage[utf8]{inputenc}\n\\usepackage{lmodern}\n\\input{glyphtounicode}\n\\pdfgentounicode=1\n\\usepackage{amsmath,amssymb,amsthm,mathtools}"
-              }
-            ],
-            "matching_file_names": []
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": true,
-          "reason": "unresolved TeX includes",
-          "nodes": 1586,
-          "missing_includes": [
-            "main_focused.tex: glyphtounicode"
-          ]
-        }
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2609.38259",
-        "version": 2,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 2,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "main_focused_arxiv.tex: glyphtounicode"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1av-r4MHNRhM9TAx55eO8bpeNePIVLvjs/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "main_focused_arxiv.tex",
-          "sections/01_introduction_results_focused.tex",
-          "sections/02_model_bounds.tex",
-          "sections/03_boundary_authentication.tex",
-          "sections/04_value_recovery_locator.tex",
-          "sections/05_residual_graph.tex",
-          "sections/06_three_trailer_construction.tex",
-          "sections/07_adjacent_bursts_focused.tex",
-          "sections/08_comparison_focused.tex",
-          "sections/09_conclusion_focused.tex",
-          "sections/appendix_adjacent_extremizers_focused.tex",
-          "sections/appendix_coloring_proof_focused.tex",
-          "sections/appendix_n4_witnesses.tex",
-          "sections/appendix_vt_proof.tex"
-        ],
-        "sample_category": "preamble_library_include",
-        "include_contexts": [
-          {
-            "missing": "main_focused_arxiv.tex: glyphtounicode",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 8,
-                "text": "\\usepackage[utf8]{inputenc}\n\\usepackage{lmodern}\n\\input{glyphtounicode}\n\\pdfgentounicode=1\n\\usepackage{amsmath,amssymb,amsthm,mathtools}"
-              }
-            ],
-            "matching_file_names": []
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": true,
-          "reason": "unresolved TeX includes",
-          "nodes": 1958,
-          "missing_includes": [
-            "main_focused_arxiv.tex: glyphtounicode"
-          ]
-        }
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2609.37963",
-        "version": 1,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 1,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "main-fc.tex: #1"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1Ol3nNrnBa62940UqVNyjroKShEPC57BN/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "active-passive-gap-bibliography.bib",
-          "main-fc.tex",
-          "sections/0-abstract.tex",
-          "sections/1-introduction.tex",
-          "sections/2-lit.tex",
-          "sections/3-data.tex",
-          "sections/4-methodology.tex",
-          "sections/5-results.tex",
-          "sections/6-conclusion.tex",
-          "sections/frag-descriptive.tex",
-          "sections/frag-lit-empirical.tex",
-          "sections/frag-method-ci.tex",
-          "sections/frag-method-comparison.tex",
-          "sections/frag-method-infinitesimal.tex",
-          "sections/frag-method-lifo.tex",
-          "sections/frag-practical-use.tex",
-          "sections/frag-protocol-mechanics.tex",
-          "sections/frag-secondary-figs.tex",
-          "sections/short-appendices.tex",
-          "sections/updated/active_v3_plot.tex",
-          "sections/updated/active_v4_plot.tex",
-          "sections/updated/combined_chain_plot.tex",
-          "sections/updated/combined_ci_range_plot.tex",
-          "sections/updated/combined_fee_chain_plot.tex",
-          "sections/updated/robustness_matching_table.tex",
-          "sections/updated/v2_table_markout_estimates.tex",
-          "sections/updated/v2_table_volume_shares.tex",
-          "sections/updated/v3_active_volume_passive_table.tex",
-          "sections/updated/v3_table_markout_estimates.tex",
-          "sections/updated/v3_table_volume_shares.tex",
-          "sections/updated/v4_table_markout_estimates.tex",
-          "sections/updated/v4_table_volume_shares.tex"
-        ],
-        "sample_category": "macro_parameter_include",
-        "include_contexts": [
-          {
-            "missing": "main-fc.tex: #1",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 39,
-                "text": "%% macros normally defined in main.tex\n\\newcommand{\\paraheader}[1]{\\smallskip\\noindent{\\bfseries #1}}\n\\newcommand{\\gapplot}[1]{\\scalebox{0.58}{\\input{#1}}}  % page-count lever\n\n%% float packing"
-              }
-            ],
-            "matching_file_names": []
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": true,
-          "reason": "unresolved TeX includes",
-          "nodes": 615,
-          "missing_includes": [
-            "main-fc.tex: #1"
-          ]
-        }
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2609.37963",
-        "version": 2,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 2,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "main-fc.tex: #1"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1Ol3nNrnBa62940UqVNyjroKShEPC57BN/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "active-passive-gap-bibliography.bib",
-          "main-fc.tex",
-          "sections/0-abstract.tex",
-          "sections/1-introduction.tex",
-          "sections/2-lit.tex",
-          "sections/3-data.tex",
-          "sections/4-methodology.tex",
-          "sections/5-results.tex",
-          "sections/6-conclusion.tex",
-          "sections/frag-descriptive.tex",
-          "sections/frag-lit-empirical.tex",
-          "sections/frag-method-ci.tex",
-          "sections/frag-method-comparison.tex",
-          "sections/frag-method-infinitesimal.tex",
-          "sections/frag-method-lifo.tex",
-          "sections/frag-practical-use.tex",
-          "sections/frag-protocol-mechanics.tex",
-          "sections/frag-secondary-figs.tex",
-          "sections/short-appendices.tex",
-          "sections/updated/active_v3_plot.tex",
-          "sections/updated/active_v4_plot.tex",
-          "sections/updated/combined_chain_plot.tex",
-          "sections/updated/combined_ci_range_plot.tex",
-          "sections/updated/combined_fee_chain_plot.tex",
-          "sections/updated/robustness_matching_table.tex",
-          "sections/updated/v2_table_markout_estimates.tex",
-          "sections/updated/v2_table_volume_shares.tex",
-          "sections/updated/v3_active_volume_passive_table.tex",
-          "sections/updated/v3_table_markout_estimates.tex",
-          "sections/updated/v3_table_volume_shares.tex",
-          "sections/updated/v4_table_markout_estimates.tex",
-          "sections/updated/v4_table_volume_shares.tex"
-        ],
-        "sample_category": "macro_parameter_include",
-        "include_contexts": [
-          {
-            "missing": "main-fc.tex: #1",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 39,
-                "text": "%% macros normally defined in main.tex\n\\newcommand{\\paraheader}[1]{\\smallskip\\noindent{\\bfseries #1}}\n\\newcommand{\\gapplot}[1]{\\scalebox{0.58}{\\input{#1}}}  % page-count lever\n\n%% float packing"
-              }
-            ],
-            "matching_file_names": []
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": true,
-          "reason": "unresolved TeX includes",
-          "nodes": 615,
-          "missing_includes": [
-            "main-fc.tex: #1"
-          ]
-        }
-      },
-      {
-        "range": 1,
-        "arxiv_id": "2610.00398",
-        "version": 1,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 1,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "wipsnet.tex: abstract",
-            "wipsnet.tex: appendix",
-            "wipsnet.tex: discussion",
-            "wipsnet.tex: intro",
-            "wipsnet.tex: methods",
-            "wipsnet.tex: results"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1WZx7SKBdLDxVMhblABXAkzE2sjkMPm15/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "Abstract.tex",
-          "Appendix.tex",
-          "Discussion.tex",
-          "Intro.tex",
-          "Methods.tex",
-          "Results.tex",
-          "wipsnet.bib",
-          "wipsnet.tex"
-        ],
-        "sample_category": "filename_case_mismatch",
-        "include_contexts": [
-          {
-            "missing": "wipsnet.tex: abstract",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 60,
-                "text": "\\printAffiliationsAndNotice{}\n\n\\input{abstract}\n\\input{intro}\n\\input{methods}"
-              }
-            ],
-            "matching_file_names": [
-              "Abstract.tex"
-            ]
-          },
-          {
-            "missing": "wipsnet.tex: appendix",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 72,
-                "text": "\\appendix\n\\onecolumn\n\\input{appendix}\n\n\\end{document}"
-              }
-            ],
-            "matching_file_names": [
-              "Appendix.tex"
-            ]
-          },
-          {
-            "missing": "wipsnet.tex: discussion",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 64,
-                "text": "\\input{methods}\n\\input{results}\n\\input{discussion}\n\n\\bibliography{wipsnet}"
-              }
-            ],
-            "matching_file_names": [
-              "Discussion.tex"
-            ]
-          },
-          {
-            "missing": "wipsnet.tex: intro",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 61,
-                "text": "\n\\input{abstract}\n\\input{intro}\n\\input{methods}\n\\input{results}"
-              }
-            ],
-            "matching_file_names": [
-              "Intro.tex"
-            ]
-          },
-          {
-            "missing": "wipsnet.tex: methods",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 62,
-                "text": "\\input{abstract}\n\\input{intro}\n\\input{methods}\n\\input{results}\n\\input{discussion}"
-              }
-            ],
-            "matching_file_names": [
-              "Methods.tex"
-            ]
-          },
-          {
-            "missing": "wipsnet.tex: results",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 63,
-                "text": "\\input{intro}\n\\input{methods}\n\\input{results}\n\\input{discussion}\n"
-              }
-            ],
-            "matching_file_names": [
-              "Results.tex"
-            ]
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": false,
-          "reason": "",
-          "nodes": 187,
-          "missing_includes": []
-        }
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.15652",
-        "version": 1,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 1,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "main.tex: sec/3_method"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1LDBZ-I6sSGK2E56K8tZzlyJfLn9mGlpr/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "main.tex",
-          "reference.bib",
-          "sec/1_intro.tex",
-          "sec/2_related_works.tex",
-          "sec/3_Method.tex",
-          "sec/4_experiment.tex",
-          "sec/5_conclusion.tex",
-          "table/00_main_table_Bench.tex",
-          "table/01_main_table_DLRSD_iSAID.tex",
-          "table/02_main_table_OVRSIS95K.tex",
-          "table/03_main_table_other3task.tex"
-        ],
-        "sample_category": "filename_case_mismatch",
-        "include_contexts": [
-          {
-            "missing": "main.tex: sec/3_method",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 187,
-                "text": "\\input{sec/1_intro}\n\\input{sec/2_related_works}\n\\input{sec/3_method}\n\\input{sec/4_experiment}\n\\input{sec/5_conclusion}"
-              }
-            ],
-            "matching_file_names": [
-              "sec\\3_Method.tex"
-            ]
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": false,
-          "reason": "",
-          "nodes": 519,
-          "missing_includes": []
-        }
-      },
-      {
-        "range": 2,
-        "arxiv_id": "2604.15652",
-        "version": 2,
-        "recorded_m2_status": "partial",
-        "recorded_m2_issue": {
-          "version": 2,
-          "reason": "unresolved TeX includes",
-          "missing_includes": [
-            "main.tex: sec/3_method"
-          ]
-        },
-        "finding": "sampled_unresolved_include",
-        "checkpoint_url": "https://drive.google.com/file/d/1LDBZ-I6sSGK2E56K8tZzlyJfLn9mGlpr/view",
-        "m1_publication_error": null,
-        "m1_version_reason": null,
-        "source_files": [
-          "main.tex",
-          "reference.bib",
-          "sec/1_intro.tex",
-          "sec/2_related_works.tex",
-          "sec/3_Method.tex",
-          "sec/4_experiment.tex",
-          "sec/5_conclusion.tex",
-          "table/00_main_table_Bench.tex",
-          "table/01_main_table_DLRSD_iSAID.tex",
-          "table/02_main_table_OVRSIS95K.tex",
-          "table/03_main_table_other3task.tex"
-        ],
-        "sample_category": "filename_case_mismatch",
-        "include_contexts": [
-          {
-            "missing": "main.tex: sec/3_method",
-            "source_exists": true,
-            "examples": [
-              {
-                "line": 187,
-                "text": "\\input{sec/1_intro}\n\\input{sec/2_related_works}\n\\input{sec/3_method}\n\\input{sec/4_experiment}\n\\input{sec/5_conclusion}"
-              }
-            ],
-            "matching_file_names": [
-              "sec\\3_Method.tex"
-            ]
-          }
-        ],
-        "local_windows_probe": {
-          "empty": false,
-          "partial": false,
-          "reason": "",
-          "nodes": 519,
-          "missing_includes": []
-        }
-      }
-    ],
-    "checkpoints": [
-      {
-        "range": 1,
-        "name": "batch_00023.tar.gz",
-        "url": "https://drive.google.com/file/d/1XukrZH4edjQZVRuE9-XUgo8eHqtjGuYF/view",
-        "archive_bytes": 2077994,
-        "sha256": "55c66c6ce5119045b92d79aaae9d59107fd07e565a30c61a6876cf420bac11e6"
-      },
-      {
-        "range": 1,
-        "name": "batch_00040.tar.gz",
-        "url": "https://drive.google.com/file/d/12JTSYK_4AKHxuXs0gJSaAnQF-iWy9ylg/view",
-        "archive_bytes": 2365349,
-        "sha256": "2f6044e1566966609193ed3b49ff437eb4125174498d0e4bea299d372a4f851c"
-      },
-      {
-        "range": 1,
-        "name": "batch_00085.tar.gz",
-        "url": "https://drive.google.com/file/d/1o2iTx4RFoQdWHj6tOw0wfelKLOC0Qsrs/view",
-        "archive_bytes": 1986263,
-        "sha256": "bc368ee0ba6d06520b72c02072ce5d31af65c5c8783995d77bb399d7f1f2ea5a"
-      },
-      {
-        "range": 1,
-        "name": "batch_00087.tar.gz",
-        "url": "https://drive.google.com/file/d/1m5Z2PMnukW5kPlr6ZmeZpPs-77oV0Iw_/view",
-        "archive_bytes": 2653457,
-        "sha256": "f6488e295e0e3a8626498cd1c5126d9251019b991b371c8ca04a44e71d549c42"
-      },
-      {
-        "range": 1,
-        "name": "batch_00099.tar.gz",
-        "url": "https://drive.google.com/file/d/1V8BL8yc0EaiZ6Uqe3clkKV5aR_nq6NkP/view",
-        "archive_bytes": 2310738,
-        "sha256": "855e218d9050da6ab1b91f3c8ab3ca4a74594fd864be32733a4338a941c44762"
-      },
-      {
-        "range": 2,
-        "name": "batch_00001.tar.gz",
-        "url": "https://drive.google.com/file/d/1TsEQ3ilBWuiNVRhoaYUP1F0h6V_5Ojyy/view",
-        "archive_bytes": 2686862,
-        "sha256": "55a8d48500d9ce677786b1fbb7636d4ce9d74db8e2f337c5c2cc596a36f37c3b"
-      },
-      {
-        "range": 2,
-        "name": "batch_00015.tar.gz",
-        "url": "https://drive.google.com/file/d/1EQ0hmhk7lFq4dm-yljBd8J9Jff9iVObz/view",
-        "archive_bytes": 2110075,
-        "sha256": "9bac648fad9fe8fe98878b5317f760b84f90c9d44830e0d154426a566334acda"
-      },
-      {
-        "range": 2,
-        "name": "batch_00030.tar.gz",
-        "url": "https://drive.google.com/file/d/16eAYnXzdUzpdT0mlzXfd-doFTtVzHfVt/view",
-        "archive_bytes": 2546030,
-        "sha256": "ce3f4be7c03d83ce37fcc2594d8bc262100f3ada91a6fc3b7793537c33af1efb"
-      },
-      {
-        "range": 2,
-        "name": "batch_00039.tar.gz",
-        "url": "https://drive.google.com/file/d/1NSF5yGALIX5Fvsmdp2Ma_O1wcD_Cvb1_/view",
-        "archive_bytes": 4653433,
-        "sha256": "37afca0d91521757cf14ae64718f90151e27eb4ebf746f9707bdfb57e5d72345"
-      },
-      {
-        "range": 2,
-        "name": "batch_00051.tar.gz",
-        "url": "https://drive.google.com/file/d/1HvJmscTE7c0XwBUdPy0RD-s3FsVZrnKz/view",
-        "archive_bytes": 2708769,
-        "sha256": "a2e9b51e5e2f58b614772a19db616cf586c38971259b69628da94d35a197dd25"
-      },
-      {
-        "range": 2,
-        "name": "batch_00078.tar.gz",
-        "url": "https://drive.google.com/file/d/1eb_V7WRuFXTFpAoUJeBkegNpVsfGf2q-/view",
-        "archive_bytes": 3276686,
-        "sha256": "26be2b489e54317701f45ec8411d1e61001796f811a26bca428b0c9c1bf80044"
-      },
-      {
-        "range": 3,
-        "name": "batch_00023.tar.gz",
-        "url": "https://drive.google.com/file/d/1YeFSp6iKp3VpBEQPTUL1vVM894YnH92x/view",
-        "archive_bytes": 2051551,
-        "sha256": "6f8e1680409a7f5f1cac63ca999da537a6760a19908c30c0cb5107c2d3b7ca8c"
-      },
-      {
-        "range": 3,
-        "name": "batch_00025.tar.gz",
-        "url": "https://drive.google.com/file/d/19J1-u6x-CUOYFobp3Gw_P_Xw6Im61C7x/view",
-        "archive_bytes": 2194868,
-        "sha256": "e259514b38b69fe8f862b9483af5d567e11edb7fe1440d6295ada5b8b667ef5f"
-      },
-      {
-        "range": 3,
-        "name": "batch_00047.tar.gz",
-        "url": "https://drive.google.com/file/d/1igBlrB4oZoQpx6lM1nKXgcCi6VBULJaa/view",
-        "archive_bytes": 3745995,
-        "sha256": "0662a0b7a6cfb86176a67b4730e410947388de8be6385cecfee1fe8d0e5976df"
-      },
-      {
-        "range": 3,
-        "name": "batch_00050.tar.gz",
-        "url": "https://drive.google.com/file/d/1ZXbiXSyXnh8nJLu2Syscf_bdZ_javdHO/view",
-        "archive_bytes": 2392957,
-        "sha256": "f2ee792ef444c5fe8cbf98d5b976e37b50c608317597819c61b775fcb9c94596"
-      },
-      {
-        "range": 3,
-        "name": "batch_00083.tar.gz",
-        "url": "https://drive.google.com/file/d/1cnNJM1RwIxAhf4f3gknhmeeGqFP1RmFD/view",
-        "archive_bytes": 2083960,
-        "sha256": "46e407ad41a3c610671d8b0f6d3692e9df2d56eeae490cae7e3cb56c8e640fc1"
-      },
-      {
-        "range": 4,
-        "name": "batch_00022.tar.gz",
-        "url": "https://drive.google.com/file/d/1FqDDjG3Ufo2cFJFT9G8IelJwIHUiYPJF/view",
-        "archive_bytes": 1973730,
-        "sha256": "e5421cd63e6e670f51e8c2eb3bbb78811543c6e7a009dde655c89a1abf621a20"
-      },
-      {
-        "range": 4,
-        "name": "batch_00047.tar.gz",
-        "url": "https://drive.google.com/file/d/1bec9oz_qnTL8N2WtKSf7yPU4Bk6-1QzV/view",
-        "archive_bytes": 2870385,
-        "sha256": "8b5cbebd0709b2af35537f2dc1897e1bb6aff14a42eef73972fca337a4f544f8"
-      },
-      {
-        "range": 4,
-        "name": "batch_00055.tar.gz",
-        "url": "https://drive.google.com/file/d/1FEKHaWEPOq56zpD5BUxxX_3KdP-qm9hN/view",
-        "archive_bytes": 3474921,
-        "sha256": "de62fb5b4afab13e1b22f2f6340ee6f8034fbdd2e464b80e62a494f15432dd70"
-      },
-      {
-        "range": 4,
-        "name": "batch_00092.tar.gz",
-        "url": "https://drive.google.com/file/d/1fByFd6Zp_TDZI8SGFYwUmYFq4EADrtWW/view",
-        "archive_bytes": 4273664,
-        "sha256": "93e0494bfdf6549abefe9f8e6c4c30edb6f07059f75c774055275e3be9bcbbac"
-      },
-      {
-        "range": 5,
-        "name": "batch_00020.tar.gz",
-        "url": "https://drive.google.com/file/d/1LsiALaeJ9EopRGxOnCb2QWy3HSyJNo0J/view",
-        "archive_bytes": 2166009,
-        "sha256": "183c0ba02ab572eed82cbe4838c743ad56fab23ccdae4d963a2f51c93a71e215"
-      },
-      {
-        "range": 5,
-        "name": "batch_00022.tar.gz",
-        "url": "https://drive.google.com/file/d/1SNRgvQG35at8GeIr_iNu2JYqzCSkKHXg/view",
-        "archive_bytes": 5664587,
-        "sha256": "03716f94033ffed9ab6eea7807d6bfdd861e9071fa349b9bb58ad046bbfa9752"
-      },
-      {
-        "range": 5,
-        "name": "batch_00068.tar.gz",
-        "url": "https://drive.google.com/file/d/1RXThO_W_p8CA0KlqV2Rw5wCQYTLDL0vj/view",
-        "archive_bytes": 3891419,
-        "sha256": "1e1f02a4fd20da5c011c47027105b79dba1f39d297aff071b33fb3ecc094a95c"
-      },
-      {
-        "range": 5,
-        "name": "batch_00093.tar.gz",
-        "url": "https://drive.google.com/file/d/1pAMsHNYLqYfvnBJMtxg8U0LmibvoLYrd/view",
-        "archive_bytes": 2577241,
-        "sha256": "e0a9ea131f3e792251c81d59f1b76d578202d4a4e204c5e134d1b7f96efa6ad3"
-      },
-      {
-        "range": 5,
-        "name": "batch_00094.tar.gz",
-        "url": "https://drive.google.com/file/d/1gziWimqSFQ2fMgwdpayjAVutIwP0LTq8/view",
-        "archive_bytes": 1616191,
-        "sha256": "9939822a2890dddd68afa7c0eed3e310c4d79d60c80664c3555195e52dac5e8c"
-      },
-      {
-        "range": 1,
-        "name": "batch_00000.tar.gz",
-        "url": "https://drive.google.com/file/d/1kF5Fkcbwgmh3-st8U2B5EalkvhWXaS_u/view",
-        "archive_bytes": 2354426,
-        "sha256": "d7b014ce63deb7ebad7bd934a3c03ea1353357f803681d3315eb54e75a438174"
-      },
-      {
-        "range": 1,
-        "name": "batch_00008.tar.gz",
-        "url": "https://drive.google.com/file/d/1av-r4MHNRhM9TAx55eO8bpeNePIVLvjs/view",
-        "archive_bytes": 1762864,
-        "sha256": "4250eb17e1ddd63ecf4c19bda4c72f768284f3ea1fe452403824d8191dd4eb7b"
-      },
-      {
-        "range": 1,
-        "name": "batch_00002.tar.gz",
-        "url": "https://drive.google.com/file/d/1Ol3nNrnBa62940UqVNyjroKShEPC57BN/view",
-        "archive_bytes": 2708593,
-        "sha256": "3df5e6f1228997f7b9903c26da1a5b32691baea9644c1095665762f1e23f3a3f"
-      },
-      {
-        "range": 1,
-        "name": "batch_00058.tar.gz",
-        "url": "https://drive.google.com/file/d/1WZx7SKBdLDxVMhblABXAkzE2sjkMPm15/view",
-        "archive_bytes": 1830733,
-        "sha256": "2ba15107a847276c47d3f2c488194e8ccfcf2abfb6042783089c8d0b2c600a60"
-      },
-      {
-        "range": 2,
-        "name": "batch_00002.tar.gz",
-        "url": "https://drive.google.com/file/d/1LDBZ-I6sSGK2E56K8tZzlyJfLn9mGlpr/view",
-        "archive_bytes": 2494318,
-        "sha256": "4d83ff54416d229728cf6930a6647009f5b507a2790fc3feea18c40b726ee583"
-      }
-    ],
-    "follow_up": {
-      "review_date": "2026-11-14",
-      "scope": {
-        "publications": 8,
-        "partial_versions": 18,
-        "selection": "Eight additional suspicious publications, chosen for body-section omissions, root ambiguity, unusual include targets, and unresolved auxiliary files. Not a random or all-partial review."
-      },
-      "cases": [
-        {
-          "range": 5,
-          "arxiv_id": "2603.16859",
-          "versions": [
-            1,
-            2,
-            3
-          ],
-          "selected_because": "several body sections unresolved",
-          "finding": "Declared search path is not followed",
-          "evidence": "The source declares content/ through input@path. In local v1-v2 probes, honoring that literal path increases raw nodes from 3 to 531 and resolves the recorded includes."
-        },
-        {
-          "range": 3,
-          "arxiv_id": "2604.03042",
-          "versions": [
-            1,
-            2
-          ],
-          "selected_because": "body section unresolved",
-          "finding": "Filename case mismatch",
-          "evidence": "Sections/Introduction.tex is requested, but the retained file is Sections/introduction.tex."
-        },
-        {
-          "range": 3,
-          "arxiv_id": "2604.04737",
-          "versions": [
-            1,
-            2
-          ],
-          "selected_because": "reference input unresolved",
-          "finding": "Absent auxiliary preamble input; impact unresolved",
-          "evidence": "The reference include is absent from the supplied checkpoint. refs.bib is present and a local probe extracts 41 entries, so this warning alone does not establish loss of the bibliography."
-        },
-        {
-          "range": 1,
-          "arxiv_id": "2610.00318",
-          "versions": [
-            1
-          ],
-          "selected_because": "table input unresolved",
-          "finding": "Filename case mismatch",
-          "evidence": "The table and conclusion files exist, but their letter case differs from the input commands."
-        },
-        {
-          "range": 4,
-          "arxiv_id": "2603.27478",
-          "versions": [
-            1
-          ],
-          "selected_because": "generated input unresolved",
-          "finding": "Template selected instead of article root",
-          "evidence": "The current heuristic selects docsiamart.tex, a style guide. An explicit main.tex local probe changes raw nodes from 52 to 1153, with 47 extracted bibliography entries."
-        },
-        {
-          "range": 1,
-          "arxiv_id": "2610.02462",
-          "versions": [
-            1
-          ],
-          "selected_because": "prose-like or malformed target",
-          "finding": "Command definition treated as file input",
-          "evidence": "The target }[1] is extracted from a renewal of the input command, rather than from an executable filename argument."
-        },
-        {
-          "range": 1,
-          "arxiv_id": "2610.00531",
-          "versions": [
-            1
-          ],
-          "selected_because": "shell-style input target",
-          "finding": "Verbatim example treated as file input",
-          "evidence": "The target | is extracted from a verbatim illustration of the input command in prose, rather than a source-file request."
-        },
-        {
-          "range": 3,
-          "arxiv_id": "2604.01938",
-          "versions": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
-          ],
-          "selected_because": "placeholder target",
-          "finding": "Inactive toggle branch traversed",
-          "evidence": "All seven inspected versions set publish=true. The pending include lies in the false branch, but the current target extractor still returns it."
-        }
-      ],
-      "probes": {
-        "declared_input_path": {
-          "arxiv_id": "2603.16859",
-          "scope": "Temporary resolver probe honors only the literal input@path present in this source. No code or source files were changed.",
-          "versions": [
-            {
-              "version": 1,
-              "declared_paths": [
-                "content/"
-              ],
-              "baseline": {
-                "nodes": 3,
-                "partial": true,
-                "missing_includes": [
-                  "mac_automl.tex: resources/math_macro",
-                  "mac_automl.tex: resources/packages",
-                  "mac_automl.tex: sec/0_abstract",
-                  "mac_automl.tex: sec/1_intro",
-                  "mac_automl.tex: sec/2_related",
-                  "mac_automl.tex: sec/3_method",
-                  "mac_automl.tex: sec/4_experiments",
-                  "mac_automl.tex: sec/5_conclusion",
-                  "mac_automl.tex: sec/append"
-                ],
-                "compilation_files": [
-                  "mac_automl.tex"
-                ],
-                "bib_entries": 79
-              },
-              "diagnostic": {
-                "nodes": 531,
-                "partial": false,
-                "missing_includes": [],
-                "compilation_files": [
-                  "mac_automl.tex",
-                  "content/resources/packages.tex",
-                  "content/resources/math_macro.tex",
-                  "content/sec/0_abstract.tex",
-                  "content/sec/1_intro.tex",
-                  "content/tables/multimodal_benchmarks_comparison.tex",
-                  "content/sec/2_related.tex",
-                  "content/sec/3_method.tex",
-                  "content/sec/4_experiments.tex",
-                  "content/tables/main_triplet.tex",
-                  "content/tables/timing_and_perception_combined.tex",
-                  "content/sec/5_conclusion.tex",
-                  "content/sec/append.tex"
-                ],
-                "bib_entries": 61
-              }
-            },
-            {
-              "version": 2,
-              "declared_paths": [
-                "content/"
-              ],
-              "baseline": {
-                "nodes": 3,
-                "partial": true,
-                "missing_includes": [
-                  "mac_automl.tex: resources/math_macro",
-                  "mac_automl.tex: resources/packages",
-                  "mac_automl.tex: sec/0_abstract",
-                  "mac_automl.tex: sec/1_intro",
-                  "mac_automl.tex: sec/2_related",
-                  "mac_automl.tex: sec/3_method",
-                  "mac_automl.tex: sec/4_experiments",
-                  "mac_automl.tex: sec/5_conclusion",
-                  "mac_automl.tex: sec/append"
-                ],
-                "compilation_files": [
-                  "mac_automl.tex"
-                ],
-                "bib_entries": 79
-              },
-              "diagnostic": {
-                "nodes": 531,
-                "partial": false,
-                "missing_includes": [],
-                "compilation_files": [
-                  "mac_automl.tex",
-                  "content/resources/packages.tex",
-                  "content/resources/math_macro.tex",
-                  "content/sec/0_abstract.tex",
-                  "content/sec/1_intro.tex",
-                  "content/tables/multimodal_benchmarks_comparison.tex",
-                  "content/sec/2_related.tex",
-                  "content/sec/3_method.tex",
-                  "content/sec/4_experiments.tex",
-                  "content/tables/main_triplet.tex",
-                  "content/tables/timing_and_perception_combined.tex",
-                  "content/sec/5_conclusion.tex",
-                  "content/sec/append.tex"
-                ],
-                "bib_entries": 61
-              }
-            }
-          ]
-        },
-        "root_selection": {
-          "arxiv_id": "2603.27478",
-          "selected_by_current_code": "docsiamart.tex",
-          "diagnostic_root": "main.tex",
-          "evidence": "main.tex includes ex_shared.tex, which contains the publication title; docsiamart.tex is the SIAM usage guide.",
-          "baseline": {
-            "nodes": 52,
-            "partial": true,
-            "missing_includes": [
-              "docsiamart.tex: tmp_\\jobname_abstract.tex",
-              "docsiamart.tex: tmp_\\jobname_alg.tex",
-              "docsiamart.tex: tmp_\\jobname_fig.tex",
-              "docsiamart.tex: tmp_\\jobname_header.tex",
-              "docsiamart.tex: tmp_\\jobname_simpletable.tex",
-              "docsiamart.tex: tmp_\\jobname_table.tex",
-              "docsiamart.tex: tmp_\\jobname_tikz.tex"
-            ],
-            "compilation_files": [
-              "docsiamart.tex",
-              "ex_shared.tex"
-            ],
-            "bib_entries": 0
-          },
-          "diagnostic": {
-            "nodes": 1153,
-            "partial": false,
-            "missing_includes": [],
-            "compilation_files": [
-              "main.tex",
-              "ex_shared.tex"
-            ],
-            "bib_entries": 47
-          },
-          "scope": "Explicit-root local probe, not a corpus rerun or a replacement for exported outputs."
-        },
-        "literal_command_probes": {
-          "verbatim_input": {
-            "source": "A missing \\verb|\\input| file.",
-            "extracted_targets": [
-              "|"
-            ]
-          },
-          "redefined_input": {
-            "source": "\\renewcommand{\\input}[1]{\\splitReadTable{##1}}",
-            "extracted_targets": [
-              "}[1]"
-            ]
-          },
-          "inactive_toggle": {
-            "source": "\\newtoggle{publish}\\toggletrue{publish}\\iftoggle{publish}{}{\\input{pending}}",
-            "extracted_targets": [
-              "pending"
-            ]
-          }
-        }
-      },
-      "checkpoint_provenance": [
-        {
-          "range": 1,
-          "name": "batch_00099.tar.gz",
-          "sha256": "855e218d9050da6ab1b91f3c8ab3ca4a74594fd864be32733a4338a941c44762",
-          "url": "https://drive.google.com/file/d/1V8BL8yc0EaiZ6Uqe3clkKV5aR_nq6NkP/view"
-        },
-        {
-          "range": 3,
-          "name": "batch_00084.tar.gz",
-          "sha256": "373f215df388070b3b005a4cbf9213a1180898a70419bf655e7199cea2ff39da",
-          "url": "https://drive.google.com/file/d/1uC3v0nEoFRz6wNrKua5g5d1dh1e5XtbI/view"
-        },
-        {
-          "range": 1,
-          "name": "batch_00061.tar.gz",
-          "sha256": "cd281648e3ebf49d1f51d2e0a96d66cb9382e5de9c5e3e59f1b9547e743b25fb",
-          "url": "https://drive.google.com/file/d/12nqT2hj2hb0k-OatybUBQ58p0Ea5mfsG/view"
-        },
-        {
-          "range": 5,
-          "name": "batch_00025.tar.gz",
-          "sha256": "9dcfd894ad16d1a2ad6297006cde1d75164c0af000e95058e50860aded202bad",
-          "url": "https://drive.google.com/file/d/1Y6-lis67lD5Fcx69uDS4jxbWQR14WDC0/view"
-        },
-        {
-          "range": 3,
-          "name": "batch_00050.tar.gz",
-          "sha256": "f2ee792ef444c5fe8cbf98d5b976e37b50c608317597819c61b775fcb9c94596",
-          "url": "https://drive.google.com/file/d/1ZXbiXSyXnh8nJLu2Syscf_bdZ_javdHO/view"
-        },
-        {
-          "range": 3,
-          "name": "batch_00028.tar.gz",
-          "sha256": "38144d12d417ec7568cb0a230b1305d2d160fc153c14d0110f1444df4ecec2dd",
-          "url": "https://drive.google.com/file/d/1mUlyOI8DfUwih-4LIED53h2SW3pOznAO/view"
-        },
-        {
-          "range": 1,
-          "name": "batch_00056.tar.gz",
-          "sha256": "d89afb87f75cde6995ee0161407b7008fadcd9e6c62fa68a5a198b9dd0db966e",
-          "url": "https://drive.google.com/file/d/1GH9GIdPYxDVGkZs8FodGZEQZTFl2P5Kl/view"
-        },
-        {
-          "range": 4,
-          "name": "batch_00037.tar.gz",
-          "sha256": "7d8213928f120ae7c94748c6cc5ff22a3ad2a6da9e51e08bcf73cb5381decfb2",
-          "url": "https://drive.google.com/file/d/1Pjy6h2OS-yExL1lLwiuBfMWdil-9iP7k/view"
-        }
-      ],
-      "interpretation": "Read-only inspection and temporary local diagnostic probes using the pinned reviewed implementation. Original source files, corpus-level metrics and benchmark values remain unchanged."
+    {
+      "range": 5,
+      "arxiv_id": "2603.20298",
+      "version": 1,
+      "checkpoint_finding": "tex_without_documentclass"
     }
-  }
+  ],
+  "review_reasons": {
+    "bibliography_metadata_review": 4820,
+    "missing_includes": 178,
+    "unresolved_citation_keys": 3890,
+    "unrepresented_headings": 557,
+    "root_coverage_review": 7,
+    "very_short_source": 1
+  },
+  "checked_include_cases": [
+    {
+      "arxiv_id": "2604.03042",
+      "versions": [
+        1,
+        2
+      ],
+      "earlier_finding": "Filename case mismatch",
+      "rerun_result": "Both versions resolved all includes in the rerun."
+    },
+    {
+      "arxiv_id": "2610.00531",
+      "versions": [
+        1
+      ],
+      "earlier_finding": "Include command inside a verbatim example",
+      "rerun_result": "The example no longer produces an unresolved include."
+    },
+    {
+      "arxiv_id": "2603.27478",
+      "versions": [
+        1
+      ],
+      "earlier_finding": "Bundled template selected as root",
+      "rerun_result": "The rerun selected main.tex and resolved its includes."
+    },
+    {
+      "arxiv_id": "2603.16859",
+      "versions": [
+        1,
+        2,
+        3
+      ],
+      "earlier_finding": "Declared include search path",
+      "rerun_result": "Versions 1 and 2 resolved all includes. Version 3 still reported the missing tables/main_triplet input."
+    }
+  ]
 }

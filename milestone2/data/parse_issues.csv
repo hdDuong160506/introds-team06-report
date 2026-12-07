@@ -1,462 +1,206 @@
-range,arxiv_id,version,status,reason,include,interpretation
-1,2609.37862,1,partial,unresolved TeX includes,isolocinitial.tex: xy,library-like target; source inspection required
-1,2609.37893,1,partial,unresolved TeX includes,Euclidean-Mods.tex: xy,library-like target; source inspection required
-1,2609.37963,1,partial,unresolved TeX includes,main-fc.tex: #1,macro-like target; source inspection required
-1,2609.37963,2,partial,unresolved TeX includes,main-fc.tex: #1,macro-like target; source inspection required
-1,2609.38024,1,partial,unresolved TeX includes,1_Introduction/introduction.tex: Figures/intro.tex,other target; source inspection required
-1,2609.38063,1,partial,unresolved TeX includes,Variations.tex: epsf,library-like target; source inspection required
-1,2609.38163,1,partial,unresolved TeX includes,tables/3_ablations.tex: #2,macro-like target; source inspection required
-1,2609.38221,1,partial,unresolved TeX includes,Banded_Reduction.tex: xypic,library-like target; source inspection required
-1,2609.38259,1,partial,unresolved TeX includes,main_focused.tex: glyphtounicode,library-like target; source inspection required
-1,2609.38259,2,partial,unresolved TeX includes,main_focused_arxiv.tex: glyphtounicode,library-like target; source inspection required
-1,2609.38575,1,partial,unresolved TeX includes,main_apjl.tex: spectral_lines_commands,other target; source inspection required
-1,2609.38657,1,partial,unresolved TeX includes,primeideal_arXiv_.tex: xy,library-like target; source inspection required
-1,2609.38679,1,partial,unresolved TeX includes,helperFunctions.tex: #3,macro-like target; source inspection required
-1,2609.38822,1,partial,unresolved TeX includes,sections/004-experiments.tex: tables/002-indexing-ablation.tex,other target; source inspection required
-1,2609.38822,1,partial,unresolved TeX includes,sections/004-experiments.tex: tables/003-arch-ablation.tex,other target; source inspection required
-1,2609.38986,1,failed,missing sources directory,,recorded failure; source inspection required
-1,2609.38987,1,partial,unresolved TeX includes,sections/99appendix.tex: sections/tables/kodcode_indomain_pass1_pass4,other target; source inspection required
-1,2609.39009,1,partial,unresolved TeX includes,article.tex: #1,macro-like target; source inspection required
-1,2609.39160,1,partial,unresolved TeX includes,main.tex: ref/refs.tex,other target; source inspection required
-1,2609.39184,1,partial,unresolved TeX includes,main.tex: Methods,other target; source inspection required
-1,2609.39293,2,partial,unresolved TeX includes,main.tex: pdfmsym,other target; source inspection required
-1,2609.39454,1,partial,unresolved TeX includes,SRB-Measure20260930.tex: xy,library-like target; source inspection required
-1,2609.39564,1,partial,unresolved TeX includes,figures/intro_analysis.tex: #3,macro-like target; source inspection required
-1,2609.39564,1,partial,unresolved TeX includes,sections/99-appendix.tex: #2,macro-like target; source inspection required
-1,2609.39652,1,partial,unresolved TeX includes,main.tex: Acronym,other target; source inspection required
-1,2609.39652,1,partial,unresolved TeX includes,main.tex: Preamble,other target; source inspection required
-1,2609.39844,1,failed,missing sources directory,,recorded failure; source inspection required
-1,2609.40057,1,partial,unresolved TeX includes,main.tex: #1,macro-like target; source inspection required
-1,2609.40194,1,partial,unresolved TeX includes,main.tex: 04-OTPs-from-any-signature-token,other target; source inspection required
-1,2609.40286,1,partial,unresolved TeX includes,paper_macros.tex: #1,macro-like target; source inspection required
-1,2610.00007,1,partial,unresolved TeX includes,main.tex: #1.tex,macro-like target; source inspection required
-1,2610.00318,1,partial,unresolved TeX includes,Tex/Exp.tex: Table/Src_free_new_results,other target; source inspection required
-1,2610.00318,1,partial,unresolved TeX includes,main.tex: Tex/conclusion,other target; source inspection required
-1,2610.00343,1,partial,unresolved TeX includes,tensorlinear.tex: xypic,library-like target; source inspection required
-1,2610.00398,1,partial,unresolved TeX includes,wipsnet.tex: abstract,other target; source inspection required
-1,2610.00398,1,partial,unresolved TeX includes,wipsnet.tex: appendix,other target; source inspection required
-1,2610.00398,1,partial,unresolved TeX includes,wipsnet.tex: discussion,other target; source inspection required
-1,2610.00398,1,partial,unresolved TeX includes,wipsnet.tex: intro,other target; source inspection required
-1,2610.00398,1,partial,unresolved TeX includes,wipsnet.tex: methods,other target; source inspection required
-1,2610.00398,1,partial,unresolved TeX includes,wipsnet.tex: results,other target; source inspection required
-1,2610.00531,1,partial,unresolved TeX includes,sections/supp_sections/05_supp_iclr.tex: |,other target; source inspection required
-1,2610.00581,1,partial,unresolved TeX includes,"The_Anatomy_of_Commodity_Risk_-_Micro,_Market_and_Economy-Wide_Sources.tex: Tables/sensitivities",other target; source inspection required
-1,2610.00704,1,partial,unresolved TeX includes,main.tex: #2,macro-like target; source inspection required
-1,2610.00704,2,partial,unresolved TeX includes,main.tex: #2,macro-like target; source inspection required
-1,2610.01045,2,partial,unresolved TeX includes,main_full.tex: tables/#1.tex,macro-like target; source inspection required
-1,2610.01132,1,partial,unresolved TeX includes,NC_Torus_Truncations.tex: #1,macro-like target; source inspection required
-1,2610.01153,1,partial,unresolved TeX includes,main_arxiv.tex: math_commands.tex,other target; source inspection required
-1,2610.01293,1,partial,unresolved TeX includes,audiojev.tex: generated_rd_skl_v1/#1,macro-like target; source inspection required
-1,2610.01437,1,partial,unresolved TeX includes,Agentic_wireless_DT_r1.tex: macro,other target; source inspection required
-1,2610.01593,1,partial,unresolved TeX includes,ms.tex: #1,macro-like target; source inspection required
-1,2610.01593,2,partial,unresolved TeX includes,ms.tex: #1,macro-like target; source inspection required
-1,2610.01736,1,failed,missing sources directory,,recorded failure; source inspection required
-1,2610.01743,1,partial,unresolved TeX includes,cylinder.tex: tab_mi250x,other target; source inspection required
-1,2610.01848,1,failed,missing sources directory,,recorded failure; source inspection required
-1,2610.01942,1,partial,unresolved TeX includes,iclr2027_conference.tex: sec/1_Introduction,other target; source inspection required
-1,2610.01942,1,partial,unresolved TeX includes,tex/plots.tex: #1,macro-like target; source inspection required
-1,2610.01947,1,partial,unresolved TeX includes,iclr2027_conference.tex: paper/iclr2027/latentchem_transfer_appendix.tex,other target; source inspection required
-1,2610.01984,1,partial,unresolved TeX includes,main.tex: checklist.tex,other target; source inspection required
-1,2610.01997,1,partial,unresolved TeX includes,Swiss_system_efficacy_competitiveness_trade_off.tex: Figure_A1_efficacy_stakeless_alternative_ranking_systems,other target; source inspection required
-1,2610.02202,1,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-1,2610.02286,1,partial,unresolved TeX includes,bootloops.tex: glyphtounicode,library-like target; source inspection required
-1,2610.02435,1,failed,missing sources directory,,recorded failure; source inspection required
-1,2610.02462,1,partial,unresolved TeX includes,split_references.tex: }[1],other target; source inspection required
-2,2604.15588,1,failed,missing sources directory,,recorded failure; source inspection required
-2,2604.15622,3,partial,unresolved TeX includes,versions.tex: #1,macro-like target; source inspection required
-2,2604.15645,2,partial,unresolved TeX includes,_main.tex: sections/PINNACLE,other target; source inspection required
-2,2604.15652,1,partial,unresolved TeX includes,main.tex: sec/3_method,other target; source inspection required
-2,2604.15652,2,partial,unresolved TeX includes,main.tex: sec/3_method,other target; source inspection required
-2,2604.15895,1,partial,unresolved TeX includes,EuMW_Paper_LaTeX_Template_V6.tex: EuMW_modify_IEEEtran_18b_CTAN_V6,other target; source inspection required
-2,2604.15928,1,partial,unresolved TeX includes,Bisymbols_15_avril_2026_.tex: xy,library-like target; source inspection required
-2,2604.15928,1,partial,unresolved TeX includes,Bisymbols_15_avril_2026_.tex: xyidioms.tex,other target; source inspection required
-2,2604.15997,1,partial,unresolved TeX includes,main_revised.tex: ACRONYMS.tex,other target; source inspection required
-2,2604.16021,1,partial,unresolved TeX includes,main.tex: #2,macro-like target; source inspection required
-2,2604.16021,2,partial,unresolved TeX includes,main.tex: #2,macro-like target; source inspection required
-2,2604.16063,1,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-2,2604.16063,2,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-2,2604.16063,3,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-2,2604.16311,1,failed,missing sources directory,,recorded failure; source inspection required
-2,2604.16653,1,partial,unresolved TeX includes,main.tex: Macro.tex,other target; source inspection required
-2,2604.16660,1,partial,unresolved TeX includes,main.tex: xy,library-like target; source inspection required
-2,2604.16739,1,partial,unresolved TeX includes,ms.tex: Minimal_RP2_Triang,other target; source inspection required
-2,2604.16834,1,partial,unresolved TeX includes,main.tex: sections/abstract,other target; source inspection required
-2,2604.16910,1,partial,unresolved TeX includes,main.tex: Group-wise-Comparison,other target; source inspection required
-2,2604.16910,2,partial,unresolved TeX includes,main.tex: Group-wise-Comparison,other target; source inspection required
-2,2604.16910,3,partial,unresolved TeX includes,main.tex: Group-wise-Comparison,other target; source inspection required
-2,2604.16946,1,partial,unresolved TeX includes,duality.tex: xy,library-like target; source inspection required
-2,2604.17004,1,partial,unresolved TeX includes,main.tex: mak,other target; source inspection required
-2,2604.17053,1,failed,missing sources directory,,recorded failure; source inspection required
-2,2604.17507,2,failed,missing sources directory,,recorded failure; source inspection required
-2,2604.17571,1,partial,unresolved TeX includes,main.tex: figure/disp_bull's-eye/disp_bull's-eye.tex,other target; source inspection required
-2,2604.17619,1,partial,unresolved TeX includes,_04192026_averaging-lie-algebra-actions.tex: diagxy,library-like target; source inspection required
-2,2604.17619,1,partial,unresolved TeX includes,_04192026_averaging-lie-algebra-actions.tex: xy,library-like target; source inspection required
-2,2604.17619,2,partial,unresolved TeX includes,_07082026_Transverse-Averaging-and-Homogeneous-Spaces.tex: diagxy,library-like target; source inspection required
-2,2604.17619,2,partial,unresolved TeX includes,_07082026_Transverse-Averaging-and-Homogeneous-Spaces.tex: xy,library-like target; source inspection required
-2,2604.17622,1,partial,unresolved TeX includes,main_paper.tex: Sections/Introduction,other target; source inspection required
-2,2604.17671,1,partial,unresolved TeX includes,GB.tex: xy,library-like target; source inspection required
-2,2604.17671,2,partial,unresolved TeX includes,GB.tex: xy,library-like target; source inspection required
-2,2604.17671,3,partial,unresolved TeX includes,GB.tex: xy,library-like target; source inspection required
-2,2604.17908,1,partial,unresolved TeX includes,siammain.tex: tmp_\jobname_abstract.tex,macro-like target; source inspection required
-2,2604.17908,1,partial,unresolved TeX includes,siammain.tex: tmp_\jobname_header.tex,macro-like target; source inspection required
-2,2604.17965,1,partial,unresolved TeX includes,main.tex: sec/3_Experiments,other target; source inspection required
-2,2604.17990,1,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-2,2604.18044,1,partial,unresolved TeX includes,main.tex: pythonlisting,other target; source inspection required
-2,2604.18122,1,failed,missing sources directory,,recorded failure; source inspection required
-2,2604.18225,1,partial,unresolved TeX includes,backup/main.tex: conclusion,other target; source inspection required
-2,2604.18225,1,partial,unresolved TeX includes,backup/main.tex: experiments,other target; source inspection required
-2,2604.18225,1,partial,unresolved TeX includes,backup/main.tex: intro,other target; source inspection required
-2,2604.18225,1,partial,unresolved TeX includes,backup/main.tex: method,other target; source inspection required
-2,2604.18225,1,partial,unresolved TeX includes,backup/main.tex: relatedwork,other target; source inspection required
-2,2604.18225,2,partial,unresolved TeX includes,backup/main.tex: conclusion,other target; source inspection required
-2,2604.18225,2,partial,unresolved TeX includes,backup/main.tex: experiments,other target; source inspection required
-2,2604.18225,2,partial,unresolved TeX includes,backup/main.tex: intro,other target; source inspection required
-2,2604.18225,2,partial,unresolved TeX includes,backup/main.tex: method,other target; source inspection required
-2,2604.18225,2,partial,unresolved TeX includes,backup/main.tex: relatedwork,other target; source inspection required
-2,2604.18225,3,partial,unresolved TeX includes,backup/main.tex: conclusion,other target; source inspection required
-2,2604.18225,3,partial,unresolved TeX includes,backup/main.tex: experiments,other target; source inspection required
-2,2604.18225,3,partial,unresolved TeX includes,backup/main.tex: intro,other target; source inspection required
-2,2604.18225,3,partial,unresolved TeX includes,backup/main.tex: method,other target; source inspection required
-2,2604.18225,3,partial,unresolved TeX includes,backup/main.tex: relatedwork,other target; source inspection required
-2,2604.18247,1,partial,unresolved TeX includes,Sections/notation.tex: Figures/bits,other target; source inspection required
-2,2604.18356,1,partial,unresolved TeX includes,main_arxiv.tex: content/conclusion.tex,other target; source inspection required
-2,2604.18373,1,partial,unresolved TeX includes,Main.tex: AI_Behaviors,other target; source inspection required
-2,2604.18395,1,partial,unresolved TeX includes,cmds.tex: #1,macro-like target; source inspection required
-2,2604.18395,1,partial,unresolved TeX includes,cmds.tex: glyphtounicode,library-like target; source inspection required
-2,2604.18470,1,partial,unresolved TeX includes,main.tex: #1,macro-like target; source inspection required
-2,2604.18475,1,partial,unresolved TeX includes,p2-rr-sns-arxiv-version.tex: xy,library-like target; source inspection required
-2,2604.18568,1,partial,unresolved TeX includes,main.tex: xy,library-like target; source inspection required
-2,2604.18568,2,partial,unresolved TeX includes,main.tex: xy,library-like target; source inspection required
-2,2604.18576,5,partial,unresolved TeX includes,sections/results.tex: analysis/markov_ablation_rows,other target; source inspection required
-2,2604.18705,1,partial,unresolved TeX includes,main.tex: Tables/delta_tables/S\spin\partext_L\angmom.tex,macro-like target; source inspection required
-2,2604.18705,1,partial,unresolved TeX includes,main.tex: Tables/delta_tables/S\spin_L\angmom.tex,macro-like target; source inspection required
-2,2604.18705,2,partial,unresolved TeX includes,main-v2.tex: Tables/delta_tables/S\spin\partext_L\angmom.tex,macro-like target; source inspection required
-2,2604.18705,2,partial,unresolved TeX includes,main-v2.tex: Tables/delta_tables/S\spin_L\angmom.tex,macro-like target; source inspection required
-2,2604.18718,1,partial,unresolved TeX includes,main.tex: generated/context_summary_macros.tex,other target; source inspection required
-2,2604.18821,1,partial,unresolved TeX includes,main.tex: #1,macro-like target; source inspection required
-2,2604.19122,1,partial,unresolved TeX includes,05April_main.tex: #2,macro-like target; source inspection required
-2,2604.19246,1,partial,unresolved TeX includes,main.tex: #1,macro-like target; source inspection required
-2,2604.19246,2,partial,unresolved TeX includes,main.tex: #1,macro-like target; source inspection required
-2,2604.19254,2,partial,unresolved TeX includes,iclr2027_conference.tex: #1,macro-like target; source inspection required
-2,2604.19286,1,partial,unresolved TeX includes,main_cut.tex: #1,macro-like target; source inspection required
-2,2604.19341,2,partial,unresolved TeX includes,main.tex: #1,macro-like target; source inspection required
-2,2604.19464,1,failed,missing sources directory,,recorded failure; source inspection required
-2,2604.19473,1,partial,unresolved TeX includes,iclr2026_conference.tex: sec/6_Appendix,other target; source inspection required
-2,2604.19599,1,partial,unresolved TeX includes,main.tex: macros,other target; source inspection required
-2,2604.19628,1,partial,unresolved TeX includes,paper.tex: algorithms/coarse.tex,other target; source inspection required
-2,2604.19628,1,partial,unresolved TeX includes,paper.tex: algorithms/data.tex,other target; source inspection required
-2,2604.19628,1,partial,unresolved TeX includes,paper.tex: algorithms/disassembling.tex,other target; source inspection required
-2,2604.19628,1,partial,unresolved TeX includes,paper.tex: algorithms/text.tex,other target; source inspection required
-2,2604.19701,1,partial,unresolved TeX includes,PrhoGW.tex: epsf,library-like target; source inspection required
-2,2604.19713,1,partial,unresolved TeX includes,TheIntegralChowRingofKontsevichOpenDegree2.tex: xy,library-like target; source inspection required
-2,2604.19713,2,partial,unresolved TeX includes,TheIntegralChowRingofKontsevichOpenDegree2.tex: xy,library-like target; source inspection required
-2,2604.19713,3,partial,unresolved TeX includes,main.tex: xy,library-like target; source inspection required
-2,2604.19849,1,partial,unresolved TeX includes,main.tex: epsf,library-like target; source inspection required
-2,2604.19986,1,partial,unresolved TeX includes,NM_Thesis_Revised.tex: chp2_Revised,other target; source inspection required
-2,2604.19986,1,partial,unresolved TeX includes,NM_Thesis_Revised.tex: chp3_Revised,other target; source inspection required
-2,2604.19986,1,partial,unresolved TeX includes,NM_Thesis_Revised.tex: chp4_Revised,other target; source inspection required
-2,2604.19986,1,partial,unresolved TeX includes,NM_Thesis_Revised.tex: chp5_Revised,other target; source inspection required
-2,2604.19986,1,partial,unresolved TeX includes,NM_Thesis_Revised.tex: chp6_Revised,other target; source inspection required
-2,2604.19986,1,partial,unresolved TeX includes,NM_Thesis_Revised.tex: chp7_Revised,other target; source inspection required
-2,2604.20017,1,partial,unresolved TeX includes,0_main.tex: pythonlisting,other target; source inspection required
-2,2604.20051,1,partial,unresolved TeX includes,neurips_2026.tex: Introduction,other target; source inspection required
-2,2604.20051,2,partial,unresolved TeX includes,neurips_2026.tex: Introduction,other target; source inspection required
-2,2604.20100,1,partial,unresolved TeX includes,paper.tex: sections/Approach,other target; source inspection required
-2,2604.20100,2,partial,unresolved TeX includes,paper.tex: sections/Approach,other target; source inspection required
-2,2604.20134,1,partial,unresolved TeX includes,main.tex: 1_abstract,other target; source inspection required
-2,2604.20223,1,partial,unresolved TeX includes,representability_and_non-rationality__1_.tex: xypic,library-like target; source inspection required
-2,2604.20425,1,partial,unresolved TeX includes,nonlinear.tex: xy,library-like target; source inspection required
-3,2604.00538,1,partial,unresolved TeX includes,main.tex: sections/0_Abstract,other target; source inspection required
-3,2604.00558,1,partial,unresolved TeX includes,icme2026_template_anonymized.tex: icme2026_template_appendix,other target; source inspection required
-3,2604.00624,1,partial,unresolved TeX includes,cps_on_binomial_random_260331.tex: xy,library-like target; source inspection required
-3,2604.00638,1,partial,unresolved TeX includes,GPIdeals.tex: 06vr,other target; source inspection required
-3,2604.00643,1,partial,unresolved TeX includes,sample-sigconf-authordraft.tex: text/part2_CLEAR,other target; source inspection required
-3,2604.01046,1,partial,unresolved TeX includes,Wersja1/Algorytm/ReprezetationOfSets.tex: Wersja1/Algorytm/SetsForBrusselator,other target; source inspection required
-3,2604.01079,1,partial,unresolved TeX includes,main.tex: abstract,other target; source inspection required
-3,2604.01079,1,partial,unresolved TeX includes,main.tex: evaluation,other target; source inspection required
-3,2604.01079,1,partial,unresolved TeX includes,main.tex: introduction,other target; source inspection required
-3,2604.01079,1,partial,unresolved TeX includes,main.tex: preliminaries,other target; source inspection required
-3,2604.01139,1,partial,unresolved TeX includes,projectivity.tex: appendix-literature.tex,other target; source inspection required
-3,2604.01139,2,partial,unresolved TeX includes,projectivity.tex: appendix-literature.tex,other target; source inspection required
-3,2604.01197,1,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, error $\varepsilon$ and failure success $\delta$",macro-like target; source inspection required
-3,2604.01197,2,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, error $\varepsilon$ and failure success $\delta$",macro-like target; source inspection required
-3,2604.01197,3,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, lightcone radius $s$, error $\varepsilon$ and failure success $\delta$",macro-like target; source inspection required
-3,2604.01197,4,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, lightcone radius $s$, error $\varepsilon$ and failure success $\delta$",macro-like target; source inspection required
-3,2604.01290,1,partial,unresolved TeX includes,draft_main.tex: colordvi.tex,other target; source inspection required
-3,2604.01290,2,partial,unresolved TeX includes,draft_main.tex: colordvi.tex,other target; source inspection required
-3,2604.01294,1,partial,unresolved TeX includes,TreeRing_Nbody.tex: ./newcommand,other target; source inspection required
-3,2604.01298,1,partial,unresolved TeX includes,Paper.tex: brier,other target; source inspection required
-3,2604.01298,1,partial,unresolved TeX includes,Paper.tex: brier_difference,other target; source inspection required
-3,2604.01298,1,partial,unresolved TeX includes,Paper.tex: confidence,other target; source inspection required
-3,2604.01298,1,partial,unresolved TeX includes,Paper.tex: dataset,other target; source inspection required
-3,2604.01298,1,partial,unresolved TeX includes,Paper.tex: ece,other target; source inspection required
-3,2604.01298,1,partial,unresolved TeX includes,Paper.tex: profit,other target; source inspection required
-3,2604.01645,1,partial,unresolved TeX includes,cmds.tex: glyphtounicode,library-like target; source inspection required
-3,2604.01645,2,partial,unresolved TeX includes,cmds.tex: glyphtounicode,library-like target; source inspection required
-3,2604.01645,3,partial,unresolved TeX includes,cmds.tex: glyphtounicode,library-like target; source inspection required
-3,2604.01647,1,partial,unresolved TeX includes,pearc26-submit.tex: sections_submit/01-introduction,other target; source inspection required
-3,2604.01720,1,failed,missing sources directory,,recorded failure; source inspection required
-3,2604.01731,1,partial,unresolved TeX includes,finiteepsilonGJ_v21.tex: xypic,library-like target; source inspection required
-3,2604.01732,1,partial,unresolved TeX includes,TinLatex.tex: dih.tex,other target; source inspection required
-3,2604.01732,2,partial,unresolved TeX includes,TinLatex.tex: dih.tex,other target; source inspection required
-3,2604.01754,1,partial,unresolved TeX includes,sections/methods.tex: |,other target; source inspection required
-3,2604.01754,2,partial,unresolved TeX includes,sections/methods.tex: |,other target; source inspection required
-3,2604.01762,1,partial,unresolved TeX includes,sections/appendix.tex: tables/Commonsense_dataset,other target; source inspection required
-3,2604.01781,1,partial,unresolved TeX includes,Endo-header.tex: xypic,library-like target; source inspection required
-3,2604.01787,1,failed,missing sources directory,,recorded failure; source inspection required
-3,2604.01852,1,partial,unresolved TeX includes,main.tex: *,other target; source inspection required
-3,2604.01931,1,partial,unresolved TeX includes,distinctioncuspidalpartII.tex: xypic,library-like target; source inspection required
-3,2604.01938,1,partial,unresolved TeX includes,degree_of_optimality.tex: pending,other target; source inspection required
-3,2604.01938,2,partial,unresolved TeX includes,degree_of_optimality.tex: pending,other target; source inspection required
-3,2604.01938,3,partial,unresolved TeX includes,degree_of_optimality.tex: pending,other target; source inspection required
-3,2604.01938,4,partial,unresolved TeX includes,degree_of_optimality.tex: pending,other target; source inspection required
-3,2604.01938,5,partial,unresolved TeX includes,degree_of_optimality.tex: pending,other target; source inspection required
-3,2604.01938,6,partial,unresolved TeX includes,degree_of_optimality.tex: pending,other target; source inspection required
-3,2604.01938,7,partial,unresolved TeX includes,degree_of_optimality.tex: pending,other target; source inspection required
-3,2604.02115,1,partial,unresolved TeX includes,Ramsey.tex: epsf,library-like target; source inspection required
-3,2604.02115,2,partial,unresolved TeX includes,Ramsey_Minimal_Graphs.tex: epsf,library-like target; source inspection required
-3,2604.02346,1,partial,unresolved TeX includes,main_seperate.tex: section_folder/Appendix,other target; source inspection required
-3,2604.02530,3,partial,unresolved TeX includes,10_appendix.tex: 10_appendix_v1_c.tex,other target; source inspection required
-3,2604.02601,1,partial,unresolved TeX includes,Main.tex: Intro,other target; source inspection required
-3,2604.02601,2,partial,unresolved TeX includes,Main.tex: Intro,other target; source inspection required
-3,2604.02904,1,failed,missing sources directory,,recorded failure; source inspection required
-3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_XKbardominated_deg_d_cover_curve,other target; source inspection required
-3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_counter_example,other target; source inspection required
-3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_deg_d_ab_var,other target; source inspection required
-3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_deg_d_cover_ab_var_dominating_X,other target; source inspection required
-3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_deg_d_cover_constant_var_dominating_X,other target; source inspection required
-3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_pf_main_thm_1,other target; source inspection required
-3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_pf_main_thm_2,other target; source inspection required
-3,2604.03023,1,partial,unresolved TeX includes,main.tex: Chapters/Abstract,other target; source inspection required
-3,2604.03023,1,partial,unresolved TeX includes,main.tex: Chapters/Conclusion.tex,other target; source inspection required
-3,2604.03023,1,partial,unresolved TeX includes,main.tex: Chapters/Evaluation.tex,other target; source inspection required
-3,2604.03023,1,partial,unresolved TeX includes,main.tex: Chapters/Introduction,other target; source inspection required
-3,2604.03023,1,partial,unresolved TeX includes,main.tex: Chapters/Methodology,other target; source inspection required
-3,2604.03042,1,partial,unresolved TeX includes,root.tex: Sections/Introduction.tex,other target; source inspection required
-3,2604.03042,2,partial,unresolved TeX includes,root.tex: Sections/Introduction.tex,other target; source inspection required
-3,2604.03053,1,failed,no \documentclass root,,recorded failure; source inspection required
-3,2604.03062,1,partial,unresolved TeX includes,new_version_for_R.tex: pdfmsym,other target; source inspection required
-3,2604.03080,1,partial,unresolved TeX includes,hmw-pse-4-3-26.tex: xy,library-like target; source inspection required
-3,2604.03080,2,partial,unresolved TeX includes,hmw-pse-v1.tex: xy,library-like target; source inspection required
-3,2604.03342,1,partial,unresolved TeX includes,manuscript.tex: proof,other target; source inspection required
-3,2604.03587,1,partial,unresolved TeX includes,headers/lqa/appendix.tex: appendix-labels-loader,other target; source inspection required
-3,2604.03862,1,partial,unresolved TeX includes,mainfile.tex: Discussion,other target; source inspection required
-3,2604.04016,1,partial,unresolved TeX includes,tex_main/7_Supplement_revised_2.tex: tex_FIG/appendix_object_feature,other target; source inspection required
-3,2604.04066,1,partial,unresolved TeX includes,main.tex: sections/Conclusions,other target; source inspection required
-3,2604.04196,1,partial,unresolved TeX includes,thesis.tex: },other target; source inspection required
-3,2604.04328,1,partial,unresolved TeX includes,arxiv.tex: |;,other target; source inspection required
-3,2604.04328,2,partial,unresolved TeX includes,arxiv.tex: |;,other target; source inspection required
-3,2604.04373,1,partial,unresolved TeX includes,defns.tex: mathlig,other target; source inspection required
-3,2604.04409,2,partial,unresolved TeX includes,main.tex: section/Introduction,other target; source inspection required
-3,2604.04448,1,partial,unresolved TeX includes,experiment.tex: tables/srs_detail,other target; source inspection required
-3,2604.04454,1,partial,unresolved TeX includes,Main.tex: supplementary,other target; source inspection required
-3,2604.04520,1,partial,unresolved TeX includes,nonreciprocal.tex: glyphtounicode,library-like target; source inspection required
-3,2604.04520,2,partial,unresolved TeX includes,nonreciprocal.tex: glyphtounicode,library-like target; source inspection required
-3,2604.04553,1,partial,unresolved TeX includes,Multiplicity_for_integers__1_.tex: epsf,library-like target; source inspection required
-3,2604.04626,1,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-3,2604.04704,1,failed,missing sources directory,,recorded failure; source inspection required
-3,2604.04737,1,partial,unresolved TeX includes,bare_jrnl_new_sample4.tex: reference,other target; source inspection required
-3,2604.04737,2,partial,unresolved TeX includes,bare_jrnl_new_sample4.tex: reference,other target; source inspection required
-3,2604.04905,1,partial,unresolved TeX includes,content/ClickXR.tex: content/01-introduction,other target; source inspection required
-3,2604.04942,1,partial,unresolved TeX includes,main.tex: definitions,other target; source inspection required
-3,2604.05126,1,partial,unresolved TeX includes,main_aps.tex: sections/0Abstract,other target; source inspection required
-3,2604.05280,1,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-3,2604.05411,1,partial,unresolved TeX includes,brs-revised.tex: xypic,library-like target; source inspection required
-3,2604.05481,1,partial,unresolved TeX includes,Sections/5_Qualitative_analysis.tex: pics_tabs/RQ1_N1,other target; source inspection required
-3,2604.05481,1,partial,unresolved TeX includes,Sections/5_Qualitative_analysis.tex: pics_tabs/RQ1_V1,other target; source inspection required
-4,2603.25706,1,partial,unresolved TeX includes,sec/4_experiment.tex: tables/Weaver_bench,other target; source inspection required
-4,2603.25706,1,partial,unresolved TeX includes,sec/X_suppl.tex: supp/Weaver_bench,other target; source inspection required
-4,2603.25706,2,partial,unresolved TeX includes,sec/4_experiment.tex: tables/Weaver_bench,other target; source inspection required
-4,2603.25706,2,partial,unresolved TeX includes,sec/X_suppl.tex: supp/Weaver_bench,other target; source inspection required
-4,2603.25931,1,partial,unresolved TeX includes,main.tex: sec/3_Preliminary,other target; source inspection required
-4,2603.26092,1,partial,unresolved TeX includes,main.tex: sec/3_methods,other target; source inspection required
-4,2603.26141,1,partial,unresolved TeX includes,main.tex: Chapter0/chapter0,other target; source inspection required
-4,2603.26366,1,partial,unresolved TeX includes,draft.tex: [height=#1],macro-like target; source inspection required
-4,2603.26366,2,partial,unresolved TeX includes,draft.tex: [height=#1],macro-like target; source inspection required
-4,2603.26479,1,partial,unresolved TeX includes,0main.tex: def-com,other target; source inspection required
-4,2603.26536,1,partial,unresolved TeX includes,article.tex: epsf,library-like target; source inspection required
-4,2603.26536,2,partial,unresolved TeX includes,article.tex: epsf,library-like target; source inspection required
-4,2603.26710,1,failed,missing sources directory,,recorded failure; source inspection required
-4,2603.26860,1,partial,unresolved TeX includes,Population_outbreaks_RevII.tex: epsf.tex,library-like target; source inspection required
-4,2603.26860,2,partial,unresolved TeX includes,Population_outbreaks_RevIV.tex: epsf.tex,library-like target; source inspection required
-4,2603.27433,1,partial,unresolved TeX includes,main.tex: *,other target; source inspection required
-4,2603.27478,1,partial,unresolved TeX includes,docsiamart.tex: tmp_\jobname_abstract.tex,macro-like target; source inspection required
-4,2603.27478,1,partial,unresolved TeX includes,docsiamart.tex: tmp_\jobname_alg.tex,macro-like target; source inspection required
-4,2603.27478,1,partial,unresolved TeX includes,docsiamart.tex: tmp_\jobname_fig.tex,macro-like target; source inspection required
-4,2603.27478,1,partial,unresolved TeX includes,docsiamart.tex: tmp_\jobname_header.tex,macro-like target; source inspection required
-4,2603.27478,1,partial,unresolved TeX includes,docsiamart.tex: tmp_\jobname_simpletable.tex,macro-like target; source inspection required
-4,2603.27478,1,partial,unresolved TeX includes,docsiamart.tex: tmp_\jobname_table.tex,macro-like target; source inspection required
-4,2603.27478,1,partial,unresolved TeX includes,docsiamart.tex: tmp_\jobname_tikz.tex,macro-like target; source inspection required
-4,2603.27525,1,partial,unresolved TeX includes,arXiv-PaperII-Degenerate-Hyperbolic-Observability-2026.03.28.tex: xy,library-like target; source inspection required
-4,2603.27600,1,partial,unresolved TeX includes,draft_arxiv.tex: journals,other target; source inspection required
-4,2603.27610,1,partial,unresolved TeX includes,IlinskayaShevchenko_arXiv.tex: epsf,library-like target; source inspection required
-4,2603.27614,1,partial,unresolved TeX includes,ACT2026-main.tex: diagxy,library-like target; source inspection required
-4,2603.27753,1,partial,unresolved TeX includes,paper.tex: tables/correlation_np_reparam_samples.tex,other target; source inspection required
-4,2603.27839,1,partial,unresolved TeX includes,main.tex: figs/CATMADS_constrained_poll1,other target; source inspection required
-4,2603.27839,1,partial,unresolved TeX includes,main.tex: figs/CATMADS_constrained_poll2,other target; source inspection required
-4,2603.27839,2,partial,unresolved TeX includes,main.tex: CATMADS_constrained_poll1.tex,other target; source inspection required
-4,2603.27839,2,partial,unresolved TeX includes,main.tex: CATMADS_constrained_poll2.tex,other target; source inspection required
-4,2603.27839,2,partial,unresolved TeX includes,main.tex: CATMADS_local_minimum.tex,other target; source inspection required
-4,2603.27876,1,partial,unresolved TeX includes,main.tex: main_SI_body.tex,other target; source inspection required
-4,2603.27876,1,partial,unresolved TeX includes,main.tex: utils/customCommands_SI.tex,other target; source inspection required
-4,2603.27876,2,partial,unresolved TeX includes,main.tex: main_SI_body.tex,other target; source inspection required
-4,2603.27876,2,partial,unresolved TeX includes,main.tex: utils/customCommands_SI.tex,other target; source inspection required
-4,2603.27937,1,partial,unresolved TeX includes,ICBS.tex: xy,library-like target; source inspection required
-4,2603.27949,1,failed,missing sources directory,,recorded failure; source inspection required
-4,2603.28167,1,partial,unresolved TeX includes,main.tex: epsf,library-like target; source inspection required
-4,2603.28231,1,partial,unresolved TeX includes,main.tex: C4_mounted,other target; source inspection required
-4,2603.28231,1,partial,unresolved TeX includes,main.tex: setup_nonreactive,other target; source inspection required
-4,2603.28290,1,partial,unresolved TeX includes,draft.tex: Experimental_Results,other target; source inspection required
-4,2603.28318,1,partial,unresolved TeX includes,ISAC_inThe3GPP_NR.tex: preamble.tex,other target; source inspection required
-4,2603.28318,2,partial,unresolved TeX includes,ISAC_inThe3GPP_NR.tex: preamble.tex,other target; source inspection required
-4,2603.28318,3,partial,unresolved TeX includes,ISAC_inThe3GPP_NR.tex: preamble.tex,other target; source inspection required
-4,2603.28318,4,partial,unresolved TeX includes,ISAC_inThe3GPP_NR.tex: preamble.tex,other target; source inspection required
-4,2603.28318,5,partial,unresolved TeX includes,ISAC_inThe3GPP_NR.tex: preamble.tex,other target; source inspection required
-4,2603.28318,6,partial,unresolved TeX includes,ISAC_inThe3GPP_NR.tex: preamble.tex,other target; source inspection required
-4,2603.28326,1,partial,unresolved TeX includes,main.tex: *,other target; source inspection required
-4,2603.28351,1,failed,missing sources directory,,recorded failure; source inspection required
-4,2603.28351,2,failed,missing sources directory,,recorded failure; source inspection required
-4,2603.28408,1,partial,unresolved TeX includes,aaskaii_template.tex: journal-names,other target; source inspection required
-4,2603.28410,1,partial,unresolved TeX includes,uai2026-template.tex: uai2026-template/supplementary,other target; source inspection required
-4,2603.28546,1,partial,unresolved TeX includes,main.tex: cite,other target; source inspection required
-4,2603.28546,2,partial,unresolved TeX includes,main.tex: cite,other target; source inspection required
-4,2603.29409,1,partial,unresolved TeX includes,main.tex: sec/2_3_related_works_preliminary,other target; source inspection required
-4,2603.29409,1,partial,unresolved TeX includes,main.tex: sec/4_method,other target; source inspection required
-4,2603.29409,1,partial,unresolved TeX includes,main.tex: sec/5_experiments,other target; source inspection required
-4,2603.29409,1,partial,unresolved TeX includes,main.tex: sec/6_conclusion,other target; source inspection required
-4,2603.29930,1,partial,unresolved TeX includes,Chase.tex: Chases_Lemma,other target; source inspection required
-4,2603.29930,2,partial,unresolved TeX includes,Chase.tex: Chases_Lemma,other target; source inspection required
-4,2603.29994,1,partial,unresolved TeX includes,Main.tex: introduction,other target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: ../../../figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: ../../../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: ../../figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: ../../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: ../figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: ../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: triadic_cognitive_architecture/paper/figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: ../../../figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: ../../../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: ../../figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: ../../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: ../figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: ../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: triadic_cognitive_architecture/paper/figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: ../../../figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: ../../../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: ../../figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: ../../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: ../figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: ../triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: triadic_cognitive_architecture/figures/#1,macro-like target; source inspection required
-4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: triadic_cognitive_architecture/paper/figures/#1,macro-like target; source inspection required
-4,2604.00051,1,partial,unresolved TeX includes,osid_2e.tex: xy,library-like target; source inspection required
-4,2604.00141,1,failed,no \documentclass root,,recorded failure; source inspection required
-4,2604.00335,1,partial,unresolved TeX includes,Preamble.tex: xy,library-like target; source inspection required
-4,2604.00423,1,partial,unresolved TeX includes,cmds.tex: glyphtounicode,library-like target; source inspection required
-4,2604.00429,1,partial,unresolved TeX includes,main.tex: appendix,other target; source inspection required
-4,2604.00429,2,partial,unresolved TeX includes,main.tex: appendix,other target; source inspection required
-4,2604.00529,1,partial,unresolved TeX includes,colm2026_conference.tex: ./Sections/abstract,other target; source inspection required
-4,2604.00529,1,partial,unresolved TeX includes,colm2026_conference.tex: ./Sections/background,other target; source inspection required
-4,2604.00529,1,partial,unresolved TeX includes,colm2026_conference.tex: ./Sections/conclusion,other target; source inspection required
-4,2604.00529,1,partial,unresolved TeX includes,colm2026_conference.tex: ./Sections/introduction,other target; source inspection required
-4,2604.00529,1,partial,unresolved TeX includes,colm2026_conference.tex: ./Sections/methods,other target; source inspection required
-4,2604.00529,1,partial,unresolved TeX includes,colm2026_conference.tex: ./Sections/results,other target; source inspection required
-5,2603.15664,1,partial,unresolved TeX includes,paper.tex: glyphtounicode,library-like target; source inspection required
-5,2603.15817,1,partial,unresolved TeX includes,main.tex: preamble,other target; source inspection required
-5,2603.15817,2,partial,unresolved TeX includes,main.tex: preamble,other target; source inspection required
-5,2603.15817,3,partial,unresolved TeX includes,arxiv.tex: preamble,other target; source inspection required
-5,2603.15987,1,partial,unresolved TeX includes,main.tex: appendix.tex,other target; source inspection required
-5,2603.16099,1,partial,unresolved TeX includes,section/Experiments.tex: table/worldscore,other target; source inspection required
-5,2603.16222,1,partial,unresolved TeX includes,final__1_.tex: epsf,library-like target; source inspection required
-5,2603.16326,1,partial,unresolved TeX includes,Akagi_Chen_25_paper3.tex: },other target; source inspection required
-5,2603.16326,2,partial,unresolved TeX includes,Akagi_Chen_25_paper3.tex: },other target; source inspection required
-5,2603.16352,1,partial,unresolved TeX includes,main.tex: appendix/Appendix_arXiv,other target; source inspection required
-5,2603.16516,1,partial,unresolved TeX includes,LS_IEEE.tex: }[1],other target; source inspection required
-5,2603.16516,2,partial,unresolved TeX includes,manuscript.tex: }[1],other target; source inspection required
-5,2603.16592,1,partial,unresolved TeX includes,beuthMain.tex: mathenv.tex,other target; source inspection required
-5,2603.16606,1,failed,missing sources directory,,recorded failure; source inspection required
-5,2603.16606,2,failed,missing sources directory,,recorded failure; source inspection required
-5,2603.16718,1,failed,missing sources directory,,recorded failure; source inspection required
-5,2603.16735,1,partial,unresolved TeX includes,TSP_template.tex: Definitions/unicode,other target; source inspection required
-5,2603.16735,2,partial,unresolved TeX includes,TSP_template.tex: Definitions/unicode,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: resources/math_macro,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: resources/packages,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: sec/0_abstract,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: sec/1_intro,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: sec/2_related,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: sec/3_method,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: sec/4_experiments,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: sec/5_conclusion,other target; source inspection required
-5,2603.16859,1,partial,unresolved TeX includes,mac_automl.tex: sec/append,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: resources/math_macro,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: resources/packages,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: sec/0_abstract,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: sec/1_intro,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: sec/2_related,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: sec/3_method,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: sec/4_experiments,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: sec/5_conclusion,other target; source inspection required
-5,2603.16859,2,partial,unresolved TeX includes,mac_automl.tex: sec/append,other target; source inspection required
-5,2603.16859,3,partial,unresolved TeX includes,sec/4_experiments.tex: tables/main_triplet,other target; source inspection required
-5,2603.16960,1,partial,unresolved TeX includes,main.tex: sections/Appendix,other target; source inspection required
-5,2603.16960,1,partial,unresolved TeX includes,main.tex: sections/relatedWork,other target; source inspection required
-5,2603.16960,2,partial,unresolved TeX includes,main.tex: sections/Appendix,other target; source inspection required
-5,2603.16960,2,partial,unresolved TeX includes,main.tex: sections/relatedWork,other target; source inspection required
-5,2603.16999,1,partial,unresolved TeX includes,draft.tex: epsf,library-like target; source inspection required
-5,2603.16999,2,partial,unresolved TeX includes,draft.tex: epsf,library-like target; source inspection required
-5,2603.17286,1,partial,unresolved TeX includes,paper.tex: xy,library-like target; source inspection required
-5,2603.17286,2,partial,unresolved TeX includes,paper.tex: xy,library-like target; source inspection required
-5,2603.17449,1,partial,unresolved TeX includes,TRiMS.tex: resource/content/appendix,other target; source inspection required
-5,2603.17492,1,partial,unresolved TeX includes,main.tex: sec/3_UAV-CB_dataset,other target; source inspection required
-5,2603.17660,1,partial,unresolved TeX includes,Heights_and_zcl.tex: diagxy,library-like target; source inspection required
-5,2603.17983,1,partial,unresolved TeX includes,Paper_Kahler_Obermaier_NewClassOrthogonalPolynomials_20260318.tex: amssym,other target; source inspection required
-5,2603.18002,1,partial,unresolved TeX includes,main.tex: sec/X_suppl,other target; source inspection required
-5,2603.18016,2,partial,unresolved TeX includes,main.tex: latex/Preliminaries,other target; source inspection required
-5,2603.18016,3,partial,unresolved TeX includes,main.tex: latex/Preliminaries,other target; source inspection required
-5,2603.18102,1,partial,unresolved TeX includes,hwe.tex: sections/9_biography,other target; source inspection required
-5,2603.18241,2,partial,unresolved TeX includes,r1_arxiv.tex: appendix,other target; source inspection required
-5,2603.18264,1,partial,unresolved TeX includes,ModSubcat.tex: ModSubCatMacros,other target; source inspection required
-5,2603.18272,1,partial,unresolved TeX includes,appendix/zero_shot_continuation.tex: tables/zero_shot_appendix/compare_qwens_7b.tex,other target; source inspection required
-5,2603.18272,2,partial,unresolved TeX includes,appendix/zero_shot_continuation.tex: tables/zero_shot_appendix/compare_qwens_7b.tex,other target; source inspection required
-5,2603.18277,1,partial,unresolved TeX includes,Steinbring_Ng_Cosmic_Tensions_Corfu_preprint.tex: epsf,library-like target; source inspection required
-5,2603.18294,1,partial,unresolved TeX includes,main.tex: data/#1,macro-like target; source inspection required
-5,2603.18418,1,partial,unresolved TeX includes,main.tex: sec/X_suppl,other target; source inspection required
-5,2603.18558,2,partial,unresolved TeX includes,main.tex: 00_abstract,other target; source inspection required
-5,2603.18558,2,partial,unresolved TeX includes,main.tex: 01_intro,other target; source inspection required
-5,2603.18558,2,partial,unresolved TeX includes,main.tex: 02_related,other target; source inspection required
-5,2603.18558,2,partial,unresolved TeX includes,main.tex: 03_method,other target; source inspection required
-5,2603.18558,2,partial,unresolved TeX includes,main.tex: 04_experiments,other target; source inspection required
-5,2603.18558,2,partial,unresolved TeX includes,main.tex: 05_conclusion,other target; source inspection required
-5,2603.18743,1,partial,unresolved TeX includes,memento-S-fancy.tex: glyphtounicode,library-like target; source inspection required
-5,2603.18836,3,partial,unresolved TeX includes,eval.tex: tables/eval-x86-arm,other target; source inspection required
-5,2603.18919,1,partial,unresolved TeX includes,main_lncs.tex: supp,other target; source inspection required
-5,2603.19025,1,failed,missing sources directory,,recorded failure; source inspection required
-5,2603.19220,1,partial,unresolved TeX includes,paper.tex: sections/appendix,other target; source inspection required
-5,2603.19220,2,partial,unresolved TeX includes,paper.tex: sections/appendix,other target; source inspection required
-5,2603.19281,1,partial,unresolved TeX includes,main.tex: sections/appendix,other target; source inspection required
-5,2603.19360,1,partial,unresolved TeX includes,main.tex: formatting,other target; source inspection required
-5,2603.19419,1,partial,unresolved TeX includes,Matroid_Resolution_Part_I.tex: xy,library-like target; source inspection required
-5,2603.19419,1,partial,unresolved TeX includes,Matroid_Resolution_Part_I.tex: xypic,library-like target; source inspection required
-5,2603.19419,2,partial,unresolved TeX includes,Matroid_Resolution_Part_I_Draft.tex: xy,library-like target; source inspection required
-5,2603.19419,2,partial,unresolved TeX includes,Matroid_Resolution_Part_I_Draft.tex: xypic,library-like target; source inspection required
-5,2603.19425,1,partial,unresolved TeX includes,main.tex: xypic,library-like target; source inspection required
-5,2603.19638,1,partial,unresolved TeX includes,IR1125.tex: epsf,library-like target; source inspection required
-5,2603.19726,1,partial,unresolved TeX includes,main.tex: chapters/appendixA,other target; source inspection required
-5,2603.19726,1,partial,unresolved TeX includes,main.tex: chapters/appendixB,other target; source inspection required
-5,2603.19758,1,partial,unresolved TeX includes,ArXiv-JournalVer.tex: psfig,other target; source inspection required
-5,2603.19758,2,partial,unresolved TeX includes,ArXiv-JournalVer.tex: psfig,other target; source inspection required
-5,2603.19858,1,partial,unresolved TeX includes,template-tex.tex: chapters/00_abstract,other target; source inspection required
-5,2603.19908,1,partial,unresolved TeX includes,main.tex: xy,library-like target; source inspection required
-5,2603.19908,2,partial,unresolved TeX includes,main.tex: xy,library-like target; source inspection required
-5,2603.19988,1,partial,unresolved TeX includes,main.tex: glyphtounicode,library-like target; source inspection required
-5,2603.20256,1,failed,missing sources directory,,recorded failure; source inspection required
-5,2603.20298,1,failed,no \documentclass root,,recorded failure; source inspection required
-5,2603.20478,1,partial,unresolved TeX includes,ExactFunctorARX.tex: xy,library-like target; source inspection required
-5,2603.20478,2,partial,unresolved TeX includes,ExactFunctorARX1.tex: xy,library-like target; source inspection required
-5,2603.20478,3,partial,unresolved TeX includes,ExactFunctorARX2.tex: xy,library-like target; source inspection required
-5,2603.20478,4,partial,unresolved TeX includes,ExactFunctorARX3.tex: xy,library-like target; source inspection required
+range,arxiv_id,version,status,reason,include
+1,2609.37841,1,partial,unresolved TeX includes,main.tex: src/sections/appendix_independent_signal; src/sections/appendix_auxiliary.tex: src/sections/proofs/lower_oracle_floor; src/sections/appendix_benchmarks.tex: src/sections/supplements/benchmark_joint_limits
+1,2609.37841,2,partial,unresolved TeX includes,main.tex: src/sections/appendix_independent_signal; src/sections/appendix_auxiliary.tex: src/sections/proofs/lower_oracle_floor; src/sections/appendix_benchmarks.tex: src/sections/supplements/benchmark_joint_limits
+1,2609.37862,1,partial,unresolved TeX includes,isolocinitial.tex: xy
+1,2609.37893,1,partial,unresolved TeX includes,Euclidean-Mods.tex: xy
+1,2609.38063,1,partial,unresolved TeX includes,Variations.tex: epsf
+1,2609.38221,1,partial,unresolved TeX includes,Banded_Reduction.tex: xypic
+1,2609.38259,1,partial,unresolved TeX includes,main_focused.tex: glyphtounicode
+1,2609.38259,2,partial,unresolved TeX includes,main_focused_arxiv.tex: glyphtounicode
+1,2609.38575,1,partial,unresolved TeX includes,main_apjl.tex: spectral_lines_commands
+1,2609.38657,1,partial,unresolved TeX includes,primeideal_arXiv_.tex: xy
+1,2609.38986,1,empty,missing sources directory,
+1,2609.39160,1,partial,unresolved TeX includes,main.tex: ref/refs.tex
+1,2609.39293,2,partial,unresolved TeX includes,main.tex: pdfmsym
+1,2609.39343,1,partial,unresolved TeX includes,gph_arxiv.tex: dynamic \input{\arxivroot appendix}; gph_arxiv.tex: dynamic \input{\arxivroot authors}; gph_arxiv.tex: dynamic \input{\arxivroot full_trajectory}; gph_arxiv.tex: dynamic \input{\arxivroot layout}; gph_arxiv.tex: dynamic \input{\arxivroot tables/fixed_replay_main}; gph_arxiv.tex: dynamic \input{\arxivroot tables/four_factor_ladder}; gph_arxiv.tex: dynamic \input{\arxivroot tables/k41_per_run_optima}; gph_arxiv.tex: dynamic \input{\arxivroot tables/search_objective_main}; gph_arxiv.tex: dynamic \input{\arxivroot tables/search_paired_main}
+1,2609.39454,1,partial,unresolved TeX includes,SRB-Measure20260930.tex: xy
+1,2609.39464,1,partial,unresolved TeX includes,main.tex: glyphtounicode
+1,2609.39844,1,empty,missing sources directory,
+1,2609.40295,1,partial,unresolved TeX includes,sections/3_scaling_laws.tex: dynamic \input{\lawresultstablefile}; sections/appendix.tex: dynamic \input{\tabdir/law_benchmark_absolute_table}; sections/appendix.tex: dynamic \input{\tabdir/law_results_ai_targets_table}; sections/appendix.tex: dynamic \input{\tabdir/law_results_lowdose_table}
+1,2610.00343,1,partial,unresolved TeX includes,tensorlinear.tex: xypic
+1,2610.01122,1,partial,unresolved TeX includes,main.tex: dynamic \input{\imagesfolder/#2}; main.tex: dynamic \input{\imagesfolder/pdg_macros}
+1,2610.01736,1,empty,missing sources directory,
+1,2610.01848,1,empty,missing sources directory,
+1,2610.01947,1,partial,unresolved TeX includes,iclr2027_conference.tex: paper/iclr2027/latentchem_transfer_appendix.tex
+1,2610.01984,1,partial,unresolved TeX includes,main.tex: checklist.tex
+1,2610.01997,1,partial,unresolved TeX includes,Swiss_system_efficacy_competitiveness_trade_off.tex: Figure_A1_efficacy_stakeless_alternative_ranking_systems
+1,2610.02202,1,partial,unresolved TeX includes,main.tex: glyphtounicode
+1,2610.02286,1,partial,unresolved TeX includes,bootloops.tex: glyphtounicode
+1,2610.02287,1,partial,unresolved TeX includes,preamble/tikz-config.tex: dynamic \input{\tikzfigdir/#1.tikz}
+1,2610.02435,1,empty,missing sources directory,
+1,2610.02462,1,partial,unresolved TeX includes,split_references.tex: }[1]
+2,2604.15588,1,empty,missing sources directory,
+2,2604.15928,1,partial,unresolved TeX includes,Bisymbols_15_avril_2026_.tex: xy; Bisymbols_15_avril_2026_.tex: xyidioms.tex
+2,2604.16063,1,partial,unresolved TeX includes,main.tex: glyphtounicode
+2,2604.16063,2,partial,unresolved TeX includes,main.tex: glyphtounicode
+2,2604.16063,3,partial,unresolved TeX includes,main.tex: glyphtounicode
+2,2604.16126,1,partial,unresolved TeX includes,main.tex: dynamic \input{\Diagrams Cat_CoSmplc_Cnvxty_outline.tex}; main.tex: dynamic \input{\Diagrams HmlgyHmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams convexity.tex}; main.tex: dynamic \input{\Diagrams hmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams simplex_recipe.tex}; main.tex: dynamic \input{\Diagrams simplicial_id.tex}
+2,2604.16126,2,partial,unresolved TeX includes,main.tex: dynamic \input{\Diagrams Cat_CoSmplc_Cnvxty_outline.tex}; main.tex: dynamic \input{\Diagrams HmlgyHmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams convexity.tex}; main.tex: dynamic \input{\Diagrams hmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams simplex_recipe.tex}; main.tex: dynamic \input{\Diagrams simplicial_id.tex}
+2,2604.16126,3,partial,unresolved TeX includes,main.tex: dynamic \input{\Diagrams Cat_CoSmplc_Cnvxty_outline.tex}; main.tex: dynamic \input{\Diagrams HmlgyHmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams concrete_classification.tex}; main.tex: dynamic \input{\Diagrams convexity.tex}; main.tex: dynamic \input{\Diagrams hmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams simplex_recipe.tex}; main.tex: dynamic \input{\Diagrams simplicial_id.tex}; main.tex: dynamic \input{\Diagrams various_complexes.tex}
+2,2604.16126,4,partial,unresolved TeX includes,main.tex: dynamic \input{\Diagrams Cat_CoSmplc_Cnvxty_outline.tex}; main.tex: dynamic \input{\Diagrams HmlgyHmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams concrete_classification.tex}; main.tex: dynamic \input{\Diagrams convexity.tex}; main.tex: dynamic \input{\Diagrams hmtpy_outline.tex}; main.tex: dynamic \input{\Diagrams simplex_recipe.tex}; main.tex: dynamic \input{\Diagrams simplicial_id.tex}; main.tex: dynamic \input{\Diagrams various_complexes.tex}; main.tex: dynamic \input{\Path Declarations.tex}
+2,2604.16153,1,partial,unresolved TeX includes,main-report.tex: dynamic \input{\file}
+2,2604.16311,1,empty,missing sources directory,
+2,2604.16660,1,partial,unresolved TeX includes,main.tex: xy
+2,2604.16946,1,partial,unresolved TeX includes,duality.tex: xy
+2,2604.17004,1,partial,unresolved TeX includes,main.tex: mak
+2,2604.17053,1,empty,missing sources directory,
+2,2604.17507,2,empty,missing sources directory,
+2,2604.17571,1,partial,unresolved TeX includes,main.tex: figure/disp_bull's-eye/disp_bull's-eye.tex
+2,2604.17619,1,partial,unresolved TeX includes,_04192026_averaging-lie-algebra-actions.tex: diagxy; _04192026_averaging-lie-algebra-actions.tex: xy
+2,2604.17619,2,partial,unresolved TeX includes,_07082026_Transverse-Averaging-and-Homogeneous-Spaces.tex: diagxy; _07082026_Transverse-Averaging-and-Homogeneous-Spaces.tex: xy
+2,2604.17671,1,partial,unresolved TeX includes,GB.tex: xy
+2,2604.17671,2,partial,unresolved TeX includes,GB.tex: xy
+2,2604.17671,3,partial,unresolved TeX includes,GB.tex: xy
+2,2604.17908,1,partial,unresolved TeX includes,siammain.tex: tmp_\jobname_abstract.tex; siammain.tex: tmp_\jobname_header.tex
+2,2604.17990,1,partial,unresolved TeX includes,main.tex: glyphtounicode
+2,2604.18044,1,partial,unresolved TeX includes,main.tex: pythonlisting
+2,2604.18122,1,empty,missing sources directory,
+2,2604.18395,1,partial,unresolved TeX includes,cmds.tex: glyphtounicode
+2,2604.18475,1,partial,unresolved TeX includes,p2-rr-sns-arxiv-version.tex: xy
+2,2604.18568,1,partial,unresolved TeX includes,main.tex: xy
+2,2604.18568,2,partial,unresolved TeX includes,main.tex: xy
+2,2604.18576,5,partial,unresolved TeX includes,sections/results.tex: analysis/markov_ablation_rows
+2,2604.18705,1,partial,unresolved TeX includes,main.tex: Tables/delta_tables/S\spin\partext_L\angmom.tex; main.tex: Tables/delta_tables/S\spin_L\angmom.tex
+2,2604.18705,2,partial,unresolved TeX includes,main-v2.tex: Tables/delta_tables/S\spin\partext_L\angmom.tex; main-v2.tex: Tables/delta_tables/S\spin_L\angmom.tex
+2,2604.18718,1,partial,unresolved TeX includes,main.tex: dynamic \input{\ArchitectureTablePath}; main.tex: dynamic \input{\ModelTablePath}; main.tex: dynamic \input{\SliceTablePath}; main.tex: dynamic \input{\TargetTablePath}; main.tex: generated/context_summary_macros.tex
+2,2604.19464,1,empty,missing sources directory,
+2,2604.19599,1,partial,unresolved TeX includes,main.tex: macros
+2,2604.19628,1,partial,unresolved TeX includes,paper.tex: algorithms/coarse.tex; paper.tex: algorithms/data.tex; paper.tex: algorithms/disassembling.tex; paper.tex: algorithms/text.tex
+2,2604.19701,1,partial,unresolved TeX includes,PrhoGW.tex: epsf
+2,2604.19713,1,partial,unresolved TeX includes,TheIntegralChowRingofKontsevichOpenDegree2.tex: xy
+2,2604.19713,2,partial,unresolved TeX includes,TheIntegralChowRingofKontsevichOpenDegree2.tex: xy
+2,2604.19713,3,partial,unresolved TeX includes,main.tex: xy
+2,2604.19849,1,partial,unresolved TeX includes,main.tex: epsf
+2,2604.20017,1,partial,unresolved TeX includes,0_main.tex: pythonlisting
+2,2604.20223,1,partial,unresolved TeX includes,representability_and_non-rationality__1_.tex: xypic
+2,2604.20425,1,partial,unresolved TeX includes,nonlinear.tex: xy
+2,2604.20492,1,partial,unresolved TeX includes,BERMUDEZ_ISIT2026_Gibbs.tex: dynamic \input{\Figurespath/Nested_Decentralized/Nested_structure.tikz}
+3,2604.00538,1,partial,unresolved TeX includes,main.tex: sections/0_Abstract
+3,2604.00558,1,partial,unresolved TeX includes,icme2026_template_anonymized.tex: icme2026_template_appendix
+3,2604.00624,1,partial,unresolved TeX includes,cps_on_binomial_random_260331.tex: xy
+3,2604.01046,1,partial,unresolved TeX includes,Wersja1/Algorytm/ReprezetationOfSets.tex: Wersja1/Algorytm/SetsForBrusselator
+3,2604.01139,1,partial,unresolved TeX includes,projectivity.tex: appendix-literature.tex
+3,2604.01139,2,partial,unresolved TeX includes,projectivity.tex: appendix-literature.tex
+3,2604.01197,1,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, error $\varepsilon$ and failure success $\delta$"
+3,2604.01197,2,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, error $\varepsilon$ and failure success $\delta$"
+3,2604.01197,3,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, lightcone radius $s$, error $\varepsilon$ and failure success $\delta$"
+3,2604.01197,4,partial,unresolved TeX includes,"main.tex: $M$ copies of $n$-qubit $\rho$ in a $k$-dimensional lattice $\Lambda$, lightcone radius $s$, error $\varepsilon$ and failure success $\delta$"
+3,2604.01290,1,partial,unresolved TeX includes,draft_main.tex: colordvi.tex
+3,2604.01290,2,partial,unresolved TeX includes,draft_main.tex: colordvi.tex
+3,2604.01294,1,partial,unresolved TeX includes,TreeRing_Nbody.tex: ./newcommand
+3,2604.01298,1,partial,unresolved TeX includes,Paper.tex: brier; Paper.tex: brier_difference; Paper.tex: confidence; Paper.tex: dataset; Paper.tex: ece; Paper.tex: profit
+3,2604.01645,1,partial,unresolved TeX includes,cmds.tex: glyphtounicode
+3,2604.01645,2,partial,unresolved TeX includes,cmds.tex: glyphtounicode
+3,2604.01645,3,partial,unresolved TeX includes,cmds.tex: glyphtounicode
+3,2604.01720,1,empty,missing sources directory,
+3,2604.01731,1,partial,unresolved TeX includes,finiteepsilonGJ_v21.tex: xypic
+3,2604.01781,1,partial,unresolved TeX includes,Endo-header.tex: xypic
+3,2604.01787,1,empty,missing sources directory,
+3,2604.01852,1,partial,unresolved TeX includes,main.tex: *
+3,2604.01931,1,partial,unresolved TeX includes,distinctioncuspidalpartII.tex: xypic
+3,2604.01938,1,partial,unresolved TeX includes,degree_of_optimality.tex: pending
+3,2604.01938,2,partial,unresolved TeX includes,degree_of_optimality.tex: pending
+3,2604.01938,3,partial,unresolved TeX includes,degree_of_optimality.tex: pending
+3,2604.01938,4,partial,unresolved TeX includes,degree_of_optimality.tex: pending
+3,2604.01938,5,partial,unresolved TeX includes,degree_of_optimality.tex: pending
+3,2604.01938,6,partial,unresolved TeX includes,degree_of_optimality.tex: pending
+3,2604.01938,7,partial,unresolved TeX includes,degree_of_optimality.tex: pending
+3,2604.02049,1,partial,unresolved TeX includes,tex/macros.tex: dynamic \input{\figurePath/#1}
+3,2604.02049,2,partial,unresolved TeX includes,tex/macros.tex: dynamic \input{\figurePath/#1}
+3,2604.02049,3,partial,unresolved TeX includes,tex/macros.tex: dynamic \input{\figurePath/#1}
+3,2604.02115,1,partial,unresolved TeX includes,Ramsey.tex: epsf
+3,2604.02115,2,partial,unresolved TeX includes,Ramsey_Minimal_Graphs.tex: epsf
+3,2604.02904,1,empty,missing sources directory,
+3,2604.02975,1,partial,unresolved TeX includes,Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_XKbardominated_deg_d_cover_curve; Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_counter_example; Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_deg_d_ab_var; Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_deg_d_cover_ab_var_dominating_X; Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_deg_d_cover_constant_var_dominating_X; Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_pf_main_thm_1; Points_of_low_degree_on_curves_over_function_fields.tex: diagrams/diag_pf_main_thm_2
+3,2604.02997,1,partial,unresolved TeX includes,main.tex: dynamic \input{\imagesfolder/#2}
+3,2604.03053,1,failed,no \documentclass root,
+3,2604.03062,1,partial,unresolved TeX includes,new_version_for_R.tex: pdfmsym
+3,2604.03080,1,partial,unresolved TeX includes,hmw-pse-4-3-26.tex: xy
+3,2604.03080,2,partial,unresolved TeX includes,hmw-pse-v1.tex: xy
+3,2604.03342,1,partial,unresolved TeX includes,manuscript.tex: proof
+3,2604.03587,1,partial,unresolved TeX includes,headers/lqa/appendix.tex: appendix-labels-loader
+3,2604.03840,1,partial,unresolved TeX includes,main.tex: dynamic \input{\CFiles/acronyms.tex}; main.tex: dynamic \input{\CFiles/commands.tex}; main.tex: dynamic \input{\CFiles/included_packages.tex}; main.tex: dynamic \input{\CFiles/tikz.definitions.tex}
+3,2604.04196,1,partial,unresolved TeX includes,thesis.tex: }
+3,2604.04373,1,partial,unresolved TeX includes,defns.tex: mathlig
+3,2604.04520,1,partial,unresolved TeX includes,nonreciprocal.tex: glyphtounicode
+3,2604.04520,2,partial,unresolved TeX includes,nonreciprocal.tex: glyphtounicode
+3,2604.04553,1,partial,unresolved TeX includes,Multiplicity_for_integers__1_.tex: epsf
+3,2604.04626,1,partial,unresolved TeX includes,main.tex: glyphtounicode
+3,2604.04631,1,partial,unresolved TeX includes,TBG_GASC.tex: dynamic \input{\jobname.apx.toc}
+3,2604.04631,2,partial,unresolved TeX includes,TBG_GASC.tex: dynamic \input{\jobname.apx.toc}
+3,2604.04631,3,partial,unresolved TeX includes,TBG_GASC.tex: dynamic \input{\jobname.apx.toc}
+3,2604.04704,1,empty,missing sources directory,
+3,2604.04737,1,partial,unresolved TeX includes,bare_jrnl_new_sample4.tex: reference
+3,2604.04737,2,partial,unresolved TeX includes,bare_jrnl_new_sample4.tex: reference
+3,2604.04942,1,partial,unresolved TeX includes,main.tex: definitions
+3,2604.05280,1,partial,unresolved TeX includes,main.tex: glyphtounicode
+3,2604.05411,1,partial,unresolved TeX includes,brs-revised.tex: xypic
+4,2603.26479,1,partial,unresolved TeX includes,0main.tex: def-com
+4,2603.26536,1,partial,unresolved TeX includes,article.tex: epsf
+4,2603.26536,2,partial,unresolved TeX includes,article.tex: epsf
+4,2603.26710,1,empty,missing sources directory,
+4,2603.26860,1,partial,unresolved TeX includes,Population_outbreaks_RevII.tex: epsf.tex
+4,2603.26860,2,partial,unresolved TeX includes,Population_outbreaks_RevIV.tex: epsf.tex
+4,2603.27433,1,partial,unresolved TeX includes,main.tex: *
+4,2603.27525,1,partial,unresolved TeX includes,arXiv-PaperII-Degenerate-Hyperbolic-Observability-2026.03.28.tex: xy
+4,2603.27600,1,partial,unresolved TeX includes,draft_arxiv.tex: journals
+4,2603.27610,1,partial,unresolved TeX includes,IlinskayaShevchenko_arXiv.tex: epsf
+4,2603.27614,1,partial,unresolved TeX includes,ACT2026-main.tex: diagxy
+4,2603.27937,1,partial,unresolved TeX includes,ICBS.tex: xy
+4,2603.27949,1,empty,missing sources directory,
+4,2603.28167,1,partial,unresolved TeX includes,main.tex: epsf
+4,2603.28326,1,partial,unresolved TeX includes,main.tex: *
+4,2603.28351,1,empty,missing sources directory,
+4,2603.28351,2,empty,missing sources directory,
+4,2603.28408,1,partial,unresolved TeX includes,aaskaii_template.tex: journal-names
+4,2603.28546,1,partial,unresolved TeX includes,main.tex: cite
+4,2603.28546,2,partial,unresolved TeX includes,main.tex: cite
+4,2603.30031,1,partial,unresolved TeX includes,triadic_cognitive_architecture_v3.tex: dynamic \input{\TCAFIGDIR/#1}
+4,2603.30031,2,partial,unresolved TeX includes,triadic_cognitive_architecture_v3_update.tex: dynamic \input{\TCAFIGDIR/#1}
+4,2603.30031,3,partial,unresolved TeX includes,triadic_cognitive_architecture_v4_update.tex: dynamic \input{\TCAFIGDIR/#1}
+4,2604.00051,1,partial,unresolved TeX includes,osid_2e.tex: xy
+4,2604.00141,1,failed,no \documentclass root,
+4,2604.00335,1,partial,unresolved TeX includes,Preamble.tex: xy
+4,2604.00423,1,partial,unresolved TeX includes,cmds.tex: glyphtounicode
+5,2603.15664,1,partial,unresolved TeX includes,paper.tex: glyphtounicode
+5,2603.16222,1,partial,unresolved TeX includes,final__1_.tex: epsf
+5,2603.16326,1,partial,unresolved TeX includes,Akagi_Chen_25_paper3.tex: }
+5,2603.16326,2,partial,unresolved TeX includes,Akagi_Chen_25_paper3.tex: }
+5,2603.16516,1,partial,unresolved TeX includes,LS_IEEE.tex: }[1]
+5,2603.16516,2,partial,unresolved TeX includes,manuscript.tex: }[1]
+5,2603.16606,1,empty,missing sources directory,
+5,2603.16606,2,empty,missing sources directory,
+5,2603.16718,1,empty,missing sources directory,
+5,2603.16735,1,partial,unresolved TeX includes,TSP_template.tex: Definitions/unicode
+5,2603.16735,2,partial,unresolved TeX includes,TSP_template.tex: Definitions/unicode
+5,2603.16859,3,partial,unresolved TeX includes,sec/4_experiments.tex: tables/main_triplet
+5,2603.16999,1,partial,unresolved TeX includes,draft.tex: epsf
+5,2603.16999,2,partial,unresolved TeX includes,draft.tex: epsf
+5,2603.17286,1,partial,unresolved TeX includes,paper.tex: xy
+5,2603.17286,2,partial,unresolved TeX includes,paper.tex: xy
+5,2603.17660,1,partial,unresolved TeX includes,Heights_and_zcl.tex: diagxy
+5,2603.17983,1,partial,unresolved TeX includes,Paper_Kahler_Obermaier_NewClassOrthogonalPolynomials_20260318.tex: amssym
+5,2603.18102,1,partial,unresolved TeX includes,hwe.tex: sections/9_biography
+5,2603.18241,2,partial,unresolved TeX includes,r1_arxiv.tex: appendix
+5,2603.18277,1,partial,unresolved TeX includes,Steinbring_Ng_Cosmic_Tensions_Corfu_preprint.tex: epsf
+5,2603.18743,1,partial,unresolved TeX includes,memento-S-fancy.tex: glyphtounicode
+5,2603.18836,3,partial,unresolved TeX includes,eval.tex: tables/eval-x86-arm
+5,2603.18919,1,partial,unresolved TeX includes,main_lncs.tex: supp
+5,2603.19025,1,empty,missing sources directory,
+5,2603.19360,1,partial,unresolved TeX includes,main.tex: formatting
+5,2603.19419,1,partial,unresolved TeX includes,Matroid_Resolution_Part_I.tex: xy; Matroid_Resolution_Part_I.tex: xypic
+5,2603.19419,2,partial,unresolved TeX includes,Matroid_Resolution_Part_I_Draft.tex: xy; Matroid_Resolution_Part_I_Draft.tex: xypic
+5,2603.19425,1,partial,unresolved TeX includes,main.tex: xypic
+5,2603.19638,1,partial,unresolved TeX includes,IR1125.tex: epsf
+5,2603.19726,1,partial,unresolved TeX includes,main.tex: chapters/appendixA; main.tex: chapters/appendixB
+5,2603.19758,1,partial,unresolved TeX includes,ArXiv-JournalVer.tex: psfig
+5,2603.19758,2,partial,unresolved TeX includes,ArXiv-JournalVer.tex: psfig
+5,2603.19908,1,partial,unresolved TeX includes,main.tex: xy
+5,2603.19908,2,partial,unresolved TeX includes,main.tex: xy
+5,2603.19988,1,partial,unresolved TeX includes,main.tex: glyphtounicode
+5,2603.20256,1,empty,missing sources directory,
+5,2603.20298,1,failed,no \documentclass root,
+5,2603.20478,1,partial,unresolved TeX includes,ExactFunctorARX.tex: xy
+5,2603.20478,2,partial,unresolved TeX includes,ExactFunctorARX1.tex: xy
+5,2603.20478,3,partial,unresolved TeX includes,ExactFunctorARX2.tex: xy
+5,2603.20478,4,partial,unresolved TeX includes,ExactFunctorARX3.tex: xy

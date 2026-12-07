@@ -51,3 +51,5 @@ Each version receives a separate document-root identifier. An identifier is also
 The row types are defined in [`src/common/schemas.py`](https://github.com/tuandatedu/arXir_project/blob/main/src/common/schemas.py). `authors` is a list of strings and `year` is a nullable integer. Element identifiers use a publication prefix and a publication-local discriminant.
 
 `validate_m2_tables()` checks supported row types, unique element identifiers, unique bibliography keys within a publication, and references to existing nodes in the same publication. It also rejects self-edges. These checks establish selected structural constraints; they do not establish the accuracy of extracted text, the completeness of reference extraction, or the correctness of every deduplication decision.
+
+The full-range validator checks row counts, publication membership, table structure, and hierarchy keys. It records content review flags separately for cases such as incomplete bibliography metadata, unresolved citation keys, and source headings absent from the parsed tree. The [statistics chapter](statistics.ipynb) reports the validation and content review results.
